@@ -11,7 +11,7 @@ export const metadata = {
   // description was 213 characters and is now inside Google's ~155.
   title: { absolute: 'Lifting Method Statements & RAMS Writing UK | 24–48hr' },
   description:
-    'Lifting method statements and RAMS for every trade, written to pass principal contractor review by a NEBOSH Diploma, CertIOSH consultant. 24–48hr.',
+    'Lifting method statements and RAMS for every trade, written to pass principal contractor review by a Health and Safety Diploma, CertIOSH consultant. 24–48hr.',
   keywords:
     'method statement writing service, RAMS writing service, risk assessment method statement, RAMS rejected, why RAMS get rejected, bespoke method statement UK, construction RAMS, method statement rewrite, RAMS resubmission, principal contractor RAMS approval, site specific RAMS, CDM 2015 method statement',
   alternates: {
@@ -45,7 +45,7 @@ const serviceSchema = {
     url: 'https://www.rmtsafetysolutions.com',
   },
   description:
-    'Bespoke construction method statements and risk assessments written to pass principal contractor review. Specialist in rejection recovery — rewriting RAMS that have been returned by the main contractor. Every document quality assured against an 18-point compliance standard by a NEBOSH Diploma, CertIOSH consultant with 35 years in UK construction.',
+    'Bespoke construction method statements and risk assessments written to pass principal contractor review. Specialist in rejection recovery — rewriting RAMS that have been returned by the main contractor. Every document quality assured against an 18-point compliance standard by a Health and Safety Diploma, CertIOSH consultant with 35 years in UK construction.',
   areaServed: { '@type': 'Country', name: 'United Kingdom' },
   serviceType: 'Method Statement and Risk Assessment Writing',
   offers: {
@@ -107,7 +107,7 @@ const PAGE_FAQS = [
   },
   {
     q: 'Who writes the documents?',
-    a: 'Ricky Marsh — NEBOSH Diploma, CertIOSH, MIIRSM, CPCS A61 Appointed Person, with 35 years in UK construction including time as a contracts manager. That reviewing-side experience is the point: these documents are written by someone who has spent years on the other side of the desk deciding whether submissions were good enough.',
+    a: 'Ricky Marsh — Health and Safety Diploma, CertIOSH, MIIRSM, CPCS A61 Appointed Person, with 35 years in UK construction including time as a contracts manager. That reviewing-side experience is the point: these documents are written by someone who has spent years on the other side of the desk deciding whether submissions were good enough.',
   },
   {
     q: 'Will you deal with the principal contractor directly?',
@@ -176,7 +176,7 @@ export default function MethodStatementsRamsPage() {
         </div>
         <div className="relative max-w-7xl mx-auto px-4 py-24 sm:px-6 lg:px-8">
           <p className="text-amber-400 font-semibold tracking-widest uppercase text-sm mb-4">
-            NEBOSH Diploma · CertIOSH · 35 Years UK Construction
+            Health and Safety Diploma · CertIOSH · 35 Years UK Construction
           </p>
           <h1 className="text-4xl md:text-5xl font-bold mb-6">
             Method Statements &amp; Risk Assessments That Get Accepted
@@ -229,8 +229,8 @@ export default function MethodStatementsRamsPage() {
               <div className="text-sm text-gray-400">Years of construction experience</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-white">NEBOSH</div>
-              <div className="text-sm text-gray-400">Diploma · CertIOSH · MIIRSM</div>
+              <div className="text-2xl font-bold text-white">Diploma</div>
+              <div className="text-sm text-gray-400">Health and Safety · CertIOSH · MIIRSM</div>
             </div>
             <div>
               <div className="text-2xl font-bold text-white">Tier 1</div>
@@ -714,7 +714,7 @@ export default function MethodStatementsRamsPage() {
             <p className="text-white font-semibold mb-4">What stands behind the document</p>
             <ul className="grid sm:grid-cols-2 gap-3 text-gray-300 text-sm">
               {[
-                'NEBOSH Diploma in Occupational Health & Safety',
+                'Health and Safety Diploma',
                 'CertIOSH — IOSH chartered-track grade',
                 'MIIRSM — International Institute of Risk & Safety Management',
                 '35 years in UK construction, including as a contracts manager',

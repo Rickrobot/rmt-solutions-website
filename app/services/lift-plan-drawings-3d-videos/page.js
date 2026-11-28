@@ -251,7 +251,7 @@ export default function LiftPlanDrawingsVideosPage() {
         </div>
       </section>
 
-      <LiftPlanVideo slug="mobile-crane-lift-plan-3d" background="bg-slate-950" />
+      <LiftPlanVideo slug="ltm1040-rooftop-plant-lift-plan-3d" background="bg-slate-950" />
 
       {/* Drawn to the real machine */}
       <section className="py-16 bg-slate-900">
@@ -332,7 +332,7 @@ export default function LiftPlanDrawingsVideosPage() {
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {liftPlanVideos
-              .filter((v) => v.slug !== 'mobile-crane-lift-plan-3d')
+              .filter((v) => v.slug !== 'ltm1040-rooftop-plant-lift-plan-3d')
               .map((v) => (
                 <Link
                   key={v.slug}

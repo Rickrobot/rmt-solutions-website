@@ -101,7 +101,7 @@ export default function TradeRamsPage({ params }) {
           </nav>
 
           <p className="text-amber-400 font-semibold tracking-widest uppercase text-sm mb-4">
-            NEBOSH Diploma · CertIOSH · 35 Years UK Construction
+            Health and Safety Diploma · CertIOSH · 35 Years UK Construction
           </p>
           <h1 className="text-4xl md:text-5xl font-bold mb-6">
             {t.name} Method Statements &amp; Risk Assessments

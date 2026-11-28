@@ -67,6 +67,24 @@ export async function generateStaticParams() {
 // guidelines). This unlocks FAQ rich results in the SERP and makes the
 // Q&A content far easier for AI answer engines to quote directly.
 const faqData = {
+  'lift-plan-videos-and-bespoke-training-films': [
+    {
+      q: 'Does a 3D lift video replace the lift plan?',
+      a: 'No. The lift plan remains the controlling document and the Appointed Person still signs it. The video is built from the plan’s own drawings so the lift team can see the lift before it happens; it supports the briefing, it does not replace it.',
+    },
+    {
+      q: 'Is the 3D lift video included in the price of an RMT lift plan?',
+      a: 'Yes. Every lift plan RMT writes comes with its drawings and a 4K 3D video of the lift, for any lifting device. The drawings and videos come only with plans RMT writes; we do not film a plan written by someone else.',
+    },
+    {
+      q: 'Can you make training films in our own company branding?',
+      a: 'Yes. Minimum standards, site induction and toolbox talk films are made in your branding, from your own wording and section numbers, with a plain English voice-over, and every method shown is checked by a CPCS A61 Appointed Person.',
+    },
+    {
+      q: 'How much does a training film cost?',
+      a: 'Each job is quoted on what it involves: one film, a series covering a whole minimum standards document, or a site induction. Send the content in writing and RMT replies with a fixed quote within 4 working hours.',
+    },
+  ],
   'lifting-people-man-baskets': [
     {
       q: 'Is it legal to lift people with a crane in the UK?',
@@ -774,7 +792,7 @@ export default function BlogPost({ params }) {
               <div>
                 <h3 className="text-white font-display text-xl font-bold mb-2">Ricky Marsh</h3>
                 <p className="text-gray-400 text-sm mb-4">
-                  CPCS A61 Appointed Person | NEBOSH Diploma | CertIOSH | MIIRSM | TIFSM
+                  CPCS A61 Appointed Person | Health and Safety Diploma | CertIOSH | MIIRSM | TIFSM
                 </p>
                 <p className="text-gray-400 text-sm">
                   With 35 years of construction industry experience, Ricky provides expert lift planning and compliance services to contractors across the UK. Specializing in LOLER compliant lift plans, tower crane contracts, and steel erection planning.

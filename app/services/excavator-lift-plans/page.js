@@ -292,8 +292,8 @@ export default function ExcavatorLiftPlansPage() {
               <div className="text-sm text-gray-400">Appointed Person, current card</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-white">NEBOSH</div>
-              <div className="text-sm text-gray-400">Construction Diploma · CertIOSH</div>
+              <div className="text-2xl font-bold text-white">Diploma</div>
+              <div className="text-sm text-gray-400">Health and Safety · CertIOSH</div>
             </div>
             <div>
               <div className="text-2xl font-bold text-white">UK-wide</div>
@@ -933,8 +933,8 @@ export default function ExcavatorLiftPlansPage() {
                 desc: 'Trusted on live projects by leading UK contractors including Wates, Caddick and GMI — our plans are written to pass main-contractor scrutiny first time.',
               },
               {
-                title: 'NEBOSH Diploma · CertIOSH · MIIRSM · TIFSM',
-                desc: 'Construction-specific NEBOSH Diploma, CertIOSH (Certified IOSH member), MIIRSM and TIFSM — the planning is grounded in proper risk assessment, not just box-ticking.',
+                title: 'Health and Safety Diploma · CertIOSH · MIIRSM · TIFSM',
+                desc: 'Health and Safety Diploma, CertIOSH (Certified IOSH member), MIIRSM and TIFSM — the planning is grounded in proper risk assessment, not just box-ticking.',
               },
               {
                 title: 'Fixed-fee, fast turnaround',

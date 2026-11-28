@@ -163,6 +163,14 @@
   color: #fbbf24; /* amber-400 */
 }
 
+/* Amber call-to-action buttons inside post bodies (Nov 2026): the link
+   colour above was turning their text amber on an amber button, so the
+   words did not show. Keep button text dark. */
+.prose-custom a.bg-amber-500,
+.prose-custom a.bg-amber-500:hover {
+  color: #0f172a; /* slate-900 */
+}
+
 .prose-custom code {
   background-color: #1e293b; /* slate-800 */
   color: #f59e0b;

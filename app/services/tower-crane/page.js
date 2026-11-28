@@ -191,7 +191,7 @@ export default function TowerCranePage() {
   const trustBadges = [
     '35+ years lifting experience',
     'CPCS A61 Appointed Person',
-    'NEBOSH Diploma · CertIOSH · MIIRSM · TIFSM',
+    'Health and Safety Diploma · CertIOSH · MIIRSM · TIFSM',
     'UK-wide coverage',
   ]
 
@@ -272,7 +272,7 @@ export default function TowerCranePage() {
       body: 'Site-experienced Appointed Person — not a paper-only consultancy. We have run lifting operations on Tier 1 main contractor sites for decades.',
     },
     {
-      title: 'NEBOSH Construction Diploma · CertIOSH · MIIRSM · TIFSM',
+      title: 'Health and Safety Diploma · CertIOSH · MIIRSM · TIFSM',
       body: 'Audits and lift plan reviews are signed off by an experienced H&S practitioner with the academic backing and professional memberships to defend decisions to your client and the HSE.',
     },
     {

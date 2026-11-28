@@ -58,7 +58,7 @@ export default function Footer() {
 
   const qualifications = [
     'CPCS Appointed Person A61',
-    'NEBOSH Diploma',
+    'Health and Safety Diploma',
     'CertIOSH',
     'MIIRSM',
     'TIFSM',
@@ -85,7 +85,7 @@ export default function Footer() {
               />
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Lift planning and construction safety documentation from a CPCS Appointed Person with a NEBOSH Diploma. LOLER compliant lift plans, method statements and risk assessments for contractors across the UK — based in Warrington, working across Manchester, Liverpool and the North West.
+              Lift planning and construction safety documentation from a CPCS Appointed Person with a Health and Safety Diploma. LOLER compliant lift plans, method statements and risk assessments for contractors across the UK — based in Warrington, working across Manchester, Liverpool and the North West.
             </p>
           </div>
 

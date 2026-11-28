@@ -119,7 +119,7 @@ const SERVICES = [
   { title: 'CPCS A61 Appointed Person', href: '/services/appointed-person', text: 'A named Appointed Person for your lifting operations, UK-wide.' },
   { title: 'Tower Crane Contracts', href: '/services/tower-crane', text: 'Generic and specific plans, audits and on-call AP support for the life of the crane.' },
   { title: 'Tandem & Multi-Crane Lift Plans', href: '/services/tandem-lift-plans', text: 'Two or more cranes on one load, with de-rating and load-share checks to BS 7121-1.' },
-  { title: 'Method Statements & RAMS', href: '/services/method-statements-rams', text: 'RAMS written to pass principal contractor review, from a NEBOSH Diploma holder.' },
+  { title: 'Method Statements & RAMS', href: '/services/method-statements-rams', text: 'RAMS written to pass principal contractor review, from a Health and Safety Diploma holder.' },
   { title: 'Lifting Operations Audit', href: '/services/lifting-operations-audit', text: 'Checks of your lifting systems, supervision and equipment against LOLER and BS 7121.' },
   { title: 'Same Day & Urgent Lift Plans', href: '/services/urgent-lift-plans', text: 'Lift tomorrow and no plan? Same-day and next-day plans and short-notice AP cover.' },
 ]
@@ -160,7 +160,7 @@ const PAGE_FAQS = [
   },
   {
     q: 'Who actually does the work?',
-    a: 'Ricky Marsh, a CPCS A61 Appointed Person with 35 years in UK lifting operations, who holds the NEBOSH Diploma, CertIOSH and MIIRSM. Our software does the arithmetic and the drawing; nothing leaves RMT until he has checked and signed it off.',
+    a: 'Ricky Marsh, a CPCS A61 Appointed Person with 35 years in UK lifting operations, who holds a Health and Safety Diploma, CertIOSH and MIIRSM. Our software does the arithmetic and the drawing; nothing leaves RMT until he has checked and signed it off.',
   },
   {
     q: 'Do you work outside the North West?',
@@ -439,7 +439,7 @@ export default function WhyRmtSolutionsPage() {
               You deal with the Appointed Person who signs off your plan
             </h2>
             <p className="text-gray-300 text-lg leading-relaxed mb-4">
-              RMT Solutions is run by Ricky Marsh: CPCS A61 Appointed Person, NEBOSH Diploma, NEBOSH Certificate in Fire
+              RMT Solutions is run by Ricky Marsh: CPCS A61 Appointed Person, Health and Safety Diploma, NEBOSH Certificate in Fire
               Safety, CertIOSH, MIIRSM and TIFSM, with 35 years in lifting operations. No call centres and no hand-offs.
             </p>
             <CredentialChips className="mb-5" />

@@ -219,7 +219,7 @@ export default function MobileCraneLiftPlansPage() {
       <ProofStrip id="rooney" />
 
       {/* 3D lift plan video (Nov 2026) - also on its own watch page */}
-      <LiftPlanVideo slug="mobile-crane-lift-plan-3d" />
+      <LiftPlanVideo slug="ltm1040-rooftop-plant-lift-plan-3d" />
 
       {/* What's included */}
       <section className="py-24 bg-slate-950">

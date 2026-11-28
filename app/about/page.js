@@ -7,13 +7,13 @@ import CompanyFilm from '@/components/CompanyFilm'
 
 export const metadata = {
   title: 'About | CPCS Appointed Person, 35 Years',
-  description: 'Meet Ricky Marsh, CPCS A61 Appointed Person with 35 years in UK construction. NEBOSH Diploma, CertIOSH, MIIRSM, TIFSM.',
+  description: 'Meet Ricky Marsh, CPCS A61 Appointed Person with 35 years in UK construction. Health and Safety Diploma, CertIOSH, MIIRSM, TIFSM.',
   alternates: {
     canonical: 'https://www.rmtsafetysolutions.com/about',
   },
   openGraph: {
     title: 'About | CPCS Appointed Person with 35 Years Experience',
-    description: 'Meet Ricky Marsh, CPCS A61 Appointed Person with 35 years in UK construction. NEBOSH Diploma, CertIOSH, MIIRSM, TIFSM.',
+    description: 'Meet Ricky Marsh, CPCS A61 Appointed Person with 35 years in UK construction. Health and Safety Diploma, CertIOSH, MIIRSM, TIFSM.',
     url: 'https://www.rmtsafetysolutions.com/about',
     images: ['/images/og-lift-planning.jpg'],
     siteName: 'RMT Solutions - Lift Planning Specialists',
@@ -35,7 +35,7 @@ const personJsonLd = {
   familyName: 'Marsh',
   jobTitle: 'CPCS Appointed Person (A61)',
   description:
-    'CPCS A61 Appointed Person and founder of RMT Solutions Ltd, with 35 years of UK construction industry experience. NEBOSH Diploma qualified, CertIOSH, MIIRSM and TIFSM.',
+    'CPCS A61 Appointed Person and founder of RMT Solutions Ltd, with 35 years of UK construction industry experience. Health and Safety Diploma qualified, CertIOSH, MIIRSM and TIFSM.',
   url: 'https://www.rmtsafetysolutions.com/about',
   image: 'https://www.rmtsafetysolutions.com/images/ricky-marsh.webp',
   email: 'ricky@rmtsolutions.co.uk',
@@ -47,7 +47,7 @@ const personJsonLd = {
   },
   hasCredential: [
     { '@type': 'EducationalOccupationalCredential', name: 'CPCS Appointed Person A61' },
-    { '@type': 'EducationalOccupationalCredential', name: 'NEBOSH Diploma' },
+    { '@type': 'EducationalOccupationalCredential', name: 'Health and Safety Diploma' },
     { '@type': 'EducationalOccupationalCredential', name: 'CertIOSH (Certified Member, Institution of Occupational Safety and Health)' },
     { '@type': 'EducationalOccupationalCredential', name: 'MIIRSM (Member, International Institute of Risk and Safety Management)' },
     { '@type': 'EducationalOccupationalCredential', name: 'TIFSM (Technician Member, Institute of Fire Safety Managers)' },
@@ -79,7 +79,7 @@ const breadcrumbJsonLd = {
 export default function AboutPage() {
   const qualifications = [
     { icon: Award, title: 'CPCS Appointed Person A61', description: 'Qualified Appointed Person for lifting operations planning and supervision under LOLER 1998 and BS 7121.' },
-    { icon: Shield, title: 'NEBOSH Diploma', description: 'Advanced qualification in occupational health and safety management.' },
+    { icon: Shield, title: 'Health and Safety Diploma', description: 'Advanced qualification in occupational health and safety management.' },
     { icon: Users, title: 'CertIOSH', description: 'Certified Member of the Institution of Occupational Safety and Health — IOSH\u2019s chartered-track grade reflecting demonstrated professional competence.' },
     { icon: Shield, title: 'MIIRSM', description: 'Member of the International Institute of Risk and Safety Management.' },
     { icon: Award, title: 'TIFSM', description: 'Technician Member of the Institute of Fire Safety Managers.' },

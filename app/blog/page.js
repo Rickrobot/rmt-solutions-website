@@ -36,6 +36,17 @@ export const metadata = {
 // the original publication date.
 const blogPosts = [
   {
+    slug: 'lift-plan-videos-and-bespoke-training-films',
+    title: 'Lift Plans You Can Watch: 3D Lift Videos and Training Films',
+    excerpt: 'A lift plan is carried out by people who rarely read it cover to cover. Every RMT lift plan now comes with a 4K 3D video of the lift, built from the plan’s own drawings, and we make minimum standards, induction and toolbox talk films in each contractor’s own branding.',
+    category: 'Technology',
+    readTime: '9 min read',
+    date: 'November 28, 2026',
+    dateModified: 'November 28, 2026',
+    image: '/images/videos/rmt-loading-offloading-training-film.webp',
+    imageAlt: 'Still from an RMT Solutions training film: an excavator lifting a concrete block off a branded flatbed lorry inside a red and white barrier exclusion zone',
+  },
+  {
     slug: 'rmt-lift-planning-software-development',
     title: 'Our Lift Planning Software: Progress and What Comes Next',
     excerpt: 'We built our own lift planning and review software, used only by RMT: 11.5 million manufacturer duty points, LiftDraft 3D CAD, LiftPlan Studio for lorry loaders, SteelCAD steel erection sequences and a 19-point review. Here is where it has got to, what it means for your plans and reviews, and what we are developing next.',

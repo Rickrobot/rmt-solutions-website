@@ -451,7 +451,7 @@ export default function AerialSiteSurveysPage() {
               <ul className="space-y-3 text-gray-400">
                 <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>CPCS A61 Appointed Person</li>
                 <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>35+ years construction industry experience</li>
-                <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>NEBOSH Diploma</li>
+                <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>Health and Safety Diploma</li>
                 <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>CertIOSH · MIIRSM · TIFSM</li>
               </ul>
             </div>

@@ -7,7 +7,7 @@
  */
 const CREDENTIALS = [
   { short: 'CPCS A61', full: 'CPCS Appointed Person (A61)' },
-  { short: 'NEBOSH Diploma', full: 'NEBOSH Diploma' },
+  { short: 'Health and Safety Diploma', full: 'Health and Safety Diploma' },
   { short: 'CertIOSH', full: 'Certified Member of the Institution of Occupational Safety and Health (IOSH)' },
   { short: 'MIIRSM', full: 'Member of the International Institute of Risk and Safety Management (IIRSM)' },
 ]
