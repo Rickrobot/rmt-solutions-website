@@ -89,17 +89,24 @@ export default function LiftPlanVideoPage({ params }) {
           <h1 className="font-display text-3xl sm:text-5xl font-bold text-white mb-8">{video.headline}</h1>
           <VideoPlayer video={video} priority />
           <p className="text-xl text-gray-300 leading-relaxed mt-8">{video.description}</p>
-          <p className="text-gray-400 leading-relaxed mt-4">
-            The video is rendered from the same 3D model as the plan&apos;s drawings, so the machine, the radius and
-            the load match the figures on the sheets.
-          </p>
+          {video.notFromPlan ? (
+            <p className="text-gray-400 leading-relaxed mt-4">
+              An example lift on a fictional site, not taken from a lift plan: it shows how the job is set up and run
+              safely. On a real job, the lift plan&apos;s own drawings and figures govern.
+            </p>
+          ) : (
+            <p className="text-gray-400 leading-relaxed mt-4">
+              The video is rendered from the same 3D model as the plan&apos;s drawings, so the machine, the radius and
+              the load match the figures on the sheets.
+            </p>
+          )}
         </div>
       </section>
 
       <section className="py-16 bg-slate-950">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10">
           <div>
-            <h2 className="font-display text-2xl font-bold text-white mb-5">The lift in figures</h2>
+            <h2 className="font-display text-2xl font-bold text-white mb-5">{video.notFromPlan ? 'The lift at a glance' : 'The lift in figures'}</h2>
             <dl className="divide-y divide-slate-800 border-y border-slate-800">
               {video.figures.map(([label, value]) => (
                 <div key={label} className="py-3 grid grid-cols-3 gap-4">

@@ -159,7 +159,8 @@ export default function LorryLoaderLiftPlansPage() {
         </div>
       </section>
       <ProofStrip id="chadwick" />
-      <LiftPlanVideo slug="lorry-loader-cabin-lift-plan-3d" />
+      <LiftPlanVideo slug="palfinger-lorry-loader-lift-plan-3d" />
+      <LiftPlanVideo slug="lorry-loader-cabin-lift-plan-3d" background="bg-slate-950" />
 
       {/* When Full Plans Required */}
       <section className="py-16 bg-slate-950">
