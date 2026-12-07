@@ -17,7 +17,7 @@ export const metadata = {
     description: 'Free downloadable lift plan templates, risk assessments and UK LOLER guidance.',
     url: 'https://www.rmtsafetysolutions.com/resources',
     images: ['/images/og-lift-planning.jpg'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
   },
 }
 

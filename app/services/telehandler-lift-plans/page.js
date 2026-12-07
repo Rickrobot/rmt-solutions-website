@@ -18,7 +18,7 @@ export const metadata = {
     description: 'CPCS Appointed Person telehandler lift plans from £200 + VAT. Suspended loads, work platforms and attachments. Quote within 4 working hours.',
     url: 'https://www.rmtsafetysolutions.com/services/telehandler-lift-plans',
     images: ['/images/og-lift-planning.jpg'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }
@@ -726,7 +726,7 @@ export default function TelehandlerLiftPlansPage() {
               },
               {
                 title: 'Tier 1 contractor approved',
-                desc: 'Trusted by leading UK contractors including Wates, Caddick and GMI — written to pass main-contractor scrutiny first time.',
+                desc: 'Trusted by leading UK contractors including Wates and Caddick — written to pass main-contractor scrutiny first time.',
               },
               {
                 title: 'Health and Safety Diploma · CertIOSH · MIIRSM · TIFSM',
@@ -802,7 +802,7 @@ export default function TelehandlerLiftPlansPage() {
               },
               {
                 q: 'Will the plan be accepted by my principal contractor?',
-                a: 'Yes. Our plans are written to the standard expected by Tier 1 main contractors including Wates, Caddick and GMI, and routinely pass first-time review. If a specific reviewer comes back with comments, we handle the back-and-forth as part of the fixed fee.',
+                a: 'Yes. Our plans are written to the standard expected by Tier 1 main contractors including Wates and Caddick, and routinely pass first-time review. If a specific reviewer comes back with comments, we handle the back-and-forth as part of the fixed fee.',
               },
             ].map((faq) => (
               <div key={faq.q} className="bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">

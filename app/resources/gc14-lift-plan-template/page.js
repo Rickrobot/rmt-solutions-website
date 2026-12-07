@@ -28,7 +28,7 @@ export const metadata = {
       'The CITB GC14 lift plan form explained section by section by a CPCS A61 Appointed Person — plus a free editable Word alternative with no signup.',
     url: 'https://www.rmtsafetysolutions.com/resources/gc14-lift-plan-template',
     images: [{ url: '/images/resources/gc14-lift-plan-rigging-drawing-og.jpg', width: 1200, height: 630, alt: "Lift plan rigging drawing: a steel rafter lifted on a two-leg chain sling from the crane hook, with leg length, sling angle and centre of gravity marked" }],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

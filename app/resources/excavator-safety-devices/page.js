@@ -15,7 +15,7 @@ export const metadata = {
       'A plain-English explainer of every excavator safety device — lifting-specific and standard — from a CPCS A61 Appointed Person.',
     url: 'https://www.rmtsafetysolutions.com/resources/excavator-safety-devices',
     images: ['/images/og-lift-planning.jpg'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'article',
   },
 }

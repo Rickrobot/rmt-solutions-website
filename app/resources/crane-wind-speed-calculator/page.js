@@ -30,7 +30,7 @@ export const metadata = {
     description:
       'Work out the maximum wind speed for a load that catches more wind than the crane load chart allows for.',
     url: URL_,
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

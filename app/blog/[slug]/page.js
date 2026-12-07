@@ -39,7 +39,7 @@ export async function generateMetadata({ params }) {
       // og:image falls back to the site card when a post has no hero image —
       // without this, links shared into WhatsApp and Teams render as bare text.
       images: [post.image || '/images/og-lift-planning.jpg'],
-      siteName: 'RMT Solutions - Lift Planning Specialists',
+      siteName: 'RMT Solutions - The Complete Lift Plan Company',
       type: 'article',
     },
     // Explicit per-post X/Twitter card — previously the root layout's

@@ -30,7 +30,7 @@ export const metadata = {
     description:
       'Work out the maximum outrigger load, the minimum bearing area and the pressure under a mat, following the Temporary Works Forum method.',
     url: URL_,
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

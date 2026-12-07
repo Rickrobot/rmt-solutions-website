@@ -43,7 +43,7 @@ export const metadata = {
     description:
       'Same-day and next-day LOLER compliant lift plans from a CPCS A61 Appointed Person. Emergency and out-of-hours AP cover across the UK.',
     url: 'https://www.rmtsafetysolutions.com/services/urgent-lift-plans',
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     images: ['/images/og-lift-planning.jpg'],
     type: 'website',
   },

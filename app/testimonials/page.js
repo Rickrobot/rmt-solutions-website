@@ -15,7 +15,7 @@ export const metadata = {
       'Independent testimonials from Caddick Construction, Wates Construction and Sunel Group project managers, site managers and HSE managers on RMT Solutions Ltd lift plan reviews, written lift plans and LOLER-compliant lifting documentation.',
     url: 'https://www.rmtsafetysolutions.com/testimonials',
     images: ['/images/og-lift-planning.jpg'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

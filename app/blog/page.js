@@ -11,7 +11,7 @@ export const metadata = {
     title: 'Lift Planning Blog | Expert Advice & Guides',
     description: 'Expert lift planning advice and LOLER compliance guides from RMT Solutions.',
     url: 'https://www.rmtsafetysolutions.com/blog',
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     images: [
       {
         url: 'https://www.rmtsafetysolutions.com/images/services/lift-planning-site-desk-review-uk.webp',
@@ -49,7 +49,7 @@ const blogPosts = [
   {
     slug: 'rmt-lift-planning-software-development',
     title: 'Our Lift Planning Software: Progress and What Comes Next',
-    excerpt: 'We built our own lift planning and review software, used only by RMT: 11.5 million manufacturer duty points, LiftDraft 3D CAD, LiftPlan Studio for lorry loaders, SteelCAD steel erection sequences and a 19-point review. Here is where it has got to, what it means for your plans and reviews, and what we are developing next.',
+    excerpt: 'We built our own lift planning and review software, used only by RMT: 16.3 million manufacturer duty points, LiftDraft 3D CAD, LiftPlan Studio for lorry loaders, SteelCAD steel erection sequences and a 19-point review. Here is where it has got to, what it means for your plans and reviews, and what we are developing next.',
     category: 'Technology',
     readTime: '9 min read',
     date: 'November 9, 2026',

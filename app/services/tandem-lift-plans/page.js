@@ -41,7 +41,7 @@ export const metadata = {
     description:
       'Tandem and multi-crane lift plans by a CPCS A61 Appointed Person. Load sharing, derating and synchronised control to BS 7121 and LOLER 1998.',
     url: 'https://www.rmtsafetysolutions.com/services/tandem-lift-plans',
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     images: ['/images/mobile-crane-steel-erection.webp'],
     type: 'website',
   },

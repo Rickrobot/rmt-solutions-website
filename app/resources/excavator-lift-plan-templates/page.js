@@ -16,7 +16,7 @@ export const metadata = {
     description: 'Download free CPA/SFPSG compliant excavator lift plan template and risk assessment with 23 pre-populated hazards. Professional templates from a CPCS Appointed Person.',
     url: 'https://www.rmtsafetysolutions.com/resources/excavator-lift-plan-templates',
     images: [{ url: '/images/resources/excavator-lift-plan-template-drawing-og.jpg', width: 1200, height: 630, alt: "Excavator lift plan drawing: a JCB 140X LC lifting a trench box from the quick-hitch lifting eye with the bucket removed, with working radius, slew centre and heights marked" }],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

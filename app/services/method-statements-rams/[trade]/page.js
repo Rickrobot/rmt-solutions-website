@@ -28,7 +28,7 @@ export async function generateMetadata({ params }) {
       description: t.metaDescription,
       url,
       images: ['/images/og-lift-planning.jpg'],
-      siteName: 'RMT Solutions - Lift Planning Specialists',
+      siteName: 'RMT Solutions - The Complete Lift Plan Company',
       type: 'website',
     },
   }

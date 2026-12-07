@@ -22,7 +22,7 @@ export const metadata = {
     description: 'Lorry loader (HIAB) lift plans from £200 + VAT, by a CPCS Appointed Person. LOLER compliant plans for deliveries and site lifting.',
     url: 'https://www.rmtsafetysolutions.com/services/lorry-loader-lift-plans',
     images: ['/images/og-lift-planning.jpg'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

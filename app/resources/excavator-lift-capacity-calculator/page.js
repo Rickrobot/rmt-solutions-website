@@ -29,7 +29,7 @@ export const metadata = {
     description:
       'Check an excavator lift against the maker’s rated lift capacity chart, with the quick hitch and lifting accessories counted in.',
     url: URL_,
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

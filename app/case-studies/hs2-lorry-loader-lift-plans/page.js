@@ -34,7 +34,7 @@ export const metadata = {
     description:
       'Two vehicle-mounted cranes, earthmover tyres up to 600 kg, and plans written to the standard the tier 1 joint venture reviews against. Accepted and in use on HS2 sites.',
     url: URL,
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'article',
     images: [{ url: `${SITE}${OG}`, width: 1200, height: 630, alt: HERO.caption }],
   },

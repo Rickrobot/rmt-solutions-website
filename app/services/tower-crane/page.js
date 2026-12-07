@@ -43,7 +43,7 @@ export const metadata = {
     description:
       'Ongoing tower crane Appointed Person contracts. 8-weekly audits, lift plan review, on-call AP support and full documentation pack.',
     url: 'https://www.rmtsafetysolutions.com/services/tower-crane',
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     images: ['/images/residential-tower-crane.webp'],
   },
 }
@@ -277,7 +277,7 @@ export default function TowerCranePage() {
     },
     {
       title: 'Tier 1 contractor approved',
-      body: 'Already pre-qualified and trusted by Wates, Caddick, GMI and other Tier 1 main contractors. Your client probably already knows our name.',
+      body: 'Already pre-qualified and trusted by Wates, Caddick and other Tier 1 main contractors. Your client probably already knows our name.',
     },
     {
       title: 'Independent lift plan review',

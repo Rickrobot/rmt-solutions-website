@@ -34,7 +34,7 @@ export const metadata = {
     description: DESCRIPTION,
     url: PAGE_URL,
     images: ['/images/videos/rmt-loading-offloading-training-film.webp'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

@@ -31,7 +31,7 @@ export const metadata = {
     title: 'Lift Plans & Lift Planning Services UK | From £200',
     description: 'Expert lift planning services from a CPCS Appointed Person. LOLER compliant lift plans for excavators, telehandlers, lorry loaders, mobile and tower cranes. Fixed prices, UK-wide.',
     url: 'https://www.rmtsafetysolutions.com/services/lift-plans',
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     images: ['/images/mobile-crane-steel-erection.webp'],
   },
 }

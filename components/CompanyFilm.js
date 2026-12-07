@@ -16,13 +16,13 @@ export const companyFilms = {
     youtubeId: '7XPn0ZuGCoQ',
     title: 'RMT Solutions | Lift Plans, Lift Plan Reviews, Drawings and 3D Animation for UK Contractors',
     description:
-      'RMT Solutions plans, draws and checks lifting operations for contractors across the UK, on its own software: more than 11.5 million published manufacturer duty points across 563 cranes, never interpolated. Lift plans from a CPCS A61 Appointed Person with 35 years in lifting, 19-point reviews against BS 7121 and LOLER 1998, engineering drawings to scale and full 3D lift animation.',
+      'RMT Solutions plans, draws and checks lifting operations for contractors across the UK, on its own software: more than 16.3 million published manufacturer duty points across 887 cranes, never interpolated. Lift plans from a CPCS A61 Appointed Person with 35 years in lifting, 19-point reviews against BS 7121 and LOLER 1998, engineering drawings to scale and full 3D lift animation.',
     thumbnail: '/images/videos/rmt-solutions-company-film.webp',
     seconds: 92,
     uploadDate: '2026-11-14T11:15:00+00:00',
     eyebrow: 'See how we work',
     heading: 'Lift plans, reviews, drawings and 3D, on our own software',
-    text: 'Every duty in an RMT plan or review is a published manufacturer figure, read straight from our own database of more than 11.5 million duty points across 563 cranes. Never interpolated. That is why we can turn round lift plan reviews within 24 hours and new lift plans within 48.',
+    text: 'Every duty in an RMT plan or review is a published manufacturer figure, read straight from our own database of more than 16.3 million duty points across 887 cranes. Never interpolated. That is why we can turn round lift plan reviews within 24 hours and new lift plans within 48.',
     note: SMALL_PRINT,
     chapters: [
       ['0:00', 'Every lift starts with a plan'], ['0:10', 'RMT Solutions'], ['0:21', 'Our own software'],
@@ -72,12 +72,12 @@ export const companyFilms = {
     youtubeId: 'Raa8ZUuuIqk',
     title: '11.5 Million Published Crane Duties, Never Interpolated: RMT’s Own Lift Planning Software',
     description:
-      'RMT Solutions built its own software for lifting: 11.5 million published manufacturer duty points across 563 cranes from 12 manufacturers, plus lorry loaders, excavators and telehandlers. Every figure is a published point, read directly with the chart referenced, never interpolated.',
+      'RMT Solutions built its own software for lifting: 16.3 million published manufacturer duty points across 887 UK-sold cranes, plus lorry loaders, excavators and telehandlers. Every figure is a published point, read directly with the chart referenced, never interpolated.',
     thumbnail: '/images/videos/rmt-solutions-film-software.webp',
     seconds: 38,
     uploadDate: '2026-11-14T11:35:00+00:00',
     eyebrow: 'Our software in 38 seconds',
-    heading: '11.5 million published crane duties. Never interpolated.',
+    heading: '16.3 million published crane duties. Never interpolated.',
     text: 'Every figure in an RMT plan or review is a published point from the manufacturer’s chart, read directly with the chart referenced. It is why we are fast, and why our numbers stand up.',
   },
   'loading-offloading': {

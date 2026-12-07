@@ -34,7 +34,7 @@ export const metadata = {
     description:
       'Elevations, exclusion zone plans, rigging drawings and 3D views from real RMT lift plan drawing sets.',
     url: URL_,
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     images: [{ url: `${SITE}${FIRST.src}`, width: 2382, height: 1684, alt: FIRST.alt }],
   },
 }

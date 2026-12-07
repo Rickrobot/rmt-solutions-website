@@ -37,7 +37,7 @@ export const metadata = {
     description: DESCRIPTION,
     url: PAGE_URL,
     images: ['/images/videos/rmt-solutions-film-drawings-3d.webp'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

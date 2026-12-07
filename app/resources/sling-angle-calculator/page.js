@@ -29,7 +29,7 @@ export const metadata = {
     description:
       'Work out the leg angle and the minimum WLL each sling leg needs, the way UK slings are rated and tagged.',
     url: URL_,
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

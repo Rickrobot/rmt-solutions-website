@@ -13,7 +13,7 @@ export const metadata = {
   // Nov 2026: "lift plan review" (about position 8) was landing on the mobile
   // crane templates page instead of this one, so the exact phrase now leads.
   title: 'Lift Plan Review & Checking Service UK',
-  description: 'Independent lift plan review and checking by a CPCS A61 Appointed Person: 19-point check against LOLER and BS 7121, CAT A/B outcome, 24–48 hour turnaround.',
+  description: 'Independent lift plan review and checking by a CPCS A61 Appointed Person: 19-point check against LOLER and BS 7121, CAT A/B outcome, back within 24 working hours.',
   // Keywords absorbed from the merged /services/lift-plan-review page (Jul 2026).
   keywords: 'lift plan checking service, lift plan review, lift plan review service, lifting plan review, crane lift plan review, independent lift plan review, appointed person lift plan review, LOLER lift plan review, lift plan assessment, independent lift plan verification, category A lift plan, category B lift plan',
   alternates: {
@@ -21,10 +21,10 @@ export const metadata = {
   },
   openGraph: {
     title: 'Lift Plan Review & Checking Service UK',
-    description: 'Independent lift plan review and checking by a CPCS A61 Appointed Person: 19-point check against LOLER and BS 7121, 24–48 hour turnaround.',
+    description: 'Independent lift plan review and checking by a CPCS A61 Appointed Person: 19-point check against LOLER and BS 7121, back within 24 working hours.',
     url: 'https://www.rmtsafetysolutions.com/services/lift-plan-checking',
     images: [{ url: '/images/og-liftdraft-3d-cad.jpg', width: 1200, height: 630, alt: 'LiftDraft, the 3D CAD system RMT Solutions built for lift planning, modelling a mobile crane lift' }],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }
@@ -46,7 +46,7 @@ const serviceSchema = {
     url: 'https://www.rmtsafetysolutions.com',
   },
   description:
-    'Independent CPCS Appointed Person review of subcontractor lift plans. Verifies LOLER and BS 7121 compliance, technical accuracy, and site suitability. Category A or Category B determination delivered within 24–48 hours.',
+    'Independent CPCS Appointed Person review of subcontractor lift plans. Verifies LOLER and BS 7121 compliance, technical accuracy, and site suitability. Category A or Category B determination delivered within 24 working hours.',
   areaServed: { '@type': 'Country', name: 'United Kingdom' },
   serviceType: 'Lift Plan Review',
   image: ourSoftwareImageObjects(),
@@ -67,11 +67,11 @@ const PAGE_FAQS = [
   },
   {
     q: 'How quickly can you turn a check around?',
-    a: 'Standard turnaround is 24–48 working hours from receipt of a complete submission. Urgent same-day reviews are arranged for critical-path operations — let us know when you submit. Complex tandem and contract lifts may take 3–5 working days.',
+    a: 'Standard turnaround is 24 working hours from receipt of a complete submission. Urgent same-day reviews are arranged for critical-path operations — let us know when you submit. Complex tandem and contract lifts may take 3–5 working days.',
   },
   {
     q: 'What if a lift plan fails your check (Category B)?',
-    a: 'You receive a clear report explaining what is wrong and what is needed to fix it. The subcontractor amends and resubmits. We verify the amendments — included in the original check fee for straightforward issues.',
+    a: 'You receive a clear report explaining what is wrong and what is needed to fix it. The subcontractor amends and resubmits. We check the amended plan again at no extra charge.',
   },
   {
     q: 'What does Category A and Category B mean?',
@@ -99,7 +99,7 @@ const PAGE_FAQS = [
   },
   {
     q: 'Do you offer a monthly retainer?',
-    a: 'No. Every review is a fixed price per lift plan, agreed up front, so you only pay for the plans you send. Busy projects and multi-site contractors get the same 24–48 hour turnaround on every submission, and a plan resubmitted after a Category B is checked again without a second charge.',
+    a: 'No. Every review is a fixed price per lift plan, agreed up front, so you only pay for the plans you send. Busy projects and multi-site contractors get the same 24 working-hour turnaround on every submission, and a plan resubmitted after a Category B is checked again without a second charge.',
   },
   {
     q: 'What if I disagree with my subcontractor about a lift plan?',
@@ -187,7 +187,7 @@ export default function LiftPlanCheckingPage() {
           <div className="flex flex-wrap gap-3 mb-8">
             <div className="flex items-center gap-2 bg-white/10 backdrop-blur px-4 py-2 rounded-full border border-white/20">
               <Clock className="w-4 h-4 text-amber-400" />
-              <span className="text-sm">24-hour turnaround</span>
+              <span className="text-sm">24 working-hour turnaround</span>
             </div>
             <div className="flex items-center gap-2 bg-white/10 backdrop-blur px-4 py-2 rounded-full border border-white/20">
               <FileCheck className="w-4 h-4 text-amber-400" />
@@ -408,8 +408,8 @@ export default function LiftPlanCheckingPage() {
                 <span className="text-rose-300 font-bold text-lg block mb-2">Category B — Not acceptable</span>
                 <p className="text-rose-200 text-sm">
                   Plan must be amended before the lift can go ahead. Each finding is set out with
-                  the standard reference and what is required to close it. Resubmission verification
-                  is included in the fee.
+                  the standard reference and what is required to close it. Resubmissions are checked
+                  again at no extra charge.
                 </p>
               </div>
             </div>
@@ -645,7 +645,7 @@ export default function LiftPlanCheckingPage() {
                 <li>• Large projects with frequent submissions</li>
                 <li>• Multi-site operations</li>
                 <li>• Long-term contractor relationships</li>
-                <li>• 24–48 hour turnaround on every plan</li>
+                <li>• 24 working-hour turnaround on every plan</li>
               </ul>
             </div>
 
@@ -687,7 +687,7 @@ export default function LiftPlanCheckingPage() {
               },
               {
                 title: 'Tier 1 contractor approved',
-                desc: 'Trusted on live projects by leading UK contractors including Wates, Caddick and GMI.',
+                desc: 'Trusted on live projects by leading UK contractors including Wates and Caddick.',
               },
               {
                 title: 'Health and Safety Diploma · CertIOSH · MIIRSM · TIFSM',

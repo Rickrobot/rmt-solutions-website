@@ -16,7 +16,7 @@ export const metadata = {
     description: 'Meet Ricky Marsh, CPCS A61 Appointed Person with 35 years in UK construction. Health and Safety Diploma, CertIOSH, MIIRSM, TIFSM.',
     url: 'https://www.rmtsafetysolutions.com/about',
     images: ['/images/og-lift-planning.jpg'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'profile',
   },
 }

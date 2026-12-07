@@ -29,7 +29,7 @@ export const metadata = {
       'Free editable mobile crane lift plan template covering outrigger loads, ground bearing, duty chart verification, slew clearances and CPCS personnel — from a CPCS A61 Appointed Person.',
     url: 'https://www.rmtsafetysolutions.com/resources/mobile-crane-lift-plan-templates',
     images: [{ url: '/images/resources/mobile-crane-lift-plan-template-3d-og.jpg', width: 1200, height: 630, alt: "3D model of a mobile crane on outrigger mats lifting a load on a spreader beam, with the slew and exclusion zone marked" }],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

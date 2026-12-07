@@ -18,7 +18,7 @@ export const metadata = {
     description: 'Aerial site surveys and construction site photography for lift planning and progress monitoring. CPCS Appointed Person with GVC and CAA Operational Authorisation.',
     url: 'https://www.rmtsafetysolutions.com/services/aerial-site-surveys',
     images: ['/images/og-lift-planning.jpg'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }
@@ -45,7 +45,7 @@ const PAGE_FAQS = [
   },
   {
     q: 'Are you licensed to fly drones on construction sites?',
-    a: 'Yes. We hold a GVC (General VLOS Certificate) and CAA Operational Authorisation, which permits us to fly in congested areas including active construction sites. All flights are conducted in compliance with current UK drone regulations.',
+    a: 'Yes. We hold a GVC (General VLOS Certificate), an A2 Certificate of Competency (A2 CofC) and a CAA Operational Authorisation, which permits us to fly in congested areas including active construction sites. All flights are conducted in compliance with current UK drone regulations.',
   },
   {
     q: 'Can you fly drones near tower cranes and other construction equipment?',
@@ -53,7 +53,7 @@ const PAGE_FAQS = [
   },
   {
     q: 'Do you offer ground-level photography as well as aerial?',
-    a: 'Yes. We provide both aerial drone photography and ground-level construction site photography. Because we hold CPCS, NEBOSH, and CSCS qualifications, we can work safely and independently on live construction sites without requiring an escort or additional supervision.',
+    a: 'Yes. We provide both aerial drone photography and ground-level construction site photography. Because we hold a CPCS Appointed Person card, a CSCS card and health and safety qualifications, we can work safely and independently on live construction sites without requiring an escort or additional supervision.',
   },
   {
     q: 'Can the aerial survey be combined with lift plan writing or review?',
@@ -66,10 +66,6 @@ const PAGE_FAQS = [
   {
     q: 'How long does a survey take?',
     a: 'Most site surveys can be completed in a few hours, including setup, flight, and ground-level photography. The exact duration depends on the size of the site and the scope of what needs to be captured. All data is typically delivered within 24 hours of the site visit.',
-  },
-  {
-    q: 'Do you offer ground-level site photography as well as aerial?',
-    a: 'Yes. We provide both aerial and ground-level construction site photography. Because we hold CPCS, NEBOSH, and CSCS qualifications, we can work safely and independently on live construction sites without requiring an escort or additional supervision.',
   },
 ]
 
@@ -153,7 +149,7 @@ export default function AerialSiteSurveysPage() {
             We are not a photography company that occasionally works on construction sites. We are a 
             lift planning consultancy that offers aerial surveys and site photography as a natural 
             extension of the work we already do. We hold the site qualifications to work safely and 
-            independently on live construction sites — CPCS, NEBOSH, CSCS — so we do not need an 
+            independently on live construction sites (a CPCS Appointed Person card, a CSCS card and health and safety qualifications) so we do not need an 
             escort, we do not need a site induction explaining what a crane is, and we do not create 
             additional management overhead for your site team.
           </p>
@@ -441,6 +437,7 @@ export default function AerialSiteSurveysPage() {
               <h3 className="text-xl font-semibold text-white mb-4">Drone &amp; Photography</h3>
               <ul className="space-y-3 text-gray-400">
                 <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>GVC (General VLOS Certificate) qualified pilot</li>
+                <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>A2 Certificate of Competency (A2 CofC)</li>
                 <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>CAA Operational Authorisation — flight in congested areas including active construction sites</li>
                 <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>Full public liability insurance for drone operations</li>
               </ul>

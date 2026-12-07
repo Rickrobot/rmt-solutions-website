@@ -17,7 +17,7 @@ export const metadata = {
     description: 'CPCS Appointed Person lift plans for overhead travelling, gantry and bridge cranes. Quote within 4 working hours, plan delivered in 24–48 hours.',
     url: 'https://www.rmtsafetysolutions.com/services/overhead-gantry-crane-lift-plans',
     images: ['/images/og-lift-planning.jpg'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }
@@ -700,7 +700,7 @@ export default function OverheadGantryCraneLiftPlansPage() {
               },
               {
                 title: 'Factory & Tier 1 approved',
-                desc: 'Trusted on live projects by UK manufacturers and leading contractors including Wates, Caddick and GMI — our plans are written to pass duty-holder and main-contractor scrutiny first time.',
+                desc: 'Trusted on live projects by UK manufacturers and leading contractors including Wates and Caddick — our plans are written to pass duty-holder and main-contractor scrutiny first time.',
               },
               {
                 title: 'Health and Safety Diploma · CertIOSH · MIIRSM · TIFSM',

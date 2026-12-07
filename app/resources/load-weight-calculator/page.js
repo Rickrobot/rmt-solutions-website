@@ -28,7 +28,7 @@ export const metadata = {
     description:
       'Work out the weight of steel beams, hollow sections, plate and concrete, and add them up into the load for a lift plan.',
     url: URL_,
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

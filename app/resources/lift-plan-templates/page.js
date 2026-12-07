@@ -28,7 +28,7 @@ export const metadata = {
       'Free generic lift plan template as an editable Word document. 15-section format covering categorisation, capacity verification, ground conditions and sign-off. Prepared by a CPCS Appointed Person.',
     url: 'https://www.rmtsafetysolutions.com/resources/lift-plan-templates',
     images: [{ url: '/images/resources/lift-plan-template-plan-drawing-og.jpg', width: 1200, height: 630, alt: "Lift plan site drawing: delivery vehicle, telehandler set-up positions, exclusion zone and numbered laydown areas on one plan sheet" }],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

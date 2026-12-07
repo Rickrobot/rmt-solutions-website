@@ -37,7 +37,7 @@ export function generateMetadata({ params }) {
       title: video.title,
       description: video.metaDescription,
       url,
-      siteName: 'RMT Solutions - Lift Planning Specialists',
+      siteName: 'RMT Solutions - The Complete Lift Plan Company',
       images: [{ url: `${SITE}${video.thumbnail}`, width: 1280, height: 720, alt: video.title }],
     },
   }

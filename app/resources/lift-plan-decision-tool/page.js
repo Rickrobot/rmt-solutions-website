@@ -42,7 +42,7 @@ export const metadata = {
     description:
       'Three questions, and you have the LOLER answer — basic, standard or complex. The BS 7121-1 complex-lift triggers, from a working CPCS A61 Appointed Person.',
     url: 'https://www.rmtsafetysolutions.com/resources/lift-plan-decision-tool',
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

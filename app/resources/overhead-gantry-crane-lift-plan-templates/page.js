@@ -14,7 +14,7 @@ export const metadata = {
     description: 'Download a free overhead, gantry and bridge crane lift plan template to BS 7121-7 and LOLER 1998. From a CPCS Appointed Person.',
     url: 'https://www.rmtsafetysolutions.com/resources/overhead-gantry-crane-lift-plan-templates',
     images: [{ url: '/images/resources/overhead-crane-lift-plan-template-photo-og.jpg', width: 1200, height: 630, alt: "Overhead gantry cranes over the bays of a steel fabrication workshop, the kind of lifting operation this overhead crane lift plan template covers" }],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

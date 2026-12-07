@@ -106,7 +106,7 @@ export const metadata = {
     description:
       'RMT Solutions has provided lift plan reviews for all lifting activities on Caddick Construction\'s Tawd Valley Junction 4 industrial scheme — 45 units, 100,000 sq ft, off the M58 at Skelmersdale.',
     url: URL,
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'article',
     images: [
       {

@@ -202,7 +202,7 @@ export const metadata = {
     description:
       'CPCS Appointed Person lift planning services across the UK. Lift plan writing, independent checking, tower crane contracts, steel erection planning and aerial site surveys.',
     url: 'https://www.rmtsafetysolutions.com/services',
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     images: ['/images/og-lift-planning.jpg'],
   },
   alternates: {

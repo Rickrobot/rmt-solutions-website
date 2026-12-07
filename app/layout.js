@@ -84,7 +84,7 @@ export const metadata = {
     type: 'website',
     locale: 'en_GB',
     url: 'https://www.rmtsafetysolutions.com',
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     title: 'RMT Solutions | Lift Plans & CPCS Appointed Person, UK-Wide',
     description: 'Independent CPCS A61 Appointed Person with 35 years on UK construction sites. Lift plans, lift plan checking and lifting operations audits, UK-wide.',
     images: [

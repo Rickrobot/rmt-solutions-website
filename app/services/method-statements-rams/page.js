@@ -23,7 +23,7 @@ export const metadata = {
       'Bespoke method statements and risk assessments written to pass principal contractor review. Rejection recovery a speciality. 24-48hr turnaround.',
     url: 'https://www.rmtsafetysolutions.com/services/method-statements-rams',
     images: ['/images/og-lift-planning.jpg'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

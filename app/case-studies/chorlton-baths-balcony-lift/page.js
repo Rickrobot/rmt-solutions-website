@@ -65,7 +65,7 @@ export const metadata = {
     description:
       'Independent site verification of a mobile crane lifting operation installing steel balcony units at Chorlton Baths, Manchester, on a Caddick development.',
     url: URL,
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'article',
     images: [
       {

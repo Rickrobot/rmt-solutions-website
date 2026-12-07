@@ -240,11 +240,11 @@ export default function HomePage() {
       href: '/case-studies/caddick-tawd-valley-junction-4',
     },
     {
-      title: 'Rivington Chase, Horwich',
-      description: 'Appointed Person duties and independent lift plan reviews for Caddick on 116 homes at the former Horwich Loco Works.',
-      category: 'Appointed Person',
-      image: '/images/rivington-chase-horwich-hero.jpg',
-      href: '/case-studies/rivington-chase-horwich-loco-works',
+      title: 'HS2 Lorry Loader Lift Plans',
+      description: 'Lift plans for a tyre-fitting specialist’s truck- and van-mounted cranes, rewritten to BS 7121-4 and ALLMI and accepted for use on HS2 sites.',
+      category: 'Rail · Lorry Loader',
+      image: '/images/case-studies/hs2-lorry-loader-lift-plan.webp',
+      href: '/case-studies/hs2-lorry-loader-lift-plans',
     },
     {
       title: 'Chorlton Baths Balcony Lift, Manchester',
@@ -428,7 +428,6 @@ export default function HomePage() {
             <span className="font-display font-bold text-lg">WATES</span>
             <span className="font-display font-bold text-lg">SUNEL GROUP</span>
             <span className="font-display font-bold text-lg">DGS</span>
-            <span className="font-display font-bold text-lg">GMI</span>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/constructionline-gold.png" alt="Constructionline Gold Member" width="204" height="103" className="h-10 w-auto" loading="lazy" />
           </div>
@@ -731,7 +730,7 @@ export default function HomePage() {
           </div>
           <p className="mt-10 text-center">
             <Link href="/why-rmt-solutions" className="inline-flex items-center text-amber-400 hover:text-amber-300 font-semibold">
-              Why contractors choose an independent lift planning consultant
+              Why clients choose an independent lift planning consultant
               <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
             </Link>
           </p>
@@ -828,7 +827,7 @@ export default function HomePage() {
             </a>
           </p>
           <p className="text-gray-400 mt-6 text-sm">
-            Based in Warrington, Cheshire • Serving contractors across the UK
+            Based in Warrington, Cheshire • Serving clients across the UK
           </p>
         </div>
       </section>

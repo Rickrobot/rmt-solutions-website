@@ -18,7 +18,7 @@ export const metadata = {
     title: 'Lift Plan Videos | RMT Solutions',
     description: 'Short 3D videos of RMT lift plan drawings for cranes, excavators, telehandlers, lorry loaders and steel erection.',
     url: URL_,
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     images: [{ url: `${SITE}${liftPlanVideos[0].thumbnail}`, width: 1280, height: 720, alt: liftPlanVideos[0].title }],
   },
 }

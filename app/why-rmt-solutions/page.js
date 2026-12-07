@@ -56,7 +56,7 @@ export const metadata = {
         alt: 'LiftDraft, the 3D CAD system RMT Solutions built for lift planning, modelling a mobile crane lift',
       },
     ],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }
@@ -65,7 +65,7 @@ const REASONS = [
   {
     icon: Database,
     title: 'Duties you can trace',
-    text: 'Capacities come from 11.5 million published duty points across 563 cranes from 12 manufacturers. UK and European manufacturer sheets only, never interpolated, always with the maker’s table reference.',
+    text: 'Capacities come from 16.3 million published duty points across 887 UK-sold cranes. UK and European manufacturer sheets only, never interpolated, always with the maker’s table reference.',
   },
   {
     icon: ClipboardCheck,
@@ -144,7 +144,7 @@ const PAGE_FAQS = [
   },
   {
     q: 'Where do your crane duties come from?',
-    a: 'From a database of 11.5 million published duty points across 563 cranes from 12 manufacturers, built from UK and European manufacturer load charts. Duties are never interpolated between published points, and each one carries the maker’s table reference so it can be checked.',
+    a: 'From a database of 16.3 million published duty points across 887 UK-sold cranes, built from UK and European manufacturer load charts. Duties are never interpolated between published points, and each one carries the maker’s table reference so it can be checked.',
   },
   {
     q: 'Which machines do you plan and review lifts for?',
@@ -233,7 +233,7 @@ export default function WhyRmtSolutionsPage() {
             Independent Lift Planning Consultant · CPCS A61 · UK-wide
           </p>
           <h1 className="font-display text-4xl md:text-5xl font-bold mb-6 max-w-4xl">
-            Why contractors choose RMT Solutions for lift planning
+            Why clients choose RMT Solutions for lift planning
           </h1>
           <p className="text-xl text-slate-300 max-w-3xl mb-8">
             An independent CPCS A61 Appointed Person with 35 years in UK lifting operations, backed by our own bespoke
@@ -259,7 +259,7 @@ export default function WhyRmtSolutionsPage() {
             {[
               { v: '24–48 hrs', l: 'Typical review turnaround' },
               { v: '19-point', l: 'Review on every plan, CAT A or CAT B' },
-              { v: '11.5 million', l: 'Published crane duty points, never interpolated' },
+              { v: '16.3 million', l: 'Published crane duty points, never interpolated' },
               { v: '1,000+', l: 'Lift plans delivered' },
             ].map((s) => (
               <div key={s.l}>

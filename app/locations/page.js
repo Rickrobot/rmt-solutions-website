@@ -133,7 +133,7 @@ export const metadata = {
     description:
       'CPCS Appointed Person services and LOLER compliant crane lift plans across the UK. Manchester, Liverpool, Leeds, Birmingham, London, Bristol, Glasgow and Edinburgh.',
     url: 'https://www.rmtsafetysolutions.com/locations',
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     images: ['/images/mobile-crane-steel-erection.webp'],
   },
   alternates: {

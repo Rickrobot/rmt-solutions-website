@@ -21,7 +21,7 @@ export const metadata = {
     description: 'Free Word forklift lift plan template for counterbalance and rough-terrain masted forklifts, from a CPCS Appointed Person.',
     url: 'https://www.rmtsafetysolutions.com/resources/forklift-lift-plan-templates',
     images: ['/images/og-lift-planning.jpg'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

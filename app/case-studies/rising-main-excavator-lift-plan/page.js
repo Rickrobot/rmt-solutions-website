@@ -34,7 +34,7 @@ export const metadata = {
     description:
       'One lift plan for three possible midi excavators, nine lift types and welded pipe strings, revised twice before the start date. Every lift completed safely.',
     url: URL,
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'article',
     images: [{ url: `${SITE}${OG}`, width: 1200, height: 630, alt: HERO.caption }],
   },

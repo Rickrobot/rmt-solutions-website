@@ -25,7 +25,7 @@ export const metadata = {
     description: 'Forklift lift plans by a CPCS Appointed Person for counterbalance and rough-terrain forklifts. Quote within 4 working hours.',
     url: 'https://www.rmtsafetysolutions.com/services/forklift-lift-plans',
     images: ['/images/og-lift-planning.jpg'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

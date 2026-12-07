@@ -15,7 +15,7 @@ export const metadata = {
     description: 'Download free LOLER-compliant telehandler lift plan templates for suspended load and fork-carried operations. Prepared by a CPCS Appointed Person with 35+ years experience.',
     url: 'https://www.rmtsafetysolutions.com/resources/telehandler-lift-plan-templates',
     images: [{ url: '/images/resources/telehandler-lift-plan-template-drawing-og.jpg', width: 1200, height: 630, alt: "Telehandler lift plan drawing: a JCB 540-140 Hi-Viz unloading a pack from a flatbed trailer with stabilisers down, the marshaller outside the zone and numbered briefing points" }],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }

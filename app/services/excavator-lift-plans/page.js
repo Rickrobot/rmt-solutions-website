@@ -22,7 +22,7 @@ export const metadata = {
     description: 'CPCS Appointed Person excavator lift plans from £200 + VAT. Quote within 4 working hours, plan delivered in 24–48 hours.',
     url: 'https://www.rmtsafetysolutions.com/services/excavator-lift-plans',
     images: ['/images/og-lift-planning.jpg'],
-    siteName: 'RMT Solutions - Lift Planning Specialists',
+    siteName: 'RMT Solutions - The Complete Lift Plan Company',
     type: 'website',
   },
 }
@@ -122,7 +122,7 @@ const faqSchema = {
       name: 'Will the plan be accepted by my principal contractor?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Our plans are written to the standard expected by Tier 1 main contractors including Wates, Caddick and GMI, and routinely pass first-time review. If a reviewer does come back with comments, we handle the back-and-forth as part of the fixed fee.',
+        text: 'Our plans are written to the standard expected by Tier 1 main contractors including Wates and Caddick, and routinely pass first-time review. If a reviewer does come back with comments, we handle the back-and-forth as part of the fixed fee.',
       },
     },
     {
@@ -930,7 +930,7 @@ export default function ExcavatorLiftPlansPage() {
               },
               {
                 title: 'Tier 1 contractor approved',
-                desc: 'Trusted on live projects by leading UK contractors including Wates, Caddick and GMI — our plans are written to pass main-contractor scrutiny first time.',
+                desc: 'Trusted on live projects by leading UK contractors including Wates and Caddick — our plans are written to pass main-contractor scrutiny first time.',
               },
               {
                 title: 'Health and Safety Diploma · CertIOSH · MIIRSM · TIFSM',
