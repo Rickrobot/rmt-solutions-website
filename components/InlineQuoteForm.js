@@ -28,6 +28,9 @@ export default function InlineQuoteForm({
   compact = false,
 }) {
   const [formData, setFormData] = useState({ name: '', email: '', phone: '', brief: '', company_website: '' })
+  // Field ids must not contain spaces, or the labels stop pointing at their
+  // inputs. serviceName is a display string ("Lift Plan Checking"), so slug it.
+  const idBase = serviceName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
   const [status, setStatus] = useState('')
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [submitted, setSubmitted] = useState(false)
@@ -114,16 +117,16 @@ export default function InlineQuoteForm({
         </a>
       </div>
       <p className="text-gray-400 text-sm mb-5">
-        3 fields, 30 seconds. We reply within 4 working hours.
+        Name, email and a few lines. We reply within 4 working hours.
       </p>
 
       <form onSubmit={handleSubmit} className="space-y-4">
         {/* Honeypot — hidden from real users; traps bots that auto-fill every field. Do not remove. */}
         <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', top: 'auto', width: '1px', height: '1px', overflow: 'hidden' }}>
-          <label htmlFor={`inline-company-website-${serviceName}`}>Company website (leave blank)</label>
+          <label htmlFor={`inline-company-website-${idBase}`}>Company website (leave blank)</label>
           <input
             type="text"
-            id={`inline-company-website-${serviceName}`}
+            id={`inline-company-website-${idBase}`}
             name="company_website"
             tabIndex={-1}
             autoComplete="off"
@@ -133,10 +136,10 @@ export default function InlineQuoteForm({
         </div>
         <div className={compact ? 'grid md:grid-cols-2 gap-4' : 'space-y-4'}>
           <div>
-            <label htmlFor={`inline-name-${serviceName}`} className="sr-only">Your name</label>
+            <label htmlFor={`inline-name-${idBase}`} className="sr-only">Your name</label>
             <input
               type="text"
-              id={`inline-name-${serviceName}`}
+              id={`inline-name-${idBase}`}
               name="name"
               value={formData.name}
               onChange={handleChange}
@@ -147,10 +150,10 @@ export default function InlineQuoteForm({
             />
           </div>
           <div>
-            <label htmlFor={`inline-email-${serviceName}`} className="sr-only">Email address</label>
+            <label htmlFor={`inline-email-${idBase}`} className="sr-only">Email address</label>
             <input
               type="email"
-              id={`inline-email-${serviceName}`}
+              id={`inline-email-${idBase}`}
               name="email"
               value={formData.email}
               onChange={handleChange}
@@ -163,10 +166,10 @@ export default function InlineQuoteForm({
         </div>
 
         <div>
-          <label htmlFor={`inline-phone-${serviceName}`} className="sr-only">Phone (optional)</label>
+          <label htmlFor={`inline-phone-${idBase}`} className="sr-only">Phone (optional)</label>
           <input
             type="tel"
-            id={`inline-phone-${serviceName}`}
+            id={`inline-phone-${idBase}`}
             name="phone"
             value={formData.phone}
             onChange={handleChange}
@@ -177,15 +180,15 @@ export default function InlineQuoteForm({
         </div>
 
         <div>
-          <label htmlFor={`inline-brief-${serviceName}`} className="sr-only">Brief description</label>
+          <label htmlFor={`inline-brief-${idBase}`} className="sr-only">Brief description</label>
           <textarea
-            id={`inline-brief-${serviceName}`}
+            id={`inline-brief-${idBase}`}
             name="brief"
             value={formData.brief}
             onChange={handleChange}
             required
             rows={3}
-            placeholder="A line or two about your project — equipment, site location, timescale *"
+            placeholder="The load and its weight, the machine, the site postcode and the lift date *"
             className="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-amber-500 transition resize-none"
           />
         </div>
@@ -211,6 +214,21 @@ export default function InlineQuoteForm({
           <Link href="/privacy" className="underline hover:text-amber-400">
             How we handle it
           </Link>.
+        </p>
+        <p className="text-center text-gray-500 text-xs">
+          Got a drawing or an existing plan? Files can&rsquo;t be attached here, so send it on{' '}
+          <a
+            href="https://wa.me/447803808093?text=Hi%20Ricky%2C%20I%20have%20a%20drawing%20to%20send%20over%20for%20a%20lift%20plan%20quote."
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-amber-400"
+          >
+            WhatsApp
+          </a>{' '}
+          or to{' '}
+          <a href="mailto:ricky@rmtsolutions.co.uk" className="underline hover:text-amber-400">
+            ricky@rmtsolutions.co.uk
+          </a>.
         </p>
       </form>
     </div>

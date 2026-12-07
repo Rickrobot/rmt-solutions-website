@@ -11,9 +11,14 @@ export default function ContactPage() {
     email: '',
     phone: '',
     company: '',
+    role: '',
     service: '',
     equipment: '',
+    load: '',
+    site: '',
+    liftDate: '',
     message: '',
+    company_website: '',
   })
 
   const [status, setStatus] = useState('')
@@ -21,6 +26,11 @@ export default function ContactPage() {
 
   const handleSubmit = async (e) => {
     e.preventDefault()
+    // Honeypot: real users never see or fill this field. If it is populated,
+    // the submission is a bot, so drop it silently. Humans are never blocked.
+    if (formData.company_website) {
+      return
+    }
     setIsSubmitting(true)
     setStatus('')
 
@@ -36,8 +46,12 @@ export default function ContactPage() {
           email: formData.email,
           phone: formData.phone || 'Not provided',
           company: formData.company || 'Not provided',
+          client_type: formData.role || 'Not specified',
           service: formData.service || 'Not specified',
           equipment: formData.equipment || 'Not specified',
+          load_and_weight: formData.load || 'Not provided',
+          site_postcode: formData.site || 'Not provided',
+          planned_lift_date: formData.liftDate || 'Not provided',
           message: formData.message,
           subject: `New Lift Plan Enquiry from ${formData.name}`,
         }),
@@ -58,15 +72,21 @@ export default function ContactPage() {
           email: '',
           phone: '',
           company: '',
+          role: '',
           service: '',
           equipment: '',
+          load: '',
+          site: '',
+          liftDate: '',
           message: '',
+          company_website: '',
         })
       } else {
         trackConversion('form_submit_error', { form_name: 'contact_full', reason: 'web3forms_failure' })
         setStatus('Something went wrong. Please email us directly at ricky@rmtsolutions.co.uk')
       }
     } catch (error) {
+      trackConversion('form_submit_error', { form_name: 'contact_full', reason: 'network' })
       setStatus('Something went wrong. Please email us directly at ricky@rmtsolutions.co.uk')
     } finally {
       setIsSubmitting(false)
@@ -108,7 +128,7 @@ export default function ContactPage() {
         '@type': 'OpeningHoursSpecification',
         dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
         opens: '08:00',
-        closes: '18:00',
+        closes: '17:00',
       },
     ],
     contactPoint: [
@@ -274,8 +294,9 @@ export default function ContactPage() {
                   Tell us about your project
                 </h2>
                 <p className="text-gray-400 text-sm mb-8">
-                  Just three fields are required — the rest help us prepare a faster, more accurate quote.
-                  Got a drawing, RAMS or an existing lift plan?{' '}
+                  Only your name, email and project details are required. The load weight, site and
+                  date get you a firm fixed price faster. Files can&rsquo;t be attached to this form,
+                  so for a drawing, RAMS or an existing lift plan,{' '}
                   <a
                     href="https://wa.me/447803808093?text=Hi%20Ricky%2C%20I%20have%20a%20drawing%20to%20send%20over%20for%20a%20lift%20plan%20quote."
                     target="_blank"
@@ -285,7 +306,10 @@ export default function ContactPage() {
                   >
                     Send it on WhatsApp
                   </a>{' '}
-                  — it is quicker than typing it out. Prefer to talk?{' '}
+                  or email it to{' '}
+                  <a href="mailto:ricky@rmtsolutions.co.uk" className="text-amber-400 hover:text-amber-300 underline font-semibold">
+                    ricky@rmtsolutions.co.uk
+                  </a>. Prefer to talk?{' '}
                   <a href="tel:+447803808093" data-track-location="contact_form_intro" className="text-amber-400 hover:text-amber-300 underline font-semibold">
                     Call 07803 808093
                   </a>.
@@ -298,6 +322,19 @@ export default function ContactPage() {
                 )}
 
                 <form onSubmit={handleSubmit} className="space-y-6">
+                  {/* Honeypot: hidden from real users; traps bots that auto-fill every field. Do not remove. */}
+                  <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', top: 'auto', width: '1px', height: '1px', overflow: 'hidden' }}>
+                    <label htmlFor="contact-company-website">Company website (leave blank)</label>
+                    <input
+                      type="text"
+                      id="contact-company-website"
+                      name="company_website"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      value={formData.company_website}
+                      onChange={handleChange}
+                    />
+                  </div>
                   <div className="grid md:grid-cols-2 gap-6">
                     <div>
                       <label htmlFor="name" className="block text-gray-300 font-medium mb-2">
@@ -360,6 +397,26 @@ export default function ContactPage() {
 
                   <div className="grid md:grid-cols-2 gap-6">
                     <div>
+                      <label htmlFor="role" className="block text-gray-300 font-medium mb-2">
+                        Who Are You?
+                      </label>
+                      <select
+                        id="role"
+                        name="role"
+                        value={formData.role}
+                        onChange={handleChange}
+                        className="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-amber-500 transition"
+                      >
+                        <option value="">Select one</option>
+                        <option value="main-contractor">Main contractor</option>
+                        <option value="subcontractor">Subcontractor</option>
+                        <option value="plant-hire">Plant hire or lifting contractor</option>
+                        <option value="manufacturer">Manufacturer, factory or warehouse</option>
+                        <option value="infrastructure">Utility, rail, highways or airside</option>
+                        <option value="other">Other</option>
+                      </select>
+                    </div>
+                    <div>
                       <label htmlFor="service" className="block text-gray-300 font-medium mb-2">
                         Service Required
                       </label>
@@ -372,15 +429,25 @@ export default function ContactPage() {
                       >
                         <option value="">Select a service</option>
                         <option value="lift-plan">Lift Plan Writing</option>
-                        <option value="lift-plan-checking">Lift Plan Checking</option>
-                        <option value="tower-crane">Tower Crane Contract</option>
+                        <option value="lift-plan-checking">Lift Plan Review / Checking</option>
+                        <option value="urgent-lift-plan">Same-Day or Urgent Lift Plan</option>
+                        <option value="appointed-person">Appointed Person Cover</option>
+                        <option value="rams">Method Statement / RAMS</option>
+                        <option value="tower-crane">Tower Crane Contracts</option>
+                        <option value="tandem">Tandem or Multi-Crane Lift</option>
                         <option value="steel-erection">Steel Erection Planning</option>
+                        <option value="audit">Lifting Operations Audit</option>
+                        <option value="training-films">Training or Toolbox Talk Films</option>
+                        <option value="aerial-survey">Aerial Site Survey</option>
                         <option value="other">Other</option>
                       </select>
                     </div>
+                  </div>
+
+                  <div className="grid md:grid-cols-2 gap-6">
                     <div>
                       <label htmlFor="equipment" className="block text-gray-300 font-medium mb-2">
-                        Equipment Type
+                        Lifting Equipment
                       </label>
                       <select
                         id="equipment"
@@ -392,11 +459,66 @@ export default function ContactPage() {
                         <option value="">Select equipment</option>
                         <option value="excavator">Excavator</option>
                         <option value="telehandler">Telehandler</option>
-                        <option value="lorry-loader">Lorry Loader</option>
+                        <option value="rotating-telehandler">360 Rotating Telehandler</option>
+                        <option value="forklift">Forklift</option>
+                        <option value="lorry-loader">Lorry Loader (HIAB)</option>
                         <option value="mobile-crane">Mobile Crane</option>
+                        <option value="crawler-crane">Crawler Crane</option>
                         <option value="tower-crane">Tower Crane</option>
-                        <option value="multiple">Multiple Types</option>
+                        <option value="spider-crane">Spider Crane</option>
+                        <option value="overhead-gantry-crane">Overhead or Gantry Crane</option>
+                        <option value="mewp">MEWP</option>
+                        <option value="material-lift">Material Lift or Hoist</option>
+                        <option value="vacuum-lifter">Vacuum Lifter</option>
+                        <option value="winch-gin-pole">Winch or Gin Pole</option>
+                        <option value="multiple">More Than One Machine</option>
+                        <option value="not-sure">Not Sure Yet</option>
                       </select>
+                    </div>
+                    <div>
+                      <label htmlFor="load" className="block text-gray-300 font-medium mb-2">
+                        Load and Weight
+                      </label>
+                      <input
+                        type="text"
+                        id="load"
+                        name="load"
+                        value={formData.load}
+                        onChange={handleChange}
+                        placeholder="e.g. 4.2 t air handling unit, 3.0 x 2.2 m"
+                        className="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-amber-500 transition"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="grid md:grid-cols-2 gap-6">
+                    <div>
+                      <label htmlFor="site" className="block text-gray-300 font-medium mb-2">
+                        Site Postcode
+                      </label>
+                      <input
+                        type="text"
+                        id="site"
+                        name="site"
+                        value={formData.site}
+                        onChange={handleChange}
+                        autoComplete="postal-code"
+                        placeholder="Postcode of the lift site"
+                        className="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-amber-500 transition"
+                      />
+                    </div>
+                    <div>
+                      <label htmlFor="liftDate" className="block text-gray-300 font-medium mb-2">
+                        Planned Lift Date
+                      </label>
+                      <input
+                        type="date"
+                        id="liftDate"
+                        name="liftDate"
+                        value={formData.liftDate}
+                        onChange={handleChange}
+                        className="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-amber-500 transition"
+                      />
                     </div>
                   </div>
 
@@ -411,7 +533,7 @@ export default function ContactPage() {
                       onChange={handleChange}
                       required
                       rows={4}
-                      placeholder="A few lines is plenty — equipment type, site location, rough timescale. We'll come back with questions if we need them."
+                      placeholder="What is being lifted, from where to where, and anything nearby we should know about: power lines, roads, railways, occupied buildings."
                       className="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-amber-500 transition resize-none"
                     />
                   </div>
@@ -519,7 +641,7 @@ export default function ContactPage() {
                     <div>
                       <div className="text-gray-400 text-sm mb-1">Location</div>
                       <div className="text-white">Warrington, Cheshire, UK</div>
-                      <div className="text-gray-400 text-sm mt-1">Serving contractors across the UK</div>
+                      <div className="text-gray-400 text-sm mt-1">Serving clients across the UK</div>
                     </div>
                   </div>
                 </div>

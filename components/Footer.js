@@ -165,8 +165,10 @@ export default function Footer() {
               </p>
               <p>
                 Registered in England &amp; Wales<br />
-                Co. No. 08338653
+                Co. No. 08338653<br />
+                Registered office: 6 Carr Green, Lowton, Warrington, WA3 1EQ
               </p>
+              <p>Working hours: Monday to Friday, 08:00 to 17:00</p>
               <p>Professional indemnity: details on request</p>
             </address>
           </div>
