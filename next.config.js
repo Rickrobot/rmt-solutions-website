@@ -62,12 +62,12 @@ const nextConfig = {
       // ============================================
       // LiftPlan Studio and the rigging calculator are no longer sold from
       // this site. Both URLs were indexed and in the sitemap, so they 301 to
-      // the closest consultancy page rather than 404: the lift plan software
-      // page was HIAB / lorry loader only, and rigging is planned as part of
+      // the closest page rather than 404: /lift-plan-software goes to the
+      // technology page (Dec 2026; it was the lorry loader page), and rigging is planned as part of
       // every lift plan we write.
       {
         source: '/lift-plan-software',
-        destination: '/services/lorry-loader-lift-plans',
+        destination: '/lift-planning-technology',
         permanent: true,
       },
       {

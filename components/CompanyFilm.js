@@ -3,7 +3,7 @@ import { ArrowRight, PlayCircle } from 'lucide-react'
 import YouTubeFacade from '@/components/YouTubeFacade'
 
 // RMT Solutions company films (Nov 2026), on the RMT Solutions YouTube channel:
-// the 92-second hero film, four service films and the loading and offloading
+// the hero film (Why RMT Solutions, Dec 2026), four service films and the loading and offloading
 // training film (27 Nov 2026). Each page shows the film's
 // thumbnail and loads YouTube's no-cookie player only when play is pressed.
 // <CompanyFilm film="hero" path="/" /> - `path` is the page the film sits on,
@@ -12,22 +12,22 @@ const SITE = 'https://www.rmtsafetysolutions.com'
 const SMALL_PRINT = 'Working days, from receipt of full job information.'
 
 export const companyFilms = {
+  // 24 Dec 2026: replaces the November company film (7XPn0ZuGCoQ), whose
+  // voice-over gives the old database size.
   hero: {
-    youtubeId: '7XPn0ZuGCoQ',
-    title: 'RMT Solutions | Lift Plans, Lift Plan Reviews, Drawings and 3D Animation for UK Contractors',
+    youtubeId: 'Yw1noY5HkOY',
+    title: 'Why RMT Solutions? Lift Plans Your Team Will Actually Watch',
     description:
-      'RMT Solutions plans, draws and checks lifting operations for contractors across the UK, on its own software: more than 16.3 million published manufacturer duty points across 887 cranes, never interpolated. Lift plans from a CPCS A61 Appointed Person with 35 years in lifting, 19-point reviews against BS 7121 and LOLER 1998, engineering drawings to scale and full 3D lift animation.',
-    thumbnail: '/images/videos/rmt-solutions-company-film.webp',
-    seconds: 92,
-    uploadDate: '2026-11-14T11:15:00+00:00',
-    eyebrow: 'See how we work',
-    heading: 'Lift plans, reviews, drawings and 3D, on our own software',
-    text: 'Every duty in an RMT plan or review is a published manufacturer figure, read straight from our own database of more than 16.3 million duty points across 887 cranes. Never interpolated. That is why we can turn round lift plan reviews within 24 hours and new lift plans within 48.',
-    note: SMALL_PRINT,
+      'Most lift plans get signed. How many get read? Every lift plan RMT Solutions writes comes with a 4K film of the lift, drawings to scale and crane duties from the makers’ published charts, planned by a CPCS A61 Appointed Person with 35 years in lifting operations.',
+    thumbnail: '/images/videos/why-rmt-solutions-film.webp',
+    seconds: 72,
+    uploadDate: '2026-12-24T07:24:00+00:00',
+    eyebrow: 'Why RMT Solutions',
+    heading: 'Most lift plans get signed. How many get read?',
+    text: 'With RMT, the lift team watches the lift before the crane arrives. Every lift plan we write comes with a 4K film of the lift, drawings to scale, and duties from the makers’ published charts. If there is no published figure, we don’t guess.',
     chapters: [
-      ['0:00', 'Every lift starts with a plan'], ['0:10', 'RMT Solutions'], ['0:21', 'Our own software'],
-      ['0:34', 'Every lifting device'], ['0:40', 'Engineering drawings'], ['0:50', 'Full 3D lift animation'],
-      ['0:59', '19-point lift plan review'], ['1:11', '24-hour reviews, 48-hour lift plans'], ['1:24', 'Get in touch'],
+      ['0:00', 'Signed, but was it read?'], ['0:15', 'Drawings to scale'], ['0:25', 'Duties from published charts'],
+      ['0:35', 'Who plans your lift'], ['0:46', 'Prices'],
     ],
   },
   'lift-plans': {
@@ -68,6 +68,9 @@ export const companyFilms = {
     heading: 'Drawings to scale, and the whole lift in 3D',
     text: 'Elevation, plan and rigging drawings solved from the machine’s real geometry, then the lift animated from setting up to set-down, so the operator, the slinger and the supervisor all see one plan.',
   },
+  // Off the site since 23 Dec 2026: the film and its picture say 11.5 million
+  // duties and the database now holds 16.3 million. Put it back on
+  // /why-rmt-solutions once the film has been re-cut.
   software: {
     youtubeId: 'Raa8ZUuuIqk',
     title: '11.5 Million Published Crane Duties, Never Interpolated: RMT’s Own Lift Planning Software',

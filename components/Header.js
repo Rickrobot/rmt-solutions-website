@@ -35,8 +35,10 @@ export default function Header() {
     // The LiftPlan Studio software and rigging calculator links that sat here
     // were taken off the site in October 2026 — the site sells the consultancy
     // only. Their old URLs 301 to service pages (see next.config.js).
+    { name: 'Technology', href: '/lift-planning-technology' },
     { name: 'Why RMT', href: '/why-rmt-solutions' },
-    { name: 'Locations', href: '/locations' },
+    // Locations moved out of the top bar (Dec 2026) to make room for Technology;
+    // the footer links to it and to each city page from every page.
     { name: 'Case Studies', href: '/case-studies' },
     { name: 'Testimonials', href: '/testimonials' },
     { name: 'Blog', href: '/blog' },
@@ -91,7 +93,7 @@ export default function Header() {
 
           {/* Desktop Navigation. Tighter gaps below xl so the phone number and
               the quote button stay on one line on a standard laptop screen. */}
-          <div className="hidden lg:flex items-center gap-4 xl:gap-6">
+          <div className="hidden xl:flex items-center gap-4 2xl:gap-5">
             {/* Services Dropdown */}
             <div
               ref={dropdownRef}
@@ -221,7 +223,7 @@ export default function Header() {
 
           {/* Mobile menu button */}
           <button
-            className="lg:hidden text-gray-400 hover:text-white"
+            className="xl:hidden text-gray-400 hover:text-white"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle menu"
           >
@@ -231,7 +233,7 @@ export default function Header() {
 
         {/* Mobile Navigation */}
         {mobileMenuOpen && (
-          <div className="lg:hidden py-4 border-t border-slate-800">
+          <div className="xl:hidden py-4 border-t border-slate-800">
             <div className="flex flex-col space-y-1">
               {/* Mobile Services Accordion */}
               <div>

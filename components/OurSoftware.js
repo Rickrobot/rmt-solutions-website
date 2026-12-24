@@ -9,27 +9,32 @@ const liftdraft = {
   height: 853,
 }
 
+// Dec 2026: models from RMT Plant Studio, our own plant library. They replaced
+// four October screenshots that no longer looked like the drawings and films.
 const renders = [
   {
-    src: '/images/our-software/mobile-crane-3d.webp',
-    alt: '3D view of a mobile crane on outrigger mats lifting a load on a spreader beam, with the slew and exclusion zones marked, from RMT lift planning software',
+    src: '/images/our-software/mobile-crane-ltm1090-model.webp',
+    alt: '3D model of a Liebherr LTM 1090-4.2 mobile crane on its outriggers, from the RMT plant library',
     label: 'Mobile cranes',
+    caption: 'Liebherr LTM 1090-4.2',
   },
   {
-    src: '/images/our-software/lorry-loader-3d.webp',
-    alt: '3D view of a lorry loader lifting a welfare cabin on four-leg slings, with stabilisers deployed on mats, from RMT lift planning software',
+    src: '/images/our-software/lorry-loader-hiab-cabin-model.webp',
+    alt: '3D model of a HIAB X-HiPro 858 EP-6 lorry loader stacking site cabins on four-leg chains with its stabilisers on pads, from the RMT plant library',
     label: 'Lorry loaders',
+    caption: 'HIAB X-HiPro 858 EP-6 stacking site cabins',
   },
   {
-    src: '/images/our-software/telehandler-3d.webp',
-    alt: '3D view of a telehandler carrying a palletised load on forks with the working radius marked, from RMT lift planning software',
+    src: '/images/our-software/telehandler-jcb-540-140-model.webp',
+    alt: '3D model of a JCB 540-140 telehandler with its stabilisers down and boom raised, from the RMT plant library',
     label: 'Telehandlers',
+    caption: 'JCB 540-140',
   },
   {
-    src: '/images/our-software/excavator-3d.webp',
-    alt: '3D model in LiftDraft of a tracked excavator lifting a trench drag box on a four-leg chain from the quick-hitch, with the bucket removed and set down',
-    caption: '3D model in LiftDraft, bucket off and the drag box lifted from the quick-hitch',
+    src: '/images/our-software/excavator-volvo-ecr145el-model.webp',
+    alt: '3D model of a Volvo ECR145EL excavator with the bucket off and a chain sling on the lifting eye, from the RMT plant library',
     label: 'Excavators',
+    caption: 'Volvo ECR145EL, bucket off, chains on the lifting eye',
   },
 ]
 
@@ -77,16 +82,16 @@ export default function OurSoftware({ compact = false }) {
               Our own lift planning software
             </h2>
             <p className="text-gray-300 text-lg leading-relaxed mb-6">
-              RMT plans and reviews lifts with software we built ourselves: manufacturer duty data, our own 2D and 3D CAD
-              system, and full 3D models of mobile cranes, lorry loaders, telehandlers and excavators. Every plan is
-              still checked and signed off by our Appointed Person.
+              We plan and review lifts with software we built ourselves: 16.3 million published crane duty points, our own
+              CAD system, and a library of more than 500 3D models of plant and site equipment that goes into the
+              drawings and films. Every plan is still checked and signed off by our Appointed Person.
             </p>
-            <Link href="/services/lift-plans#our-software" className="inline-flex items-center gap-2 text-amber-400 font-semibold hover:text-amber-300">
-              How we plan and review lifts <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            <Link href="/lift-planning-technology" className="inline-flex items-center gap-2 text-amber-400 font-semibold hover:text-amber-300">
+              See the technology behind every plan <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
           </div>
           <div className="rounded-2xl overflow-hidden border border-slate-700">
-            <Image src={liftdraft.src} alt={liftdraft.alt} width={liftdraft.width} height={liftdraft.height} sizes="(max-width: 1023px) 100vw, 50vw" className="w-full h-auto" />
+            <Image src={renders[1].src} alt={renders[1].alt} width={1600} height={900} sizes="(max-width: 1023px) 100vw, 50vw" className="w-full h-auto" />
           </div>
         </div>
       </section>
@@ -125,7 +130,7 @@ export default function OurSoftware({ compact = false }) {
             <figure key={r.src} className="rounded-2xl overflow-hidden bg-slate-900 border border-slate-700">
               <Image src={r.src} alt={r.alt} width={1600} height={900} sizes="(max-width: 639px) 100vw, 50vw" className="w-full h-auto" />
               <figcaption className="px-5 py-3 text-sm text-gray-400">
-                <span className="text-white font-semibold">{r.label}</span>: {r.caption || <>3D view from RMT&apos;s lift planning software</>}
+                <span className="text-white font-semibold">{r.label}</span>: {r.caption}
               </figcaption>
             </figure>
           ))}
@@ -141,8 +146,14 @@ export default function OurSoftware({ compact = false }) {
           ))}
         </div>
 
+        <p className="mt-10">
+          <Link href="/lift-planning-technology" className="inline-flex items-center gap-2 text-amber-400 font-semibold hover:text-amber-300">
+            See all our lift planning technology and films <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          </Link>
+        </p>
+
         <p className="text-sm text-gray-500 mt-8 max-w-3xl">
-          3D views are for visual planning and briefing. Capacities, dimensions and ground bearing figures come from
+          3D models are from our own plant library and are for visual planning and briefing. Capacities, dimensions and ground bearing figures come from
           the manufacturer&apos;s published data for the exact machine and configuration.
         </p>
       </div>

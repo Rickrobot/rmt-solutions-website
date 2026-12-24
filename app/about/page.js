@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { Award, Clock, Users, Shield, ArrowRight } from 'lucide-react'
 import SectionHeader from '@/components/ui/SectionHeader'
 import CredentialChips from '@/components/CredentialChips'
-import CompanyFilm from '@/components/CompanyFilm'
+import LiftPlanVideo from '@/components/LiftPlanVideo'
 
 export const metadata = {
   title: 'About | CPCS Appointed Person, 35 Years',
@@ -151,7 +151,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <CompanyFilm film="software" path="/about" background="bg-slate-950" />
+      <LiftPlanVideo slug="ltm1040-rooftop-plant-lift-plan-3d" background="bg-slate-950" />
 
       {/* About Content */}
       <section className="py-24 bg-slate-950">

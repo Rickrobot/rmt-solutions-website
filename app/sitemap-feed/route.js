@@ -59,8 +59,10 @@ const STATIC_ROUTES = [
   { path: '/services',     changefreq: 'monthly', priority: '0.9', images: [OG_IMAGE] },
   { path: '/case-studies', changefreq: 'weekly',  priority: '0.8', images: [HERO_IMAGE] },
   { path: '/testimonials', changefreq: 'monthly', priority: '0.85', images: [OG_IMAGE] },
+  // Our technology (Dec 2026): "lift planning software", "3d lift planning".
+  { path: '/lift-planning-technology', changefreq: 'monthly', priority: '0.9', lastmod: '2026-12-24', images: ourSoftwareImageUrls() },
   // Why choose RMT (Nov 2026): targets "independent lift planning consultant".
-  { path: '/why-rmt-solutions', changefreq: 'monthly', priority: '0.85', lastmod: '2026-11-08', images: [`${BASE_URL}/images/services/appointed-person-reviewing-lift-plan-uk.webp`, `${BASE_URL}/images/our-software/liftdraft-3d-cad.webp`, `${BASE_URL}/images/ricky-marsh.webp`] },
+  { path: '/why-rmt-solutions', changefreq: 'monthly', priority: '0.85', lastmod: '2026-12-24', images: [`${BASE_URL}/images/services/appointed-person-reviewing-lift-plan-uk.webp`, `${BASE_URL}/images/our-software/liftdraft-3d-cad.webp`, `${BASE_URL}/images/ricky-marsh.webp`] },
   { path: '/contact',      changefreq: 'monthly', priority: '0.7', images: [OG_IMAGE] },
   // Low priority and rarely changed, but it must be crawlable: it is linked
   // from every form on the site and from the cookie banner, and a privacy
@@ -74,7 +76,7 @@ const STATIC_ROUTES = [
 
 const OUR_SOFTWARE_PAGES = ['lift-plans', 'lift-plan-checking'];
 // Date the "How RMT plans and reviews lifts" section went live.
-const OUR_SOFTWARE_PUBLISHED = '2026-10-29';
+const OUR_SOFTWARE_PUBLISHED = '2026-12-24';
 
 const SERVICE_SLUGS = [
   'appointed-person',
@@ -151,7 +153,7 @@ const LOCATION_SLUGS = [
 
 const BLOG_POSTS = [
   { slug: 'lift-plan-videos-and-bespoke-training-films',                     date: '2026-11-28' },
-  { slug: 'rmt-lift-planning-software-development',                          date: '2026-11-15' },
+  { slug: 'rmt-lift-planning-software-development',                          date: '2026-12-24' },
   { slug: 'lifting-people-man-baskets',                                      date: '2026-07-08' },
   { slug: 'cpa-hire-vs-contract-lift-appointed-person', date: '2026-07-26' },
   { slug: 'cdm-2015-lifting-operations',                                     date: '2026-07-08' },
@@ -200,14 +202,16 @@ function escapeXml(value) {
 // went on it, so Google re-crawls it.
 const FILM_PAGES = {
   '': ['hero'],
+  '/why-rmt-solutions': ['hero'],
   '/services/lift-plans': ['lift-plans'],
   '/services/lift-plan-checking': ['reviews'],
   '/resources/lift-plan-drawing-examples': ['drawings-3d'],
-  '/why-rmt-solutions': ['software'],
-  '/about': ['software'],
+  '/services/lift-plan-drawings-3d-videos': ['drawings-3d'],
   '/services/minimum-standards-training-videos': ['loading-offloading'],
 };
 const FILMS_ADDED = '2026-11-14';
+// Service pages that gained a new film on 24 Dec 2026.
+const NEW_FILM_PAGES = ['/services/steel-erection', '/services/mobile-crane-lift-plans'];
 function filmVideos(loc) {
   const path = loc.replace(BASE_URL, '').replace(/\/$/, '');
   return (FILM_PAGES[path] || []).map(key => {
@@ -222,6 +226,7 @@ function buildUrlEntry({ loc, lastmod, changefreq, priority, images, videos }) {
     videos = [...(videos || []), ...films];
     if (!lastmod || lastmod < FILMS_ADDED) lastmod = FILMS_ADDED;
   }
+  if (NEW_FILM_PAGES.includes(loc.replace(BASE_URL, ''))) lastmod = '2026-12-24';
   const lines = [
     '  <url>',
     `    <loc>${escapeXml(loc)}</loc>`,
@@ -329,7 +334,7 @@ function buildSitemapXml() {
   entries.push(
     buildUrlEntry({
       loc: `${BASE_URL}${LIFT_PLAN_VIDEOS_PATH}`,
-      lastmod: '2026-11-09',
+      lastmod: '2026-12-24',
       changefreq: 'monthly',
       priority: '0.7',
       images: liftPlanVideos.map(v => `${BASE_URL}${v.thumbnail}`),

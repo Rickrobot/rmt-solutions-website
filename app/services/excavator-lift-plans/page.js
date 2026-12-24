@@ -941,8 +941,8 @@ export default function ExcavatorLiftPlansPage() {
                 desc: 'Quote in 4 working hours, plan in 24–48. No hourly drift, no surprise add-ons. One revision included as standard.',
               },
               {
-                title: 'Software-enhanced accuracy',
-                desc: 'AutoCAD for the lift drawing, LICCON and 3D Lift Plan for capacity modelling — output that looks the part and stands up to review.',
+                title: 'Our own lift planning software',
+                desc: 'Capacities come from the manufacturer’s own lifting chart, and the drawings come from our own lift planning software, to the machine’s real dimensions.',
               },
             ].map((item) => (
               <div key={item.title} className="border border-slate-700/50 p-6 rounded-xl">

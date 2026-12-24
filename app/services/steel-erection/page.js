@@ -183,8 +183,8 @@ export default function SteelErectionPage() {
         </div>
       </section>
       <ProofStrip id="liddell" />
-      <LiftPlanVideo slug="steelcad-steel-erection-lift-plan-3d" background="bg-slate-950" />
-      <LiftPlanVideo slug="steel-erection-lift-plan-3d" />
+      <LiftPlanVideo slug="ltm1090-steel-beam-lift-plan-film" background="bg-slate-950" />
+      <LiftPlanVideo slug="steelcad-steel-erection-lift-plan-3d" />
 
       {/* Services */}
       <section className="py-24 bg-slate-950">

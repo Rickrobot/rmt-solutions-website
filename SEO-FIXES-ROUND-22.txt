@@ -1,0 +1,20 @@
+ROUND 22 - 24 December 2026: three new films
+============================================
+Use this together with round 21. This zip holds both, so round 21 does not need its own upload.
+
+NEW FILMS (on the RMT Solutions Ltd YouTube channel)
+- Why RMT Solutions, Yw1noY5HkOY: home page straight after the first screen, and Why RMT
+- Steel beam lift, LTM 1090-4.2, Yq5bx_HCIAg: home, technology, steel erection, own page
+- Stair in through the window, LTC 1045-3.1, yvg1vX3qC9Q: home, technology, mobile crane, own page
+
+CHANGED
+- The November company film entry is replaced by the Why RMT Solutions film
+- Steel erection: the oldest, plainer 3D film taken off the page (it keeps its own page)
+- Sitemap: 101 addresses, the new films listed
+
+AFTER DEPLOY
+- Search Console > URL Inspection > Request indexing, as well as the round 21 list:
+  /
+  /why-rmt-solutions
+  /resources/lift-plan-videos/ltm1090-steel-beam-lift-plan-film
+  /resources/lift-plan-videos/ltc1045-stair-through-window-lift-plan-film

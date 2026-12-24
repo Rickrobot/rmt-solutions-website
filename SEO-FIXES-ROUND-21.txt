@@ -1,0 +1,31 @@
+ROUND 21 - 23 December 2026: show the films and software
+========================================================
+NEW
+- /lift-planning-technology ("Technology" in the menu, also in the footer and sitemap)
+- components/LatestFilms.js: the newest films, on the home page and the new page
+- Five plant library pictures in public/images/our-software, one share picture
+
+CHANGED
+- Home: newest films straight after the first screen; Training Videos added to the quick links
+- "How RMT plans and reviews lifts" (home, lift plans, lift plan checking, why RMT): new pictures and wording
+- Why RMT and About: the 11.5 million duties film replaced by current films
+- Lift plan videos page: new introduction
+- Software blog post: updated 23 December, finished items moved out of "in development"
+- Excavator page: no longer says the drawings are made in AutoCAD and 3D Lift Plan
+- Header: Locations moved to the footer only; phone menu used below 1280 px so the top bar fits
+- Footer: Aerial Site Surveys added
+- /lift-plan-software now redirects to the new page
+
+OFF THE SITE UNTIL RE-CUT (still on YouTube)
+- Company film 7XPn0ZuGCoQ and software film Raa8ZUuuIqk: old database figures
+
+AFTER DEPLOY
+- Search Console > URL Inspection > Request indexing (about 10 a day):
+  /lift-planning-technology
+  /services/mobile-crane-lift-plans
+  /services/method-statements-rams
+  /services/steel-erection
+  /services/aerial-site-surveys
+  /locations/liverpool
+  /resources/lift-plan-videos/ltm1040-rooftop-plant-lift-plan-3d
+  /case-studies/hs2-lorry-loader-lift-plans

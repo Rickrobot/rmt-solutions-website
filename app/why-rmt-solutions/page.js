@@ -16,6 +16,7 @@ import InlineQuoteForm from '@/components/InlineQuoteForm'
 import ProofStrip from '@/components/ProofStrip'
 import OurSoftware from '@/components/OurSoftware'
 import CredentialChips from '@/components/CredentialChips'
+import LiftPlanVideo from '@/components/LiftPlanVideo'
 import CompanyFilm from '@/components/CompanyFilm'
 
 // "Why choose RMT" page (Nov 2026).
@@ -274,6 +275,9 @@ export default function WhyRmtSolutionsPage() {
 
       <ProofStrip id="saville" />
 
+      {/* Why RMT Solutions film (24 Dec 2026) */}
+      <CompanyFilm film="hero" path="/why-rmt-solutions" background="bg-slate-900" />
+
       {/* Six reasons */}
       <section aria-labelledby="reasons-heading" className="py-20 bg-slate-950">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -368,7 +372,7 @@ export default function WhyRmtSolutionsPage() {
         </div>
       </section>
 
-      <CompanyFilm film="software" path="/why-rmt-solutions" background="bg-slate-950" />
+      <LiftPlanVideo slug="steelcad-steel-erection-lift-plan-3d" background="bg-slate-950" />
 
       <OurSoftware compact />
 

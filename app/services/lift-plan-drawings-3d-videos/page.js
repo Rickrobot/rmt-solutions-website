@@ -327,8 +327,8 @@ export default function LiftPlanDrawingsVideosPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 id="more-3d-videos-heading" className="text-3xl font-bold text-white mb-4">3D videos for every lifting device</h2>
           <p className="text-lg text-gray-400 mb-10 max-w-3xl">
-            Tower cranes, spider cranes, lorry loaders, excavators, telehandlers and steel erection: each video is made
-            from an RMT drawing set for that machine.
+            Tower cranes, spider cranes, lorry loaders, excavators, telehandlers and steel erection: the machine,
+            the load, the rigging and the lift team, from set-up to landing.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {liftPlanVideos
@@ -366,6 +366,10 @@ export default function LiftPlanDrawingsVideosPage() {
             and{' '}
             <Link href="/resources/lift-plan-drawing-examples" className="text-amber-400 hover:text-amber-300 underline">
               lift plan drawing examples
+            </Link>
+            , or read about{' '}
+            <Link href="/lift-planning-technology" className="text-amber-400 hover:text-amber-300 underline">
+              the technology behind them
             </Link>
             .
           </p>

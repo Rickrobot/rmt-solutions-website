@@ -63,8 +63,8 @@ export default function LiftPlanVideosPage() {
             Lift Plan <span className="gradient-text">Videos</span>
           </h1>
           <p className="text-xl text-gray-300 leading-relaxed max-w-4xl mb-12">
-            Short 3D videos made from RMT lift plan drawings. Each one walks round the lift and shows the machine,
-            the load, the duty check and the exclusion zone, with the figures from the plan.
+            See the lift before it happens. These films show the machine, the load, the rigging, the exclusion zone and
+            the lift team, from set-up to landing. Our newest films are first. They are example jobs on fictional sites.
           </p>
           <div className="grid md:grid-cols-2 gap-8">
             {liftPlanVideos.map((v) => (
@@ -84,6 +84,7 @@ export default function LiftPlanVideosPage() {
           <div className="flex flex-wrap gap-4 mt-12">
             <Link href="/resources/lift-plan-drawing-examples" className="btn-primary inline-flex items-center gap-2">Lift plan drawing examples <ArrowRight className="w-5 h-5" aria-hidden="true" /></Link>
             <Link href="/services/lift-plan-drawings-3d-videos" className="inline-flex items-center gap-2 text-amber-400 hover:text-amber-300 font-semibold px-2 py-3">Drawings and 3D video with every lift plan <ArrowRight className="w-5 h-5" aria-hidden="true" /></Link>
+            <Link href="/lift-planning-technology" className="inline-flex items-center gap-2 text-amber-400 hover:text-amber-300 font-semibold px-2 py-3">The technology behind the films <ArrowRight className="w-5 h-5" aria-hidden="true" /></Link>
             <Link href="/services/lift-plans" className="inline-flex items-center gap-2 text-amber-400 hover:text-amber-300 font-semibold px-2 py-3">Get a lift plan written <ArrowRight className="w-5 h-5" aria-hidden="true" /></Link>
           </div>
         </div>
