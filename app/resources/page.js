@@ -2,6 +2,7 @@ import Link from 'next/link'
 import GatedDownload from '@/components/GatedDownload'
 import { FileText, AlertTriangle, HelpCircle, BookOpen, Scale, Users, ArrowRight, Download, PlayCircle, Calculator } from 'lucide-react'
 import SectionHeader from '@/components/ui/SectionHeader'
+import WrittenForYou from '@/components/WrittenForYou'
 
 export const metadata = {
   // Fix #6, Jul 2026 SEO review: title and H1 were targeting different terms
@@ -168,7 +169,7 @@ export default function ResourcesPage() {
             <p className="text-gray-300 leading-relaxed mt-6">
               Rather have it written for you? Get a{' '}
               <Link href="/services/lift-plans" className="text-amber-400 hover:text-amber-300 underline">lift plan</Link>{' '}
-              from a CPCS A61 Appointed Person from £200 — for a{' '}
+              from a CPCS A61 Appointed Person from £200 + VAT — for a{' '}
               <Link href="/services/telehandler-lift-plans" className="text-amber-400 hover:text-amber-300 underline">telehandler</Link>,{' '}
               <Link href="/services/forklift-lift-plans" className="text-amber-400 hover:text-amber-300 underline">forklift</Link>,{' '}
               <Link href="/services/lorry-loader-lift-plans" className="text-amber-400 hover:text-amber-300 underline">lorry loader (HIAB)</Link>,{' '}
@@ -205,6 +206,8 @@ export default function ResourcesPage() {
               walkthrough from a CPCS Appointed Person.
             </p>
           </div>
+
+          <WrittenForYou wide quote="/services/lift-plans#quote" className="max-w-6xl mx-auto mb-10" />
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
             {/* First card on purpose: somebody who does not yet know which

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import InlineQuoteForm from '@/components/InlineQuoteForm'
 import GatedDownload from '@/components/GatedDownload'
+import WrittenForYou from '@/components/WrittenForYou'
 
 // Free forklift lift plan template (Nov 2026 website review, section 6.1).
 // Targets "forklift lifting plan" / "forklift lift plan" / "forklift lift plan
@@ -169,6 +170,7 @@ export default function ForkliftLiftPlanTemplates() {
               </svg>
               Download Forklift Lift Plan Template (.docx)
             </a>
+              <WrittenForYou machine="forklift" wide className="mt-8" />
           </div>
         </div>
       </section>

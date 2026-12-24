@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import TemplateDrawing from '@/components/TemplateDrawing'
+import WrittenForYou from '@/components/WrittenForYou'
 
 export const metadata = {
   title: 'Free Overhead Crane Lift Plan Template',
@@ -118,6 +119,7 @@ export default function OverheadCraneTemplatesPage() {
               >
                 Download Lift Plan Template (.docx)
               </a>
+              <WrittenForYou machine="overhead crane" quote="/services/overhead-gantry-crane-lift-plans#quote" priced={false} className="mt-8" />
             </div>
             <div className="space-y-4">
               <h3 className="text-lg font-semibold text-white">What&apos;s Included:</h3>

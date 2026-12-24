@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import TemplateDrawing from '@/components/TemplateDrawing'
+import WrittenForYou from '@/components/WrittenForYou'
 
 export const metadata = {
   title: 'Free Lorry Loader Lift Plan Template (HIAB)',
@@ -44,7 +45,7 @@ export default function LorryLoaderTemplatesPage() {
             <Link href="/services/lorry-loader-lift-plans" className="text-amber-400 hover:text-amber-300 underline">
               lorry loader lift plans
             </Link>{' '}
-            are written by a CPCS A61 Appointed Person from £200, with a 24-48 hour turnaround.
+            are written by a CPCS A61 Appointed Person from £200 + VAT, with a 24-48 hour turnaround.
           </p>
           <div className="flex flex-wrap gap-4">
             <a
@@ -150,6 +151,7 @@ export default function LorryLoaderTemplatesPage() {
               >
                 Download Lift Plan Template (.docx)
               </a>
+              <WrittenForYou machine="lorry loader" quote="/services/lorry-loader-lift-plans#quote" className="mt-8" />
             </div>
             <div className="space-y-4">
               <h3 className="text-lg font-semibold text-white">17-Section Structure (P01–P17):</h3>

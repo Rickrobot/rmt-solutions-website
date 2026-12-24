@@ -334,7 +334,7 @@ function Result({ outcome, ticked, onReset }) {
       {outcome === 'standard' && (
         <Next
           primary={{ href: '/resources/lift-plan-templates', label: 'Start from the free lift plan template' }}
-          secondary={{ href: '/contact', label: 'Or have it written for you — from £200' }}
+          secondary={{ href: '/contact', label: 'Or have it written for you — from £200 + VAT' }}
           note="The template is a structured starting point, not a finished plan. It still has to be completed against this site by a competent person."
         />
       )}

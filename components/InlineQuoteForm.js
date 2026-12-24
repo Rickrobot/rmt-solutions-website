@@ -105,7 +105,7 @@ export default function InlineQuoteForm({
   }
 
   return (
-    <div className="bg-gradient-to-b from-slate-800/60 to-slate-900/60 rounded-2xl p-6 sm:p-8 border border-slate-700/50">
+    <div id="quote" className="scroll-mt-28 bg-gradient-to-b from-slate-800/60 to-slate-900/60 rounded-2xl p-6 sm:p-8 border border-slate-700/50">
       <div className="flex items-start justify-between gap-4 mb-2 flex-wrap">
         <h3 className="font-display text-xl sm:text-2xl font-bold text-white">{heading}</h3>
         <a

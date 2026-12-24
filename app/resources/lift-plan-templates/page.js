@@ -2,6 +2,7 @@ import Link from 'next/link'
 import TemplateDrawing from '@/components/TemplateDrawing'
 import InlineQuoteForm from '@/components/InlineQuoteForm'
 import GatedDownload from '@/components/GatedDownload'
+import WrittenForYou from '@/components/WrittenForYou'
 
 // Generic lift plan template page (SEO round 3, Jun 2026).
 //
@@ -74,7 +75,7 @@ const faqSchema = {
       name: 'When is a generic lift plan not enough?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A generic plan is not sufficient when the lift is Standard or Complex under BS 7121: lifts near capacity (above roughly 80% utilisation), tandem lifts, personnel lifting, loads over occupied areas or live infrastructure, poor ground, restricted sites, or unusual loads with offset centres of gravity. Those operations need a site-specific lift plan prepared by an Appointed Person — typically delivered in 24 to 48 hours from £200.',
+        text: 'A generic plan is not sufficient when the lift is Standard or Complex under BS 7121: lifts near capacity (above roughly 80% utilisation), tandem lifts, personnel lifting, loads over occupied areas or live infrastructure, poor ground, restricted sites, or unusual loads with offset centres of gravity. Those operations need a site-specific lift plan prepared by an Appointed Person — typically delivered in 24 to 48 hours from £200 + VAT.',
       },
     },
   ],
@@ -163,7 +164,7 @@ export default function LiftPlanTemplates() {
               <Link href="/services/lift-plans" className="text-amber-400 hover:text-amber-300 underline">
                 lift plan writing service
               </Link>{' '}
-              starts from £200 with 24-48 hour turnaround.
+              starts from £200 + VAT with 24-48 hour turnaround.
             </p>
             <div className="flex flex-wrap gap-3">
               <a href="#download" className="bg-amber-500 hover:bg-amber-400 text-slate-900 px-6 py-3 rounded-xl font-semibold transition">
@@ -288,6 +289,7 @@ export default function LiftPlanTemplates() {
                   Download Lift Plan Template (.docx)
                 </a>
               </div>
+              <WrittenForYou className="md:w-80 shrink-0" />
             </div>
           </div>
         </div>
@@ -439,7 +441,7 @@ export default function LiftPlanTemplates() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <InlineQuoteForm
             serviceName="Lift Plan (from generic templates page)"
-            heading="Want this written for your site instead? Plans from £200, 24-48h turnaround"
+            heading="Want this written for your site instead? Plans from £200 + VAT, 24-48h turnaround"
           />
         </div>
       </section>
@@ -463,7 +465,7 @@ export default function LiftPlanTemplates() {
             Complex lifts — or when a principal contractor requires an Appointed Person&apos;s
             plan — we write site-specific lift plans for every equipment type, UK-wide.
           </p>
-          <p className="text-slate-700 mb-8">From £200. 24-48 hour turnaround.</p>
+          <p className="text-slate-700 mb-8">From £200 + VAT. 24-48 hour turnaround.</p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/contact" className="bg-slate-900 hover:bg-slate-800 text-white px-8 py-3 rounded-xl font-semibold transition">
               Request a Quote

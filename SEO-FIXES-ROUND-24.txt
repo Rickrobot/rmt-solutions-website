@@ -1,0 +1,6 @@
+Round 24, 24 Dec 2026: written-for-you offer beside the free templates
+- New components/WrittenForYou.js, on the resources hub and eight template pages.
+- Overhead and mobile crane boxes say "quoted per job"; the rest say from £200 + VAT.
+- Quote button goes to the quote form (id="quote" on InlineQuoteForm).
+- Clicks recorded in Vercel Analytics as "Offer click" with the machine type.
+- "From £200" on resource pages and the decision tool now reads "£200 + VAT".

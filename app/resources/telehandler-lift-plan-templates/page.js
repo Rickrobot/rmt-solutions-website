@@ -2,6 +2,7 @@ import Link from 'next/link'
 import TemplateDrawing from '@/components/TemplateDrawing'
 import InlineQuoteForm from '@/components/InlineQuoteForm'
 import GatedDownload from '@/components/GatedDownload'
+import WrittenForYou from '@/components/WrittenForYou'
 
 export const metadata = {
   title: 'Free Telehandler Lift Plan Templates UK',
@@ -105,7 +106,7 @@ export default function TelehandlerLiftPlanTemplates() {
               <Link href="/services/lift-plans" className="text-amber-400 hover:text-amber-300 underline">
                 lift planning services
               </Link>{' '}
-              start from £200 with 24-48 hour turnaround.
+              start from £200 + VAT with 24-48 hour turnaround.
             </p>
             <div className="flex flex-wrap gap-3">
               <a href="#templates" className="bg-amber-500 hover:bg-amber-400 text-slate-900 px-6 py-3 rounded-xl font-semibold transition">
@@ -279,6 +280,7 @@ export default function TelehandlerLiftPlanTemplates() {
                   Download Suspended Load Template (.docx)
                 </a>
               </div>
+              <WrittenForYou machine="telehandler" className="md:w-80 shrink-0" />
             </div>
           </div>
 
@@ -334,6 +336,7 @@ export default function TelehandlerLiftPlanTemplates() {
                   Download Fork-Carried Load Template (.docx)
                 </a>
               </div>
+              <WrittenForYou machine="telehandler" className="md:w-80 shrink-0" />
             </div>
           </div>
         </div>
@@ -474,7 +477,7 @@ export default function TelehandlerLiftPlanTemplates() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <InlineQuoteForm
             serviceName="Telehandler Lift Plan (from templates page)"
-            heading="Want this written for your site instead? Plans from £200, 24-48h turnaround"
+            heading="Want this written for your site instead? Plans from £200 + VAT, 24-48h turnaround"
           />
         </div>
       </section>

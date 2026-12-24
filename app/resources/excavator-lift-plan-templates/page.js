@@ -2,6 +2,7 @@ import Link from 'next/link'
 import TemplateDrawing from '@/components/TemplateDrawing'
 import InlineQuoteForm from '@/components/InlineQuoteForm'
 import GatedDownload from '@/components/GatedDownload'
+import WrittenForYou from '@/components/WrittenForYou'
 
 export const metadata = {
   title: 'Free Excavator Lift Plan & Risk Assessment',
@@ -170,6 +171,7 @@ export default function ExcavatorTemplatesPage() {
               >
                 Download Lift Plan Template (.docx)
               </a>
+              <WrittenForYou machine="excavator" className="mt-8" />
             </div>
             <div className="space-y-4">
               <h3 className="text-lg font-semibold text-white">What&apos;s Included:</h3>
@@ -369,7 +371,7 @@ export default function ExcavatorTemplatesPage() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <InlineQuoteForm
             serviceName="Excavator Lift Plan (from templates page)"
-            heading="Want this written for your site instead? Plans from £200, 24-48h turnaround"
+            heading="Want this written for your site instead? Plans from £200 + VAT, 24-48h turnaround"
           />
         </div>
       </section>

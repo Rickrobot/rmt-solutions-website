@@ -25,6 +25,7 @@ import { track as vercelTrack } from '@vercel/analytics'
  *   whatsapp_click     a wa.me link was clicked
  *   email_click        a `mailto:` link was clicked
  *   template_download  a file under /downloads/ was clicked
+ *   template_offer     "Get a fixed quote" beside a free template was clicked
  *
  * Note on `template_download`: GA4 Enhanced Measurement already auto-fires a
  * `file_download` event for .pdf/.docx if that setting is enabled. A distinct
@@ -52,13 +53,14 @@ const VERCEL_EVENTS = {
   email_click: 'Email click',
   whatsapp_click: 'WhatsApp click',
   template_download: 'Template download',
+  template_offer: 'Offer click',
 }
 
 function trackVercel(name, params) {
   const label = VERCEL_EVENTS[name]
   if (!label) return
   const what =
-    params.form_name || params.lead_source || params.file_name || params.link_location || params.event_label || ''
+    params.form_name || params.lead_source || params.file_name || (name === 'template_offer' && params.event_label) || params.link_location || params.event_label || ''
   vercelTrack(label, { page: window.location.pathname, what: String(what).slice(0, 80) })
 }
 
@@ -100,6 +102,12 @@ export default function ConversionTracking() {
       // sticky mobile CTA sets data-track-location="mobile_sticky_cta".
       const location = link.getAttribute('data-track-location') || 'inline'
       const label = (link.textContent || '').trim().slice(0, 60)
+
+      const offer = link.getAttribute('data-track-offer')
+      if (offer) {
+        trackEvent('template_offer', { event_label: offer, link_location: 'template_offer' })
+        return
+      }
 
       if (href.startsWith('tel:')) {
         trackEvent('phone_call', {

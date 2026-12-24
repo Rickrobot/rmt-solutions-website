@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import TemplateDrawing from '@/components/TemplateDrawing'
 import InlineQuoteForm from '@/components/InlineQuoteForm'
+import WrittenForYou from '@/components/WrittenForYou'
 
 // GC14 resource page (competitor battle plan, Jun 2026).
 //
@@ -280,6 +281,7 @@ export default function Gc14LiftPlanTemplate() {
               Template Guide & Equipment Versions →
             </Link>
           </div>
+          <WrittenForYou wide className="mt-8" />
         </div>
       </section>
 
@@ -303,7 +305,7 @@ export default function Gc14LiftPlanTemplate() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <InlineQuoteForm
             serviceName="Lift Plan (from GC14 page)"
-            heading="Rather have it written by the Appointed Person? Plans from £200, 24-48h turnaround"
+            heading="Rather have it written by the Appointed Person? Plans from £200 + VAT, 24-48h turnaround"
           />
         </div>
       </section>

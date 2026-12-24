@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import TemplateDrawing from '@/components/TemplateDrawing'
 import InlineQuoteForm from '@/components/InlineQuoteForm'
+import WrittenForYou from '@/components/WrittenForYou'
 
 // Mobile crane template page (competitor battle plan, Jun 2026).
 //
@@ -12,7 +13,7 @@ import InlineQuoteForm from '@/components/InlineQuoteForm'
 // that keyword: genuinely free Word + PDF-free download, BS 7121-1/-3
 // specificity, named AP authorship, honest guidance on when a template
 // is NOT enough (which for mobile cranes is most of the time — that
-// honesty is also the conversion path to the £200+ service).
+// honesty is also the conversion path to the £200 + VAT+ service).
 
 export const metadata = {
   title: 'Free Mobile Crane Lift Plan Template UK',
@@ -255,6 +256,7 @@ export default function MobileCraneLiftPlanTemplates() {
                   Download Mobile Crane Template (.docx)
                 </a>
               </div>
+              <WrittenForYou machine="mobile crane" priced={false} siteVisit className="md:w-80 shrink-0" />
             </div>
           </div>
         </div>
