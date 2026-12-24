@@ -11,14 +11,15 @@ export const metadata = {
   // Oct 2026: "HIAB lift plan" searches surfaced the blog guide but not this
   // service page — the old title only said "HIAB Plans". Leading with HIAB
   // puts the searched phrase in the title; the suffix keeps it at 49 chars.
-  title: 'HIAB & Lorry Loader Lift Plans UK',
+  // Dec 2026: price in the title, as the nearest competitor does; `absolute` keeps it inside 60 characters.
+  title: { absolute: 'HIAB & Lorry Loader Lift Plans UK, From £200 + VAT' },
   description: 'Lorry loader (HIAB) lift plans from £200 + VAT, by a CPCS Appointed Person. LOLER compliant plans for deliveries and site lifting.',
   keywords: 'lorry loader lift plan, HIAB lift plan, lorry mounted crane lift plan, loader crane lift plan, ALLMI lift plan',
   alternates: {
     canonical: 'https://www.rmtsafetysolutions.com/services/lorry-loader-lift-plans',
   },
   openGraph: {
-    title: 'HIAB & Lorry Loader Lift Plans UK',
+    title: 'HIAB & Lorry Loader Lift Plans UK, From £200 + VAT',
     description: 'Lorry loader (HIAB) lift plans from £200 + VAT, by a CPCS Appointed Person. LOLER compliant plans for deliveries and site lifting.',
     url: 'https://www.rmtsafetysolutions.com/services/lorry-loader-lift-plans',
     images: ['/images/og-lift-planning.jpg'],

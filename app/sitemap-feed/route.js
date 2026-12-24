@@ -162,9 +162,9 @@ const BLOG_POSTS = [
   { slug: 'crane-wind-speed-limits',                                         date: '2026-07-08' },
   { slug: 'loler-acop-l113-explained',                                       date: '2026-07-08' },
   { slug: 'hse-lifting-plan-requirements',                                   date: '2026-07-08' },
-  { slug: 'appointed-person-duties-responsibilities',                        date: '2026-07-08' },
-  { slug: 'cpcs-a61-basic-vs-advanced',                                      date: '2026-07-08' },
-  { slug: 'do-you-need-an-appointed-person',                                 date: '2026-07-08' },
+  { slug: 'appointed-person-duties-responsibilities',                        date: '2026-12-24' },
+  { slug: 'cpcs-a61-red-vs-blue-card',                                      date: '2026-12-24' },
+  { slug: 'do-you-need-an-appointed-person',                                 date: '2026-12-24' },
   { slug: 'generic-lift-plans',                                              date: '2026-07-08' },
   { slug: 'lift-plan-software-vs-appointed-person',                          date: '2026-07-08' },
   { slug: 'crane-lift-plan-requirements',                                     date: '2026-06-29' },
@@ -178,7 +178,7 @@ const BLOG_POSTS = [
   { slug: 'when-do-you-need-lift-plan',                                       date: '2026-07-08' },
   { slug: 'mobile-crane-vs-tower-crane',                                      date: '2026-01-28' },
   { slug: 'excavator-lift-plans-complete-guide',                              date: '2026-01-31' },
-  { slug: 'cpcs-appointed-person-guide',                                      date: '2026-07-08' },
+  { slug: 'cpcs-appointed-person-guide',                                      date: '2026-12-24' },
   { slug: 'common-lift-planning-mistakes',                                    date: '2026-05-22' },
   { slug: 'telehandler-lift-plans-complete-guide',                            date: '2026-06-11' },
   { slug: 'lorry-loader-lift-plans-guide',                                    date: '2026-09-15' },
@@ -210,8 +210,8 @@ const FILM_PAGES = {
   '/services/minimum-standards-training-videos': ['loading-offloading'],
 };
 const FILMS_ADDED = '2026-11-14';
-// Service pages that gained a new film on 24 Dec 2026.
-const NEW_FILM_PAGES = ['/services/steel-erection', '/services/mobile-crane-lift-plans'];
+// Service pages changed on 24 Dec 2026 (new films, titles and copy).
+const NEW_FILM_PAGES = ['/services/steel-erection', '/services/mobile-crane-lift-plans', '/services/excavator-lift-plans', '/services/telehandler-lift-plans', '/services/lorry-loader-lift-plans', '/services/appointed-person'];
 function filmVideos(loc) {
   const path = loc.replace(BASE_URL, '').replace(/\/$/, '');
   return (FILM_PAGES[path] || []).map(key => {

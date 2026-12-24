@@ -57,6 +57,14 @@ const nextConfig = {
         permanent: true,
       },
 
+      // A61 guide rewritten as red card vs blue card (24 Dec 2026): CPCS has no
+      // "Basic" or "Advanced" level for A61, so the old address moves with it.
+      {
+        source: '/blog/cpcs-a61-basic-vs-advanced',
+        destination: '/blog/cpcs-a61-red-vs-blue-card',
+        permanent: true,
+      },
+
       // ============================================
       // SOFTWARE PAGES REMOVED (Oct 2026)
       // ============================================

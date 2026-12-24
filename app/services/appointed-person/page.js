@@ -474,9 +474,14 @@ export default function AppointedPersonPage() {
                   >
                     CPCS A61 Appointed Person guide
                   </Link>{' '}
-                  covers the full duties under LOLER 1998 and BS 7121, the training routes to the A61
-                  ticket, and exactly when the law requires you to appoint one — useful context before
-                  you bring an Appointed Person onto a project.
+                  covers the card, what red and blue mean, and how to check one. Two shorter guides cover{' '}
+                  <Link href="/blog/do-you-need-an-appointed-person" className="text-amber-400 hover:text-amber-300 underline">
+                    what an Appointed Person is and when you need one
+                  </Link>{' '}
+                  and the{' '}
+                  <Link href="/blog/appointed-person-duties-responsibilities" className="text-amber-400 hover:text-amber-300 underline">
+                    main responsibilities of an Appointed Person
+                  </Link>.
                 </p>
                 <Link
                   href="/blog/cpcs-appointed-person-guide"

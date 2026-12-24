@@ -7,14 +7,14 @@ import ProofStrip from '@/components/ProofStrip'
 import LiftPlanVideo from '@/components/LiftPlanVideo'
 
 export const metadata = {
-  title: 'Telehandler Lift Plans UK | LOLER Compliant',
+  title: 'Telehandler Lift Plans UK, From £200 + VAT',
   description: 'CPCS Appointed Person telehandler lift plans from £200 + VAT. Suspended loads, work platforms and attachments, LOLER 1998 compliant.',
   keywords: 'telehandler lift plan, telehandler lifting operations, telescopic handler lift plan, telehandler suspended load, A77C, LOLER telehandler, CPCS appointed person',
   alternates: {
     canonical: 'https://www.rmtsafetysolutions.com/services/telehandler-lift-plans',
   },
   openGraph: {
-    title: 'Telehandler Lift Plans UK | LOLER Compliant',
+    title: 'Telehandler Lift Plans UK, From £200 + VAT',
     description: 'CPCS Appointed Person telehandler lift plans from £200 + VAT. Suspended loads, work platforms and attachments. Quote within 4 working hours.',
     url: 'https://www.rmtsafetysolutions.com/services/telehandler-lift-plans',
     images: ['/images/og-lift-planning.jpg'],

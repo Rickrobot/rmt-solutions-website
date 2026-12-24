@@ -213,7 +213,7 @@ const faqData = {
   ],
   'appointed-person-duties-responsibilities': [
     {
-      q: 'What are the duties of an Appointed Person?',
+      q: 'What are the main responsibilities of an Appointed Person?',
       a: 'Under BS 7121-1:2016 the Appointed Person has overall control of the lifting operation. Their duties include assessing the load and site, categorising the lift as basic, standard or complex, selecting the machine and accessories, producing the lift plan and risk assessment, assessing ground conditions, appointing a competent lifting team, establishing communication, confirming LOLER thorough examination certificates, briefing the team, and reviewing the operation.',
     },
     {
@@ -229,22 +229,22 @@ const faqData = {
       a: 'The employing organisation — the contractor responsible for the lifting operation — formally appoints a competent person to the role. In a contract lift the crane company provides the Appointed Person; in a standard crane hire or with own plant, the duty sits with the contractor doing the lifting, who can employ the competence or bring in an independent AP.',
     },
   ],
-  'cpcs-a61-basic-vs-advanced': [
+  'cpcs-a61-red-vs-blue-card': [
     {
-      q: 'What is the difference between A61 Basic and A61 Advanced?',
-      a: 'A61 Basic qualifies the holder to plan basic and standard lifting operations — routine single-machine lifts well within capacity in unexceptional conditions. A61 Advanced covers the full range including complex lifts: tandem and multi-crane operations, lifts over live infrastructure, heavy or awkward loads, and contract lift management. Many tier 1 contractors specify Advanced for crane work.',
+      q: 'What is the difference between a red and a blue CPCS A61 card?',
+      a: 'A red card is the Trained Operator card: the holder is trained and has passed the CPCS tests. A blue card is the Competent Operator card: the holder is trained and has also proved their competence at work, normally with an NVQ. LOLER 1998 requires lifts to be planned by a competent person, so the blue card is the stronger evidence.',
     },
     {
-      q: 'How long does the CPCS A61 course take?',
-      a: 'Course length varies by provider and level, but Appointed Person courses typically run around a week, combining classroom theory, practical planning scenarios and the CPCS technical tests. Achieving the competence the card is meant to evidence takes longer — BS 7121 treats competence as training plus knowledge plus experience.',
+      q: 'Can a red card holder write a lift plan?',
+      a: 'They can prepare one while gaining experience, but it should be checked and countersigned by a blue card holder before it is used. Some principal contractors will not accept a plan from a red card holder without that.',
     },
     {
-      q: 'Can an A61 Basic holder plan a mobile crane lift?',
-      a: 'Yes, if the operation is genuinely a basic or standard lift — a single crane, comfortably within capacity, no complicating site factors. Once the lift is complex (tandem lifting, lifting over occupied areas, near-capacity loads, restricted sites), it falls to an A61 Advanced holder with appropriate experience.',
+      q: 'Is there a CPCS A61 Basic or Advanced card?',
+      a: 'No. CPCS lists no endorsements or levels for A61 Appointed Person - Lifting Operations. The difference to look for is the Trained Operator (red) card or the Competent Operator (blue) card.',
     },
     {
-      q: 'How do you verify a CPCS A61 card?',
-      a: 'CPCS cards carry the category and level, and can be checked through the official CPCS card checking service. When reviewing a lift plan, checking the author’s card level against the lift category is a standard step — a complex lift planned by a Basic card holder is a common reason plans get rejected.',
+      q: 'How long does a CPCS A61 card last?',
+      a: 'The red Trained Operator card lasts two years and cannot be renewed; the holder is expected to move on to the blue card. The blue Competent Operator card lasts five years and can be renewed.',
     },
   ],
   'do-you-need-an-appointed-person': [
@@ -523,8 +523,8 @@ const faqData = {
       a: 'A CPCS A61 Appointed Person is the individual designated under LOLER 1998 Regulation 8 to plan a lifting operation, select the equipment and personnel, prepare the lift plan and ensure the lift is properly supervised. The CPCS A61 card is the UK industry-recognised qualification demonstrating that the holder is competent to fulfil the role under BS 7121.',
     },
     {
-      q: 'What is the difference between A61 Basic and A61 Advanced?',
-      a: 'A61 Basic qualifies the holder to plan routine lifts with mobile cranes, excavators, telehandlers and lorry loaders — covering standard and most basic lifts as defined in BS 7121-1. A61 Advanced extends competence to tower cranes, tandem lifts, complex lifts and operations requiring detailed engineering calculation. Any lift classified as complex under BS 7121 should be planned by an A61 Advanced holder.',
+      q: 'Should an Appointed Person hold a red or a blue CPCS card?',
+      a: 'Look for blue. A red card shows the holder is trained. A blue card shows they are trained and competent, and LOLER 1998 requires lifts to be planned by a competent person. A plan written by a red card holder should be checked and countersigned by a blue card holder.',
     },
     {
       q: 'When do you legally need a CPCS Appointed Person?',
@@ -536,7 +536,7 @@ const faqData = {
     },
     {
       q: 'How do you choose the right CPCS Appointed Person?',
-      a: 'Look for a valid CPCS A61 card (blue or red), the right level for your operation (Basic vs Advanced), relevant sector experience for your project type, clear communication, and a proactive approach to safety. Ask for examples of lift plans they have written and check that they understand the specific equipment and environment your project involves.',
+      a: 'Look for a valid blue CPCS A61 card, experience of the type of lift you need, relevant sector experience for your project type, clear communication, and a proactive approach to safety. Ask for examples of lift plans they have written and check that they understand the specific equipment and environment your project involves.',
     },
   ],
 };

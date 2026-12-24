@@ -50,8 +50,8 @@ export default function ResourcesPage() {
     {
       icon: Users,
       category: 'Roles',
-      title: 'CPCS Appointed Person: What They Do',
-      description: 'Understanding the A61 Appointed Person role in UK construction. What they do, when you need one, and LOLER compliance requirements.',
+      title: 'CPCS A61 Appointed Person Guide',
+      description: 'The A61 Appointed Person card for lifting operations: what red and blue mean, and how to check one before a lift.',
       readTime: '9 min read',
       slug: 'cpcs-appointed-person-guide',
     },

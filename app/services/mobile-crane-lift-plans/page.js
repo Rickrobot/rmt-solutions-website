@@ -9,13 +9,13 @@ import LiftDrawingExamples from '@/components/LiftDrawingExamples'
 import LiftPlanVideo from '@/components/LiftPlanVideo'
 
 export const metadata = {
-  title: 'Mobile Crane Lift Plans UK | BS 7121',
+  title: 'Mobile Crane Lift Plan Service UK, BS 7121',
   // SEO audit (May 2026): trimmed from 231 chars to ~155 to avoid SERP
   // truncation while keeping the core keywords (mobile crane lift plans,
   // CPCS Appointed Person, LOLER, BS 7121).
   // Fix #6, Jul 2026 SEO review: was 158 chars, three over the limit.
   description:
-    'CPCS Appointed Person mobile crane lift plans: load chart verification, ground bearing pressure and exclusion zones, to LOLER 1998 and BS 7121.',
+    'Mobile crane lift plans written by a CPCS Appointed Person: site visit, load chart checks, ground bearing, drawings to scale and a 4K film of the lift.',
   keywords: [
     'mobile crane lift plan',
     'mobile crane lift plans',
@@ -29,7 +29,7 @@ export const metadata = {
     canonical: 'https://www.rmtsafetysolutions.com/services/mobile-crane-lift-plans',
   },
   openGraph: {
-    title: 'Mobile Crane Lift Plans UK | LOLER & BS 7121 Compliant',
+    title: 'Mobile Crane Lift Plan Service UK, LOLER & BS 7121',
     description:
       'CPCS Appointed Person mobile crane lift plans for all duty types. Configuration-specific load charts, ground bearing calculations and exclusion zones to LOLER 1998 and BS 7121.',
     url: 'https://www.rmtsafetysolutions.com/services/mobile-crane-lift-plans',
@@ -90,10 +90,6 @@ const PAGE_FAQS = [
     a: 'Load weight, dimensions and lifting points; the crane make, model and proposed configuration if already chosen; a site plan showing the set-up position and any constraints; ground investigation data or the allowable bearing pressure; details of overhead and underground services; and the intended dates. If some of that is missing we will tell you what matters most and what can wait.',
   },
   {
-    q: 'What is a mobile crane lift plan?',
-    a: 'A mobile crane lift plan is the documented safe system of work for a crane lifting operation, required under LOLER 1998 Regulation 8. It records the verified load, the crane configuration and its load chart capacity at the working radius, ground bearing pressure calculations, rigging arrangements, exclusion zones, and the method statement for the lift. It is prepared by a competent person — in practice a CPCS A61 Appointed Person.',
-  },
-  {
     q: 'Do you need a site visit to plan a mobile crane lift?',
     a: 'For mobile crane operations a site visit is usually included, because ground conditions, access, set-up position and proximity hazards have to be assessed on the ground rather than from drawings alone. Straightforward lifts with full site information and good photographs can sometimes be planned remotely, but we confirm the scope on every enquiry.',
   },
@@ -136,6 +132,7 @@ export default function MobileCraneLiftPlansPage() {
     'Set-up position, access route and travel path assessment',
     'Method statement and lift supervisor briefing pack',
     'Proximity hazard assessment — overhead lines, structures, public and live highways',
+    'Elevation, plan, rigging and 3D drawings to scale, and a 4K film of the lift for the team briefing',
   ]
 
   const dutyTypes = [
@@ -217,6 +214,52 @@ export default function MobileCraneLiftPlansPage() {
         </div>
       </section>
       <ProofStrip id="rooney" />
+
+      {/* Plain answer first (24 Dec 2026): Google was showing the free template
+          page for "mobile crane lift plan" and never this one. The definition
+          moved up from the FAQs, with a real worked figure from the LTM 1040
+          example plan shown in the film below. */}
+      <section className="py-20 bg-slate-950">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-start">
+          <div>
+            <h2 className="font-display text-3xl sm:text-4xl font-bold text-white mb-6">What is a mobile crane lift plan?</h2>
+            <p className="text-gray-300 text-lg leading-relaxed mb-4">
+              A mobile crane lift plan is the written safe system of work for a crane lift. It shows the load, the
+              crane and how it is set up, what the crane can lift at that radius, the ground under the outriggers, the
+              rigging, the exclusion zone and who does what.
+            </p>
+            <p className="text-gray-300 leading-relaxed mb-4">
+              LOLER 1998 Regulation 8 requires every lifting operation to be properly planned by a competent person. On
+              UK sites that is normally a CPCS A61 Appointed Person.
+            </p>
+            <p className="text-gray-300 leading-relaxed">
+              We visit the site, choose the crane position, and turn the crane so the lifts are made over the rear or
+              the sides, not over the front. If you only need a blank form, use our{' '}
+              <Link href="/resources/mobile-crane-lift-plan-templates" className="text-amber-400 hover:text-amber-300 underline">
+                free mobile crane lift plan template
+              </Link>.
+            </p>
+          </div>
+          <div className="bg-slate-900 rounded-3xl p-8 border border-slate-700/50">
+            <h3 className="font-display text-2xl font-bold text-white mb-2">Example: what the plan proves</h3>
+            <p className="text-gray-400 mb-6">From our example rooftop lift, shown in the film below.</p>
+            <dl className="divide-y divide-slate-800 border-y border-slate-800">
+              {[
+                ['Crane', 'Liebherr LTM 1040-2.1, 20.3 m boom, 6.5 t counterweight'],
+                ['Load', '1,800 kg air handling unit'],
+                ['Gross load', '1,918 kg with the lifting tackle'],
+                ['Radius', '8 m pick, 14 m landing, checked at 15 m'],
+                ['Utilisation', '40.9% of the Liebherr EN 13000 duty chart'],
+              ].map(([k, v]) => (
+                <div key={k} className="py-3 grid grid-cols-3 gap-4">
+                  <dt className="text-gray-400">{k}</dt>
+                  <dd className="col-span-2 text-white">{v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </div>
+      </section>
 
       {/* 3D lift plan video (Nov 2026) - also on its own watch page */}
       <LiftPlanVideo slug="ltm1040-rooftop-plant-lift-plan-3d" />

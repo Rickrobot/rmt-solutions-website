@@ -8,7 +8,7 @@ import RelatedServices from '@/components/RelatedServices'
 import ProofStrip from '@/components/ProofStrip'
 
 export const metadata = {
-  title: 'Excavator Lift Plans UK | ISO 10567 & LOLER',
+  title: 'Excavator Lift Plans UK, From £200 + VAT',
   // Fix #6, Jul 2026 SEO review: this is the strongest page on the site
   // (4,000+ words) and it had the shortest description of any page at 121
   // chars, wasting roughly 30 characters of SERP real estate.
@@ -18,7 +18,7 @@ export const metadata = {
     canonical: 'https://www.rmtsafetysolutions.com/services/excavator-lift-plans',
   },
   openGraph: {
-    title: 'Excavator Lift Plans UK | ISO 10567 & LOLER',
+    title: 'Excavator Lift Plans UK, From £200 + VAT',
     description: 'CPCS Appointed Person excavator lift plans from £200 + VAT. Quote within 4 working hours, plan delivered in 24–48 hours.',
     url: 'https://www.rmtsafetysolutions.com/services/excavator-lift-plans',
     images: ['/images/og-lift-planning.jpg'],

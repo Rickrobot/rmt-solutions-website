@@ -1,0 +1,19 @@
+ROUND 23 - 24 December 2026: winning back the buying searches
+==============================================================
+- Price in the page titles: excavator, telehandler, lorry loader (From GBP 200 + VAT)
+- Three Appointed Person guides were competing with each other. Each now has one job:
+  /blog/do-you-need-an-appointed-person       what an Appointed Person is
+  /blog/appointed-person-duties-responsibilities   main responsibilities
+  /blog/cpcs-appointed-person-guide           the CPCS A61 card
+  All three point to /services/appointed-person
+- CPCS guide: red and blue card wording corrected
+- Mobile crane page: plain answer and a worked example at the top, new title. It had no UK
+  impressions in three months; Google was showing the free template instead
+CHECK mid-January 2027 in Search Console: clicks and phone positions.
+
+CARD COLOURS (Ricky, 24 December)
+- The site described A61 "Basic" and "Advanced" levels. CPCS lists none (Category Information, March 2026).
+  Guide rewritten as /blog/cpcs-a61-red-vs-blue-card; the old address redirects to it.
+- Red = trained. Blue = trained and competent. LOLER Regulation 8 asks for a competent person.
+- A61 NVQ corrected from Level 4 to Level 5.
+- Exact LOLER and HSE extracts on training and competence added, each with its source and paragraph.

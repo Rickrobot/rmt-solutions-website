@@ -92,7 +92,7 @@ const faqs = [
   },
   {
     q: 'What is the difference between a basic, standard and complex lift?',
-    a: 'A basic lift is routine and repetitive, and a generic plan or schedule of common lifts may be used — provided it is reviewed against the actual site first. A standard lift needs a site-specific written lift plan by an Appointed Person, briefed to the whole lifting team before work starts. A complex lift needs a detailed, lift-specific written plan prepared by an Appointed Person with competence appropriate to the lift, commonly CPCS A61 Advanced. A generic plan is never sufficient for a complex lift.',
+    a: 'A basic lift is routine and repetitive, and a generic plan or schedule of common lifts may be used — provided it is reviewed against the actual site first. A standard lift needs a site-specific written lift plan by an Appointed Person, briefed to the whole lifting team before work starts. A complex lift needs a detailed, lift-specific written plan prepared by an Appointed Person with competence appropriate to the lift, normally a blue CPCS A61 card and experience of that type of lift. A generic plan is never sufficient for a complex lift.',
   },
   {
     q: 'When planning a lift, what is the first thing you should do?',
