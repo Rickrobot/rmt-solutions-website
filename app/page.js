@@ -6,6 +6,7 @@ import { FileText, Building2, Layers, ArrowRight, Phone, Quote } from 'lucide-re
 import { getTestimonial, testimonials } from '@/lib/testimonials'
 import ServiceCard from '@/components/ui/ServiceCard'
 import StatCard from '@/components/ui/StatCard'
+import HeroLoop from '@/components/HeroLoop'
 import CaseStudyCard from '@/components/ui/CaseStudyCard'
 import SectionHeader from '@/components/ui/SectionHeader'
 import CredentialChips from '@/components/CredentialChips'
@@ -288,13 +289,14 @@ export default function HomePage() {
        <div className="hero-stage relative min-h-[100svh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="/images/mobile-crane-steel-erection.webp"
-            alt="Mobile crane lifting steel at construction site - Professional LOLER compliant lift planning services UK"
+            src="/images/tawd-valley-junction-4-film-still.jpg"
+            alt="Aerial drone view, filmed by RMT Solutions, of steel frames going up at Junction 4 of the M58, Skelmersdale"
             fill
-            className="object-cover object-[70%_center]"
+            className="object-cover"
             sizes="100vw"
             priority
           />
+          <HeroLoop src="/videos/tawd-valley-junction-4-loop.mp4" />
         </div>
         <div className="hero-scrim absolute inset-0" />
 
