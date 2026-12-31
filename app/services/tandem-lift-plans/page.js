@@ -237,6 +237,35 @@ export default function TandemLiftPlansPage() {
             <p className="text-gray-400 text-base">Two cranes sharing one bridge beam, from the pick off the trailer to the set-down. Example job on a fictional site, not for use on site.</p>
           </figcaption>
         </figure>
+        <div className="max-w-[1560px] mx-auto px-5 sm:px-8 lg:px-12 pb-16 sm:pb-24 grid md:grid-cols-3 gap-x-8 gap-y-12">
+          <figure>
+            <a href="/images/lift-drawing-examples/tandem-lift-plan-elevation-drawing.webp" target="_blank" rel="noopener noreferrer" className="block bg-white shadow-[0_24px_60px_-28px_rgb(11_34_51/0.45)]" aria-label="Open the example tandem lift elevation drawing at full size">
+              <Image src="/images/lift-drawing-examples/tandem-lift-plan-elevation-drawing.webp" alt="RMT tandem lift elevation drawing: two Liebherr LTM 1100-4.2 cranes with a bridge beam on both hooks, radii, heights and load share table, example job" width={2382} height={1685} sizes="(max-width: 767px) 100vw, 33vw" className="w-full h-auto" />
+            </a>
+            <figcaption className="pt-5">
+              <p className="font-display text-white text-2xl lg:text-3xl font-semibold leading-tight">Elevation</p>
+              <p className="text-gray-400 text-base mt-2">Both cranes side on, with each radius, boom and hook height, and the load share and de-rated capacity at every stage.</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="/images/lift-drawing-examples/tandem-lift-plan-plan-drawing.webp" target="_blank" rel="noopener noreferrer" className="block bg-white shadow-[0_24px_60px_-28px_rgb(11_34_51/0.45)]" aria-label="Open the example tandem lift plan drawing at full size">
+              <Image src="/images/lift-drawing-examples/tandem-lift-plan-plan-drawing.webp" alt="RMT tandem lift plan drawing: crane positions, tail swings, load path and exclusion zone barrier, example job" width={2382} height={1685} sizes="(max-width: 767px) 100vw, 33vw" className="w-full h-auto" />
+            </a>
+            <figcaption className="pt-5">
+              <p className="font-display text-white text-2xl lg:text-3xl font-semibold leading-tight">Plan</p>
+              <p className="text-gray-400 text-base mt-2">Where each crane stands, the tail swings, the way the beam travels and one barrier round the whole operation.</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="/images/lift-drawing-examples/tandem-lift-plan-rigging-drawing.webp" target="_blank" rel="noopener noreferrer" className="block bg-white shadow-[0_24px_60px_-28px_rgb(11_34_51/0.45)]" aria-label="Open the example tandem lift rigging drawing at full size">
+              <Image src="/images/lift-drawing-examples/tandem-lift-plan-rigging-drawing.webp" alt="RMT tandem lift rigging drawing: chain slings on each crane hook with sling angles and gear schedule, example job" width={2382} height={1685} sizes="(max-width: 767px) 100vw, 33vw" className="w-full h-auto" />
+            </a>
+            <figcaption className="pt-5">
+              <p className="font-display text-white text-2xl lg:text-3xl font-semibold leading-tight">Rigging on each hook</p>
+              <p className="text-gray-400 text-base mt-2">The slings, shackles and lifting points on each crane, with sling angles and the load on every leg.</p>
+            </figcaption>
+          </figure>
+        </div>
       </section>
       <ProofStrip id="bibby" />
 
