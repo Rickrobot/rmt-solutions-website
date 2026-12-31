@@ -290,7 +290,7 @@ export default function HomePage() {
             src="/images/mobile-crane-steel-erection.webp"
             alt="Mobile crane lifting steel at construction site - Professional LOLER compliant lift planning services UK"
             fill
-            className="object-cover opacity-30"
+            className="object-cover opacity-[0.07] grayscale"
             priority
           />
           <div className="absolute inset-0 construction-pattern" />
@@ -317,7 +317,7 @@ export default function HomePage() {
                   "lift planning services UK" now belongs to /services/lift-plans;
                   the homepage leads on LOLER + Appointed Person instead, which is
                   also what the <title> and meta description already targeted. */}
-              <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.1] mb-6 sm:mb-8">
+              <h1 className="font-display text-4xl sm:text-6xl lg:text-[4.25rem] font-extrabold leading-[1.05] mb-6 sm:mb-8">
                 <span className="text-white">LOLER-Compliant</span>
                 <br />
                 <span className="gradient-text">Lift Plans</span>
@@ -338,8 +338,8 @@ export default function HomePage() {
                   crane work needs a site visit and is quoted per job. */}
               <ul className="flex flex-wrap gap-2 mb-8 text-sm" aria-label="Prices and turnaround">
                 <li className="rounded-full bg-amber-500 px-3 py-1.5 font-bold text-slate-900">Lift plans £200 + VAT</li>
-                <li className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-gray-200">Reviews back in 24 hours</li>
-                <li className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-gray-200">Plans in 48 hours</li>
+                <li className="rounded-full border border-veil/20 bg-veil/10 px-3 py-1.5 text-gray-200">Reviews back in 24 hours</li>
+                <li className="rounded-full border border-veil/20 bg-veil/10 px-3 py-1.5 text-gray-200">Plans in 48 hours</li>
               </ul>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -364,7 +364,7 @@ export default function HomePage() {
             {/* Oct 2026: a drawing from an RMT lift plan in the first screen,
                 instead of four number boxes. The drawings are the clearest
                 proof of the quality of the work, and they sat halfway down. */}
-            <figure className="relative rounded-3xl overflow-hidden border border-slate-700/60 bg-slate-900/80 shadow-2xl amber-glow">
+            <figure className="relative rounded-3xl overflow-hidden border-2 border-ink bg-slate-800 shadow-[10px_10px_0_rgb(var(--ink)/0.12)]">
               <Link href="/services/excavator-lift-plans#drawing-examples" className="block bg-white p-2 sm:p-3" aria-label="See the excavator lift plan drawing examples">
                 <Image
                   src="/images/lift-drawing-examples/excavator-elevation.webp"

@@ -2,6 +2,97 @@
 @tailwind components;
 @tailwind utilities;
 
+/* LOOK (Dec 2026): colour values behind the Tailwind names. See tailwind.config.js. */
+:root {
+  --ink: 20 50 74;
+  --veil: 20 50 74;
+  --text-strong: 20 50 74;
+  --slate-950: 244 246 243;
+  --slate-900: 236 240 234;
+  --slate-850: 255 255 255;
+  --slate-800: 255 255 255;
+  --slate-700: 221 228 222;
+  --slate-600: 195 206 198;
+  --slate-500: 98 117 133;
+  --slate-400: 82 104 122;
+  --slate-300: 52 78 96;
+  --slate-200: 31 59 80;
+  --slate-100: 20 50 74;
+  --tslate-950: 20 50 74;
+  --tslate-900: 20 50 74;
+  --tslate-850: 20 50 74;
+  --tslate-800: 20 50 74;
+  --tslate-700: 35 66 90;
+  --tslate-600: 58 86 107;
+  --bslate-900: 221 228 222;
+  --bslate-800: 143 161 171;
+  --bslate-700: 20 50 74;
+  --bslate-600: 20 50 74;
+  --gray-100: 20 50 74;
+  --gray-200: 31 59 80;
+  --gray-300: 47 73 92;
+  --gray-400: 77 99 117;
+  --gray-500: 98 117 133;
+  --gray-600: 126 142 153;
+  --amber-300: 181 224 122;
+  --amber-400: 154 209 74;
+  --amber-500: 141 198 59;
+  --amber-600: 111 174 34;
+  --amber-700: 79 138 22;
+  --tamber-300: 63 122 20;
+  --tamber-400: 63 122 20;
+  --tamber-500: 63 122 20;
+  --tamber-600: 47 100 16;
+  --tamber-700: 47 100 16;
+  --temerald-200: 23 96 61;
+  --temerald-300: 23 96 61;
+  --temerald-400: 27 110 70;
+  --tred-100: 143 29 20;
+  --tred-200: 143 29 20;
+  --tred-300: 163 36 26;
+  --tred-400: 180 35 24;
+  --tgreen-400: 47 122 31;
+}
+.on-ink {
+  --veil: 255 255 255;
+  --text-strong: 255 255 255;
+  --slate-950: 14 37 54;
+  --slate-900: 20 50 74;
+  --slate-850: 24 58 84;
+  --slate-800: 27 63 92;
+  --slate-700: 43 82 112;
+  --slate-600: 63 103 133;
+  --slate-500: 143 166 184;
+  --slate-400: 169 188 202;
+  --slate-300: 201 214 223;
+  --slate-200: 225 232 237;
+  --slate-100: 241 245 247;
+  --bslate-900: 27 63 92;
+  --bslate-800: 43 82 112;
+  --bslate-700: 63 103 133;
+  --bslate-600: 85 128 159;
+  --gray-100: 243 244 246;
+  --gray-200: 229 231 235;
+  --gray-300: 209 217 224;
+  --gray-400: 169 188 202;
+  --gray-500: 143 166 184;
+  --gray-600: 111 135 153;
+  --tamber-300: 181 224 122;
+  --tamber-400: 154 209 74;
+  --tamber-500: 154 209 74;
+  --tamber-600: 141 198 59;
+  --tamber-700: 141 198 59;
+  --temerald-200: 167 243 208;
+  --temerald-300: 110 231 183;
+  --temerald-400: 52 211 153;
+  --tred-100: 254 226 226;
+  --tred-200: 254 202 202;
+  --tred-300: 252 165 165;
+  --tred-400: 248 113 113;
+  --tgreen-400: 74 222 128;
+  color: rgb(var(--gray-100));
+}
+
 /*
   PERFORMANCE FIX (SEO audit, May 2026):
   The render-blocking `@import url('https://fonts.googleapis.com/...')` that
@@ -13,29 +104,45 @@
 */
 
 @layer base {
+  /* Drawing-sheet page: paper with a faint 48px grid. Full-width page sections
+     that used the old page colour are let through so the grid shows. */
+  body {
+    background-color: rgb(var(--slate-950));
+    background-image:
+      linear-gradient(rgb(var(--slate-700) / 0.75) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(var(--slate-700) / 0.75) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  section.bg-slate-950, main.bg-slate-950, body > div.bg-slate-950 { background-color: transparent; }
+  .on-ink section.bg-slate-950, section.on-ink.bg-slate-950 { background-color: rgb(var(--slate-950)); }
+  /* Small capital labels are set in the drawing-office mono face. */
+  .uppercase.tracking-wide, .uppercase.tracking-wider, .uppercase.tracking-widest, .font-mono, .font-mono * {
+    font-family: var(--font-mono), 'IBM Plex Mono', ui-monospace, monospace;
+  }
   * {
-    font-family: var(--font-body), 'Plus Jakarta Sans', sans-serif;
+    font-family: var(--font-body), 'Archivo', sans-serif;
   }
 
   h1, h2, h3, h4, .font-display {
-    font-family: var(--font-display), 'Space Grotesk', sans-serif;
+    font-family: var(--font-display), 'Archivo', sans-serif;
+    letter-spacing: -0.015em;
   }
 }
 
 @layer components {
   .hero-overlay {
-    background: linear-gradient(135deg, rgba(15,23,42,0.95) 0%, rgba(30,41,59,0.85) 50%, rgba(15,23,42,0.95) 100%);
+    background: linear-gradient(135deg, rgb(var(--slate-950) / 0.95) 0%, rgb(var(--slate-900) / 0.85) 50%, rgb(var(--slate-950) / 0.95) 100%);
   }
 
   .grid-bg {
     background-image:
-      linear-gradient(rgba(251,191,36,0.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(251,191,36,0.03) 1px, transparent 1px);
+      linear-gradient(rgb(var(--ink) / 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(var(--ink) / 0.07) 1px, transparent 1px);
     background-size: 60px 60px;
   }
 
   .amber-glow {
-    box-shadow: 0 0 40px rgba(245, 158, 11, 0.15);
+    box-shadow: 0 0 40px rgb(var(--amber-500) / 0.18);
   }
 
   .card-hover {
@@ -43,28 +150,28 @@
   }
 
   .card-hover:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+    transform: translateY(-4px);
+    box-shadow: 6px 6px 0 rgb(var(--ink) / 0.9);
   }
 
   .stat-card {
-    background: linear-gradient(135deg, rgba(30,41,59,0.6) 0%, rgba(15,23,42,0.8) 100%);
+    background: rgb(var(--slate-800));
     backdrop-filter: blur(10px);
   }
 
   .construction-pattern {
-    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23fbbf24' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2314324A' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
   }
 
   .gradient-text {
-    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #d97706 100%);
+    background: linear-gradient(135deg, rgb(var(--tamber-400)) 0%, rgb(var(--tamber-600)) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
   .btn-primary {
-    @apply bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-900 px-8 py-4 rounded-xl font-bold transition shadow-lg shadow-amber-500/20;
+    @apply bg-amber-500 hover:bg-amber-400 text-slate-900 px-8 py-4 rounded-xl font-bold transition border-2 border-ink;
   }
 
   .btn-secondary {
@@ -77,50 +184,72 @@
     transition-duration: 400ms;
   }
 }
+/* LOOK (Dec 2026): flat buttons with a drawn outline, in place of soft gradients. */
+.bg-gradient-to-r.from-amber-500, .bg-gradient-to-r.from-amber-400, .bg-gradient-to-br.from-amber-500, .bg-gradient-to-br.from-amber-400.to-amber-600 {
+  background-image: none;
+  background-color: rgb(var(--amber-500));
+  box-shadow: inset 0 0 0 2px rgb(var(--ink));
+}
+.bg-gradient-to-r.from-amber-500:hover, .bg-gradient-to-r.from-amber-400:hover { background-color: rgb(var(--amber-400)); }
+.btn-secondary { border-color: rgb(var(--ink)); background-color: rgb(var(--slate-800)); }
+/* Photo headers: a paper wash strong enough to read navy text over. */
+.hero-overlay { background: linear-gradient(90deg, rgb(var(--slate-950) / 0.97) 0%, rgb(var(--slate-950) / 0.9) 45%, rgb(var(--slate-950) / 0.55) 100%); }
+h1, h2 { font-weight: 800; }
+/* Header photos sat at 20-40% over a dark bar. On paper they are faded in from
+   the right so the heading and text on the left stay on clean paper. */
+img.object-cover.opacity-20, img.object-cover.opacity-30, img.object-cover.opacity-40 {
+  opacity: 0.5;
+  filter: saturate(0.8);
+  -webkit-mask-image: linear-gradient(90deg, transparent 35%, #000 85%);
+  mask-image: linear-gradient(90deg, transparent 35%, #000 85%);
+}
+@media (max-width: 1023px) {
+  img.object-cover.opacity-20, img.object-cover.opacity-30, img.object-cover.opacity-40 { opacity: 0.14; -webkit-mask-image: none; mask-image: none; }
+}
 /* Blog Post Prose Styling */
 .prose-custom {
-  color: #d1d5db; /* gray-300 */
+  color: rgb(var(--gray-300)); /* gray-300 */
   line-height: 1.75;
 }
 
 .prose-custom p {
   margin-bottom: 1.5rem;
-  color: #d1d5db;
+  color: rgb(var(--gray-300));
 }
 
 .prose-custom p.lead {
   font-size: 1.25rem;
   line-height: 1.6;
-  color: #e5e7eb;
+  color: rgb(var(--gray-200));
   margin-bottom: 2rem;
   font-weight: 500;
 }
 
 .prose-custom h2 {
-  font-family: var(--font-display), 'Space Grotesk', system-ui, sans-serif;
+  font-family: var(--font-display), 'Archivo', system-ui, sans-serif;
   font-size: 2rem;
   font-weight: 700;
-  color: #ffffff;
+  color: rgb(var(--text-strong));
   margin-top: 3rem;
   margin-bottom: 1.5rem;
   padding-bottom: 0.75rem;
-  border-bottom: 2px solid #334155;
+  border-bottom: 2px solid rgb(var(--bslate-800));
 }
 
 .prose-custom h3 {
-  font-family: var(--font-display), 'Space Grotesk', system-ui, sans-serif;
+  font-family: var(--font-display), 'Archivo', system-ui, sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
-  color: #ffffff;
+  color: rgb(var(--text-strong));
   margin-top: 2.5rem;
   margin-bottom: 1rem;
 }
 
 .prose-custom h4 {
-  font-family: var(--font-display), 'Space Grotesk', system-ui, sans-serif;
+  font-family: var(--font-display), 'Archivo', system-ui, sans-serif;
   font-size: 1.25rem;
   font-weight: 600;
-  color: #f59e0b; /* amber-500 */
+  color: rgb(var(--tamber-500)); /* amber-500 */
   margin-top: 2rem;
   margin-bottom: 0.75rem;
 }
@@ -129,14 +258,14 @@
   list-style-type: disc;
   margin-left: 1.5rem;
   margin-bottom: 1.5rem;
-  color: #d1d5db;
+  color: rgb(var(--gray-300));
 }
 
 .prose-custom ol {
   list-style-type: decimal;
   margin-left: 1.5rem;
   margin-bottom: 1.5rem;
-  color: #d1d5db;
+  color: rgb(var(--gray-300));
 }
 
 .prose-custom li {
@@ -145,22 +274,22 @@
 }
 
 .prose-custom li::marker {
-  color: #f59e0b; /* amber-500 */
+  color: rgb(var(--tamber-500)); /* amber-500 */
 }
 
 .prose-custom strong {
-  color: #ffffff;
+  color: rgb(var(--text-strong));
   font-weight: 600;
 }
 
 .prose-custom a {
-  color: #f59e0b; /* amber-500 */
+  color: rgb(var(--tamber-500)); /* amber-500 */
   text-decoration: none;
   transition: color 0.2s;
 }
 
 .prose-custom a:hover {
-  color: #fbbf24; /* amber-400 */
+  color: rgb(var(--tamber-400)); /* amber-400 */
 }
 
 /* Amber call-to-action buttons inside post bodies (Nov 2026): the link
@@ -168,12 +297,12 @@
    words did not show. Keep button text dark. */
 .prose-custom a.bg-amber-500,
 .prose-custom a.bg-amber-500:hover {
-  color: #0f172a; /* slate-900 */
+  color: rgb(var(--slate-900)); /* slate-900 */
 }
 
 .prose-custom code {
-  background-color: #1e293b; /* slate-800 */
-  color: #f59e0b;
+  background-color: rgb(var(--slate-900)); /* slate-800 */
+  color: rgb(var(--tamber-500));
   padding: 0.25rem 0.5rem;
   border-radius: 0.375rem;
   font-size: 0.875rem;
@@ -181,29 +310,29 @@
 }
 
 .prose-custom blockquote {
-  border-left: 4px solid #f59e0b;
+  border-left: 4px solid rgb(var(--tamber-500));
   padding-left: 1.5rem;
   margin: 2rem 0;
   font-style: italic;
-  color: #9ca3af;
+  color: rgb(var(--gray-400));
 }
 
 /* Custom callout boxes */
 .prose-custom .callout {
-  background-color: rgba(15, 23, 42, 0.5); /* slate-900/50 */
-  border: 1px solid rgba(245, 158, 11, 0.3); /* amber-500/30 */
+  background-color: rgb(var(--slate-900)); /* slate-900/50 */
+  border: 1px solid rgb(var(--amber-500) / 0.5); /* amber-500/30 */
   border-radius: 1rem;
   padding: 2rem;
   margin: 3rem 0;
 }
 
 .prose-custom .callout h3 {
-  color: #f59e0b;
+  color: rgb(var(--tamber-500));
   margin-top: 0;
 }
 
 .prose-custom .callout p {
-  color: #d1d5db;
+  color: rgb(var(--gray-300));
 }
 
 /* Responsive images */
@@ -227,7 +356,7 @@
   margin-top: 0.75rem;
   font-size: 0.875rem;
   line-height: 1.5;
-  color: #94a3b8;
+  color: rgb(var(--slate-400));
   text-align: center;
   font-style: italic;
 }
@@ -240,20 +369,20 @@
 }
 
 .prose-custom th {
-  background-color: #1e293b;
-  color: #f59e0b;
+  background-color: rgb(var(--slate-900));
+  color: rgb(var(--tamber-500));
   padding: 0.75rem;
   text-align: left;
   font-weight: 600;
-  border-bottom: 2px solid #334155;
+  border-bottom: 2px solid rgb(var(--bslate-800));
 }
 
 .prose-custom td {
   padding: 0.75rem;
-  border-bottom: 1px solid #334155;
-  color: #d1d5db;
+  border-bottom: 1px solid rgb(var(--bslate-800));
+  color: rgb(var(--gray-300));
 }
 
 .prose-custom tr:hover {
-  background-color: rgba(30, 41, 59, 0.3);
+  background-color: rgb(var(--slate-900));
 }

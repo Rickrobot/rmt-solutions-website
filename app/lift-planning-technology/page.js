@@ -200,7 +200,7 @@ export default function LiftPlanningTechnologyPage() {
             <figcaption className="px-5 py-3 text-sm text-gray-400">Manitou MRT 2660 from our own 3D plant library</figcaption>
           </figure>
           </div>
-          <dl className="grid grid-cols-2 lg:grid-cols-4 gap-6 border-t border-white/15 pt-8">
+          <dl className="grid grid-cols-2 lg:grid-cols-4 gap-6 border-t border-veil/15 pt-8">
             {STATS.map((s) => (
               <div key={s.l} className="flex flex-col-reverse justify-end">
                 <dt className="text-sm text-slate-300 mt-1">{s.l}</dt>

@@ -109,15 +109,15 @@ export default function TradeRamsPage({ params }) {
           <p className="text-xl text-slate-300 max-w-3xl mb-8">{t.intro}</p>
 
           <div className="flex flex-wrap gap-3 mb-8">
-            <div className="flex items-center gap-2 bg-white/10 backdrop-blur px-4 py-2 rounded-full border border-white/20">
+            <div className="flex items-center gap-2 bg-veil/10 backdrop-blur px-4 py-2 rounded-full border border-veil/20">
               <Clock className="w-4 h-4 text-amber-400" />
               <span className="text-sm">24&ndash;48hr turnaround</span>
             </div>
-            <div className="flex items-center gap-2 bg-white/10 backdrop-blur px-4 py-2 rounded-full border border-white/20">
+            <div className="flex items-center gap-2 bg-veil/10 backdrop-blur px-4 py-2 rounded-full border border-veil/20">
               <ShieldCheck className="w-4 h-4 text-amber-400" />
               <span className="text-sm">18-point compliance standard</span>
             </div>
-            <div className="flex items-center gap-2 bg-white/10 backdrop-blur px-4 py-2 rounded-full border border-white/20">
+            <div className="flex items-center gap-2 bg-veil/10 backdrop-blur px-4 py-2 rounded-full border border-veil/20">
               <CheckCircle2 className="w-4 h-4 text-amber-400" />
               <span className="text-sm">Resubmission included</span>
             </div>
@@ -132,7 +132,7 @@ export default function TradeRamsPage({ params }) {
             </Link>
             <a
               href="tel:+447803808093"
-              className="bg-white/10 hover:bg-white/20 text-white px-8 py-3 rounded-lg font-medium transition-colors inline-flex items-center gap-2"
+              className="bg-veil/10 hover:bg-veil/20 text-white px-8 py-3 rounded-lg font-medium transition-colors inline-flex items-center gap-2"
             >
               <PhoneCall className="w-4 h-4" />
               07803 808093
@@ -301,7 +301,7 @@ export default function TradeRamsPage({ params }) {
             </Link>
             <a
               href="tel:+447803808093"
-              className="bg-white/10 hover:bg-white/20 text-white px-8 py-3 rounded-lg font-medium transition-colors inline-flex items-center gap-2"
+              className="bg-veil/10 hover:bg-veil/20 text-white px-8 py-3 rounded-lg font-medium transition-colors inline-flex items-center gap-2"
             >
               <PhoneCall className="w-4 h-4" />
               07803 808093

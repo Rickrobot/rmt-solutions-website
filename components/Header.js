@@ -70,7 +70,7 @@ export default function Header() {
   }
 
   return (
-    <nav className="fixed w-full z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800/50">
+    <nav className="fixed w-full z-50 bg-slate-950/95 backdrop-blur-md border-b-2 border-ink">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Logo — the approved RMT Solutions vector master (Oct 2026). It was
@@ -79,7 +79,7 @@ export default function Header() {
               disappear on this dark bar, so it sits on a white plate rather
               than being recoloured. */}
           <Link href="/" className="flex items-center flex-shrink-0" aria-label="RMT Solutions — home">
-            <span className="flex items-center bg-white rounded-xl px-2.5 py-1.5 shadow-lg shadow-black/30">
+            <span className="flex items-center bg-white rounded-xl px-2.5 py-1.5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/rmt-logo.svg"

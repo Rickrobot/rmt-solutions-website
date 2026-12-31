@@ -250,13 +250,13 @@ export default function WhyRmtSolutionsPage() {
             </Link>
             <a
               href="tel:+447803808093"
-              className="bg-white/10 hover:bg-white/20 text-white px-8 py-3 rounded-lg font-medium transition-colors inline-flex items-center gap-2"
+              className="bg-veil/10 hover:bg-veil/20 text-white px-8 py-3 rounded-lg font-medium transition-colors inline-flex items-center gap-2"
             >
               <PhoneCall className="w-4 h-4" aria-hidden="true" />
               07803 808093
             </a>
           </div>
-          <dl className="grid grid-cols-2 lg:grid-cols-4 gap-6 border-t border-white/15 pt-8 max-w-5xl">
+          <dl className="grid grid-cols-2 lg:grid-cols-4 gap-6 border-t border-veil/15 pt-8 max-w-5xl">
             {[
               { v: '24–48 hrs', l: 'Typical review turnaround' },
               { v: '19-point', l: 'Review on every plan, CAT A or CAT B' },
@@ -513,7 +513,7 @@ export default function WhyRmtSolutionsPage() {
             </Link>
             <a
               href="tel:+447803808093"
-              className="bg-white/10 hover:bg-white/20 text-white px-8 py-3 rounded-lg font-medium transition-colors inline-flex items-center gap-2"
+              className="bg-veil/10 hover:bg-veil/20 text-white px-8 py-3 rounded-lg font-medium transition-colors inline-flex items-center gap-2"
             >
               <PhoneCall className="w-4 h-4" aria-hidden="true" />
               07803 808093

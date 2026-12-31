@@ -124,7 +124,7 @@ export default function AerialSiteSurveysPage() {
             <Link href="/contact" className="bg-amber-500 hover:bg-amber-400 text-slate-900 font-semibold px-8 py-3 rounded-lg font-medium transition-colors">
               Request a Quote
             </Link>
-            <a href="tel:+447803808093" className="bg-white/10 hover:bg-white/20 text-white px-8 py-3 rounded-lg font-medium transition-colors">
+            <a href="tel:+447803808093" className="bg-veil/10 hover:bg-veil/20 text-white px-8 py-3 rounded-lg font-medium transition-colors">
               Call: 07803 808093
             </a>
           </div>
@@ -494,7 +494,7 @@ export default function AerialSiteSurveysPage() {
             <Link href="/contact" className="px-8 py-3 rounded-lg font-medium transition-colors bg-amber-500 text-slate-900 font-semibold hover:bg-amber-400">
               Request a Quote
             </Link>
-            <a href="tel:+447803808093" className="bg-white/20 hover:bg-white/30 text-white px-8 py-3 rounded-lg font-medium transition-colors">
+            <a href="tel:+447803808093" className="bg-veil/20 hover:bg-veil/30 text-white px-8 py-3 rounded-lg font-medium transition-colors">
               Call: 07803 808093
             </a>
           </div>

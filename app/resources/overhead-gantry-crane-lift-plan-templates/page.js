@@ -45,7 +45,7 @@ export default function OverheadCraneTemplatesPage() {
             </a>
             <Link
               href="/services/overhead-gantry-crane-lift-plans"
-              className="bg-white/10 hover:bg-white/20 text-white border border-white/20 px-8 py-3 rounded-xl font-semibold transition"
+              className="bg-veil/10 hover:bg-veil/20 text-white border border-veil/20 px-8 py-3 rounded-xl font-semibold transition"
             >
               Our Overhead Crane Service
             </Link>
@@ -239,7 +239,7 @@ export default function OverheadCraneTemplatesPage() {
             </Link>
             <a
               href="tel:+447803808093"
-              className="bg-white/20 hover:bg-white/30 text-slate-900 px-8 py-3 rounded-xl font-semibold transition"
+              className="bg-veil/20 hover:bg-veil/30 text-slate-900 px-8 py-3 rounded-xl font-semibold transition"
             >
               Call: 07803 808093
             </a>

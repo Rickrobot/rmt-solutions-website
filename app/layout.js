@@ -1,5 +1,5 @@
 import './globals.css'
-import { Plus_Jakarta_Sans, Space_Grotesk } from 'next/font/google'
+import { Archivo, IBM_Plex_Mono } from 'next/font/google'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import FloatingCallButton from '@/components/FloatingCallButton'
@@ -25,18 +25,26 @@ import { Analytics as VercelAnalytics } from '@vercel/analytics/next'
 // consumed in globals.css and tailwind.config.js, so every existing
 // `font-display` / `font-body` utility and `.font-display` class keeps working
 // exactly as before — no markup changes needed anywhere else.
-const bodyFont = Plus_Jakarta_Sans({
+const bodyFont = Archivo({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700', '800'],
   display: 'swap',
   variable: '--font-body',
 })
 
-const displayFont = Space_Grotesk({
+const displayFont = Archivo({
   subsets: ['latin'],
-  weight: ['500', '600', '700'],
+  weight: ['600', '700', '800'],
   display: 'swap',
   variable: '--font-display',
+})
+
+// Small capital labels (Dec 2026 look).
+const monoFont = IBM_Plex_Mono({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  display: 'swap',
+  variable: '--font-mono',
 })
 
 export const metadata = {
@@ -114,7 +122,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-GB" className={`${bodyFont.variable} ${displayFont.variable}`}>
+    <html lang="en-GB" className={`${bodyFont.variable} ${displayFont.variable} ${monoFont.variable}`}>
       <head>
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <meta name="geo.region" content="GB-WRT" />

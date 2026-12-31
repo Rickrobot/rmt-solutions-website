@@ -80,7 +80,7 @@ export default function ExcavatorTemplatesPage() {
             </a>
             <a
               href="/downloads/excavator-risk-assessment-template.docx"
-              className="bg-white/10 hover:bg-white/20 text-white border border-white/20 px-8 py-3 rounded-xl font-semibold transition"
+              className="bg-veil/10 hover:bg-veil/20 text-white border border-veil/20 px-8 py-3 rounded-xl font-semibold transition"
             >
               Download Risk Assessment
             </a>
@@ -88,7 +88,7 @@ export default function ExcavatorTemplatesPage() {
           {/* Service CTA — funnels template traffic to the paid excavator
               lift plan service. White button to stand out on the dark hero
               without displacing the free-download intent the page ranks for. */}
-          <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-4 border-t border-white/10 pt-8">
+          <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-4 border-t border-veil/10 pt-8">
             <p className="text-slate-300 text-lg">
               Rather have it written for you, signed off by a CPCS Appointed Person?
             </p>
@@ -412,7 +412,7 @@ export default function ExcavatorTemplatesPage() {
             </Link>
             <a
               href="tel:+447803808093"
-              className="bg-white/20 hover:bg-white/30 text-slate-900 px-8 py-3 rounded-xl font-semibold transition"
+              className="bg-veil/20 hover:bg-veil/30 text-slate-900 px-8 py-3 rounded-xl font-semibold transition"
             >
               Call: 07803 808093
             </a>

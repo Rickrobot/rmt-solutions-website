@@ -470,7 +470,7 @@ export default function LiftPlanTemplates() {
             <Link href="/contact" className="bg-slate-900 hover:bg-slate-800 text-white px-8 py-3 rounded-xl font-semibold transition">
               Request a Quote
             </Link>
-            <a href="tel:+447803808093" className="bg-white/20 hover:bg-white/30 text-slate-900 px-8 py-3 rounded-xl font-semibold transition">
+            <a href="tel:+447803808093" className="bg-veil/20 hover:bg-veil/30 text-slate-900 px-8 py-3 rounded-xl font-semibold transition">
               Call: 07803 808093
             </a>
           </div>
