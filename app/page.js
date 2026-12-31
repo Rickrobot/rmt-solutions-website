@@ -284,26 +284,25 @@ export default function HomePage() {
       />
 
       {/* Hero Section */}
-      <header className="relative lg:min-h-screen flex items-center pt-20 overflow-hidden">
-        <div className="absolute inset-0 bg-slate-900">
+      <header className="relative">
+       <div className="hero-stage relative min-h-[100svh] flex items-end overflow-hidden">
+        <div className="absolute inset-0">
           <Image
             src="/images/mobile-crane-steel-erection.webp"
             alt="Mobile crane lifting steel at construction site - Professional LOLER compliant lift planning services UK"
             fill
-            className="object-cover opacity-[0.07] grayscale"
+            className="object-cover object-[70%_center]"
+            sizes="100vw"
             priority
           />
-          <div className="absolute inset-0 construction-pattern" />
-          <div className="absolute inset-0 grid-bg" />
         </div>
-        <div className="hero-overlay absolute inset-0" />
+        <div className="hero-scrim absolute inset-0" />
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <div className="relative w-full max-w-[1560px] mx-auto px-5 sm:px-8 lg:px-12 pt-36 pb-12 sm:pb-16">
             <div>
-              <div className="inline-flex items-center bg-amber-500/10 border border-amber-500/30 rounded-full px-4 py-2 sm:px-5 sm:py-2.5 mb-6 sm:mb-8">
-                <span className="w-2 h-2 bg-amber-500 rounded-full mr-3 animate-pulse" />
-                <span className="text-amber-400 text-sm font-semibold tracking-wide">
+              <div className="inline-flex items-center mb-5 sm:mb-7">
+                <span className="w-2.5 h-2.5 bg-amber-500 rounded-full mr-3" />
+                <span className="text-white text-base sm:text-lg font-medium">
                   CPCS Appointed Person A61
                 </span>
               </div>
@@ -317,17 +316,18 @@ export default function HomePage() {
                   "lift planning services UK" now belongs to /services/lift-plans;
                   the homepage leads on LOLER + Appointed Person instead, which is
                   also what the <title> and meta description already targeted. */}
-              <h1 className="font-display text-4xl sm:text-6xl lg:text-[4.25rem] font-extrabold leading-[1.05] mb-6 sm:mb-8">
+              <h1 className="font-display mb-8 sm:mb-10 max-w-[11ch]">
                 <span className="text-white">LOLER-Compliant</span>
                 <br />
                 <span className="gradient-text">Lift Plans</span>
                 <br />
-                <span className="text-white text-2xl sm:text-4xl lg:text-5xl">
+                <span className="block mt-3 sm:mt-4 text-white/90 text-[0.36em] leading-[1.05] font-medium tracking-normal max-w-none whitespace-nowrap">
                   from a CPCS Appointed Person
                 </span>
               </h1>
 
-              <p className="text-lg sm:text-xl text-gray-300 mb-8 sm:mb-10 leading-relaxed max-w-xl">
+              <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-end border-t border-white/25 pt-7 sm:pt-8">
+              <p className="lg:col-span-5 text-lg sm:text-xl text-gray-200 leading-relaxed max-w-xl">
                 <strong>LOLER compliant lift plans</strong> from a qualified Appointed Person with{' '}
                 <strong>35 years construction industry experience</strong>. Tower crane contracts,
                 steel erection planning, mobile crane and excavator lift plans.
@@ -336,13 +336,14 @@ export default function HomePage() {
               {/* Price and turnaround in the first screen (Nov 2026 website
                   review, section 3.1). Remote plans only: mobile crane and tower
                   crane work needs a site visit and is quoted per job. */}
-              <ul className="flex flex-wrap gap-2 mb-8 text-sm" aria-label="Prices and turnaround">
-                <li className="rounded-full bg-amber-500 px-3 py-1.5 font-bold text-slate-900">Lift plans £200 + VAT</li>
-                <li className="rounded-full border border-veil/20 bg-veil/10 px-3 py-1.5 text-gray-200">Reviews back in 24 hours</li>
-                <li className="rounded-full border border-veil/20 bg-veil/10 px-3 py-1.5 text-gray-200">Plans in 48 hours</li>
+              <div className="lg:col-span-7 lg:justify-self-end">
+              <ul className="flex flex-wrap gap-x-7 gap-y-2 mb-6 text-base sm:text-lg" aria-label="Prices and turnaround">
+                <li className="font-semibold text-amber-400">Lift plans £200 + VAT</li>
+                <li className="text-gray-200">Reviews back in 24 hours</li>
+                <li className="text-gray-200">Plans in 48 hours</li>
               </ul>
 
-              <div className="flex flex-col sm:flex-row gap-4">
+              <div className="flex flex-col sm:flex-row gap-3">
                 <Link href="/contact" className="btn-primary flex items-center justify-center group">
                   Request a Lift Plan Quote
                   <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -356,37 +357,40 @@ export default function HomePage() {
                   Call 07803 808093
                 </a>
               </div>
-              <p className="mt-4 text-sm text-gray-400">
+              </div>
+              </div>
+              <p className="mt-6 text-sm text-gray-400 max-w-3xl">
                 Turnaround in working hours from full job information. Mobile and tower crane plans include a site visit and are quoted per job.
               </p>
             </div>
+        </div>
+       </div>
 
             {/* Oct 2026: a drawing from an RMT lift plan in the first screen,
                 instead of four number boxes. The drawings are the clearest
                 proof of the quality of the work, and they sat halfway down. */}
-            <figure className="relative rounded-3xl overflow-hidden border-2 border-ink bg-slate-800 shadow-[10px_10px_0_rgb(var(--ink)/0.12)]">
-              <Link href="/services/excavator-lift-plans#drawing-examples" className="block bg-white p-2 sm:p-3" aria-label="See the excavator lift plan drawing examples">
+        <div className="bg-slate-900">
+            <figure className="max-w-[1560px] mx-auto px-5 sm:px-8 lg:px-12 py-14 sm:py-24 grid lg:grid-cols-12 gap-8 lg:gap-12 items-end">
+              <Link href="/services/excavator-lift-plans#drawing-examples" className="lg:col-span-9 block bg-white shadow-[0_30px_80px_-30px_rgb(11_34_51/0.45)]" aria-label="See the excavator lift plan drawing examples">
                 <Image
                   src="/images/lift-drawing-examples/excavator-elevation.webp"
                   alt="RMT excavator lift drawing showing a JCB 140X LC lifting a trench box"
                   width={2382}
                   height={1684}
-                  sizes="(max-width: 1023px) 100vw, 600px"
-                  priority
+                  sizes="(max-width: 1023px) 100vw, 1100px"
                   className="w-full h-auto"
                 />
               </Link>
-              <figcaption className="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <figcaption className="lg:col-span-3 flex flex-col gap-5 lg:pb-2">
                 <div>
-                  <p className="text-white font-semibold">From an RMT lift plan drawing set</p>
-                  <p className="text-gray-400 text-sm mt-1">JCB 140X lifting elevation — machine, load and lifting geometry to scale.</p>
+                  <p className="font-display text-white text-3xl sm:text-4xl font-semibold leading-[1.02]">From an RMT lift plan drawing set</p>
+                  <p className="text-gray-400 text-base mt-3">JCB 140X lifting elevation — machine, load and lifting geometry to scale.</p>
                 </div>
-                <Link href="/services/excavator-lift-plans#drawing-examples" className="inline-flex items-center gap-1 text-amber-400 hover:text-amber-300 font-semibold text-sm whitespace-nowrap">
+                <Link href="/services/excavator-lift-plans#drawing-examples" className="inline-flex items-center gap-2 text-amber-400 hover:text-amber-300 font-semibold text-lg whitespace-nowrap">
                   More drawings <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </Link>
               </figcaption>
             </figure>
-          </div>
         </div>
       </header>
 
@@ -741,8 +745,8 @@ export default function HomePage() {
       </section>
 
       {/* Case Studies */}
-      <section className="py-24 bg-slate-950">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="on-ink py-24 sm:py-32 bg-slate-950">
+        <div className="max-w-[1560px] mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-16">
             <div>
               <span className="text-amber-400 text-sm font-semibold tracking-widest uppercase mb-4 block">
@@ -761,7 +765,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-3 gap-x-6 lg:gap-x-8 gap-y-14">
             {caseStudies.map((study) => (
               <CaseStudyCard key={study.title} {...study} />
             ))}

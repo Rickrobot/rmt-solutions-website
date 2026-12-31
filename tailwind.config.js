@@ -8,9 +8,9 @@ module.exports = {
     './lib/**/*.{js,jsx}',
   ],
   theme: {
-    borderRadius: { none: '0', sm: '2px', DEFAULT: '2px', md: '2px', lg: '2px', xl: '3px', '2xl': '3px', '3xl': '4px', full: '9999px' },
+    borderRadius: { none: '0', sm: '0', DEFAULT: '0', md: '0', lg: '0', xl: '0', '2xl': '0', '3xl': '0', full: '9999px' },
     extend: {
-      // LOOK (Dec 2026, "Drawing office"): the page is now light, with navy ink
+      // LOOK (Dec 2026): the page is now white, with deep navy
       // and the logo green. To restyle every page at once without touching any
       // page text, the colour NAMES the pages already use were kept and their
       // VALUES changed here: "slate" is now the paper/panel family, "amber" the
@@ -19,9 +19,8 @@ module.exports = {
       // band only needs the class "on-ink". To go back to the old dark look,
       // restore this file, app/globals.css and the font lines in app/layout.js.
       fontFamily: {
-        display: ['var(--font-display)', 'Archivo', 'sans-serif'],
-        body: ['var(--font-body)', 'Archivo', 'sans-serif'],
-        mono: ['var(--font-mono)', 'IBM Plex Mono', 'ui-monospace', 'monospace'],
+        display: ['var(--font-display)', 'Barlow Condensed', 'Arial Narrow', 'sans-serif'],
+        body: ['var(--font-body)', 'Barlow', 'sans-serif'],
       },
       colors: {
         ink: 'rgb(var(--ink) / <alpha-value>)',

@@ -4,35 +4,35 @@
 
 /* LOOK (Dec 2026): colour values behind the Tailwind names. See tailwind.config.js. */
 :root {
-  --ink: 20 50 74;
-  --veil: 20 50 74;
-  --text-strong: 20 50 74;
-  --slate-950: 244 246 243;
-  --slate-900: 236 240 234;
+  --ink: 11 34 51;
+  --veil: 11 34 51;
+  --text-strong: 11 34 51;
+  --slate-950: 255 255 255;
+  --slate-900: 241 244 245;
   --slate-850: 255 255 255;
   --slate-800: 255 255 255;
-  --slate-700: 221 228 222;
-  --slate-600: 195 206 198;
+  --slate-700: 227 233 236;
+  --slate-600: 203 213 219;
   --slate-500: 98 117 133;
-  --slate-400: 82 104 122;
-  --slate-300: 52 78 96;
-  --slate-200: 31 59 80;
-  --slate-100: 20 50 74;
-  --tslate-950: 20 50 74;
-  --tslate-900: 20 50 74;
-  --tslate-850: 20 50 74;
-  --tslate-800: 20 50 74;
+  --slate-400: 74 93 107;
+  --slate-300: 42 66 82;
+  --slate-200: 23 48 63;
+  --slate-100: 11 34 51;
+  --tslate-950: 11 34 51;
+  --tslate-900: 11 34 51;
+  --tslate-850: 11 34 51;
+  --tslate-800: 11 34 51;
   --tslate-700: 35 66 90;
   --tslate-600: 58 86 107;
-  --bslate-900: 221 228 222;
-  --bslate-800: 143 161 171;
-  --bslate-700: 20 50 74;
-  --bslate-600: 20 50 74;
-  --gray-100: 20 50 74;
-  --gray-200: 31 59 80;
-  --gray-300: 47 73 92;
-  --gray-400: 77 99 117;
-  --gray-500: 98 117 133;
+  --bslate-900: 227 233 236;
+  --bslate-800: 213 221 226;
+  --bslate-700: 195 206 213;
+  --bslate-600: 159 176 186;
+  --gray-100: 11 34 51;
+  --gray-200: 23 48 63;
+  --gray-300: 42 66 82;
+  --gray-400: 74 93 107;
+  --gray-500: 100 117 127;
   --gray-600: 126 142 153;
   --amber-300: 181 224 122;
   --amber-400: 154 209 74;
@@ -53,23 +53,25 @@
   --tred-400: 180 35 24;
   --tgreen-400: 47 122 31;
 }
-.on-ink {
+.on-ink,
+section.relative.bg-slate-900.text-white,
+.hero-stage {
   --veil: 255 255 255;
   --text-strong: 255 255 255;
-  --slate-950: 14 37 54;
-  --slate-900: 20 50 74;
-  --slate-850: 24 58 84;
-  --slate-800: 27 63 92;
-  --slate-700: 43 82 112;
+  --slate-950: 7 24 36;
+  --slate-900: 11 34 51;
+  --slate-850: 14 42 63;
+  --slate-800: 15 44 66;
+  --slate-700: 30 64 89;
   --slate-600: 63 103 133;
   --slate-500: 143 166 184;
   --slate-400: 169 188 202;
   --slate-300: 201 214 223;
   --slate-200: 225 232 237;
   --slate-100: 241 245 247;
-  --bslate-900: 27 63 92;
-  --bslate-800: 43 82 112;
-  --bslate-700: 63 103 133;
+  --bslate-900: 23 54 75;
+  --bslate-800: 30 64 89;
+  --bslate-700: 46 84 111;
   --bslate-600: 85 128 159;
   --gray-100: 243 244 246;
   --gray-200: 229 231 235;
@@ -104,29 +106,29 @@
 */
 
 @layer base {
-  /* Drawing-sheet page: paper with a faint 48px grid. Full-width page sections
-     that used the old page colour are let through so the grid shows. */
-  body {
-    background-color: rgb(var(--slate-950));
-    background-image:
-      linear-gradient(rgb(var(--slate-700) / 0.75) 1px, transparent 1px),
-      linear-gradient(90deg, rgb(var(--slate-700) / 0.75) 1px, transparent 1px);
-    background-size: 48px 48px;
+  body { background-color: rgb(var(--slate-950)); }
+  h1, h2, .gradient-text {
+    font-family: var(--font-display), 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
   }
-  section.bg-slate-950, main.bg-slate-950, body > div.bg-slate-950 { background-color: transparent; }
-  .on-ink section.bg-slate-950, section.on-ink.bg-slate-950 { background-color: rgb(var(--slate-950)); }
-  /* Small capital labels are set in the drawing-office mono face. */
-  .uppercase.tracking-wide, .uppercase.tracking-wider, .uppercase.tracking-widest, .font-mono, .font-mono * {
-    font-family: var(--font-mono), 'IBM Plex Mono', ui-monospace, monospace;
+  h1.font-display { font-size: clamp(3rem, 7.2vw, 6.75rem); line-height: 0.94; }
+  h2.font-display, h2 { font-size: clamp(2.4rem, 4.6vw, 4.5rem); line-height: 0.98; }
+  h3, h4 { font-family: var(--font-body), 'Barlow', sans-serif; font-weight: 600; letter-spacing: 0; }
+  p { text-wrap: pretty; }
+  /* The small label above a heading: quiet, sentence case, in the heading face. */
+  .uppercase.tracking-wide, .uppercase.tracking-wider, .uppercase.tracking-widest {
+    font-family: var(--font-display), 'Barlow Condensed', sans-serif;
+    text-transform: none;
+    letter-spacing: 0.01em;
+    font-size: 1.15rem;
+    font-weight: 600;
   }
   * {
-    font-family: var(--font-body), 'Archivo', sans-serif;
+    font-family: var(--font-body), 'Barlow', sans-serif;
   }
 
-  h1, h2, h3, h4, .font-display {
-    font-family: var(--font-display), 'Archivo', sans-serif;
-    letter-spacing: -0.015em;
-  }
 }
 
 @layer components {
@@ -171,7 +173,7 @@
   }
 
   .btn-primary {
-    @apply bg-amber-500 hover:bg-amber-400 text-slate-900 px-8 py-4 rounded-xl font-bold transition border-2 border-ink;
+    @apply bg-amber-500 hover:bg-amber-400 text-slate-900 rounded-xl font-semibold transition;
   }
 
   .btn-secondary {
@@ -184,28 +186,31 @@
     transition-duration: 400ms;
   }
 }
-/* LOOK (Dec 2026): flat buttons with a drawn outline, in place of soft gradients. */
+/* LOOK (Dec 2026): one green, used for the action on the page and little else. */
 .bg-gradient-to-r.from-amber-500, .bg-gradient-to-r.from-amber-400, .bg-gradient-to-br.from-amber-500, .bg-gradient-to-br.from-amber-400.to-amber-600 {
   background-image: none;
   background-color: rgb(var(--amber-500));
-  box-shadow: inset 0 0 0 2px rgb(var(--ink));
 }
 .bg-gradient-to-r.from-amber-500:hover, .bg-gradient-to-r.from-amber-400:hover { background-color: rgb(var(--amber-400)); }
-.btn-secondary { border-color: rgb(var(--ink)); background-color: rgb(var(--slate-800)); }
-/* Photo headers: a paper wash strong enough to read navy text over. */
-.hero-overlay { background: linear-gradient(90deg, rgb(var(--slate-950) / 0.97) 0%, rgb(var(--slate-950) / 0.9) 45%, rgb(var(--slate-950) / 0.55) 100%); }
-h1, h2 { font-weight: 800; }
-/* Header photos sat at 20-40% over a dark bar. On paper they are faded in from
-   the right so the heading and text on the left stay on clean paper. */
-img.object-cover.opacity-20, img.object-cover.opacity-30, img.object-cover.opacity-40 {
-  opacity: 0.5;
-  filter: saturate(0.8);
-  -webkit-mask-image: linear-gradient(90deg, transparent 35%, #000 85%);
-  mask-image: linear-gradient(90deg, transparent 35%, #000 85%);
+.btn-primary { border: 0; padding: 1.1rem 2rem; font-size: 1.05rem; }
+.btn-secondary { border-width: 1.5px; border-color: rgb(var(--text-strong) / 0.55); background-color: transparent; padding: 1.1rem 2rem; font-size: 1.05rem; }
+.btn-secondary:hover { border-color: rgb(var(--text-strong)); background-color: rgb(var(--veil) / 0.08); }
+/* Photo headers: the photograph at strength on deep navy, white type over it. */
+section.relative.bg-slate-900.text-white { background-color: rgb(var(--slate-950)); color: #fff; }
+img.object-cover.opacity-20, img.object-cover.opacity-25, img.object-cover.opacity-30, img.object-cover.opacity-40 { opacity: 0.42; }
+.hero-overlay { background: linear-gradient(90deg, rgb(var(--slate-950) / 0.9) 0%, rgb(var(--slate-950) / 0.55) 55%, rgb(var(--slate-950) / 0.2) 100%); }
+/* Home page first screen. */
+.hero-stage { background-color: rgb(var(--slate-950)); color: #fff; }
+.hero-stage .hero-scrim {
+  background:
+    linear-gradient(90deg, rgb(7 24 36 / 0.92) 0%, rgb(7 24 36 / 0.72) 34%, rgb(7 24 36 / 0.12) 66%, rgb(7 24 36 / 0) 100%),
+    linear-gradient(0deg, rgb(7 24 36 / 0.94) 0%, rgb(7 24 36 / 0.8) 22%, rgb(7 24 36 / 0) 46%);
 }
 @media (max-width: 1023px) {
-  img.object-cover.opacity-20, img.object-cover.opacity-30, img.object-cover.opacity-40 { opacity: 0.14; -webkit-mask-image: none; mask-image: none; }
+  .hero-stage .hero-scrim { background: linear-gradient(0deg, rgb(7 24 36 / 0.96) 0%, rgb(7 24 36 / 0.82) 55%, rgb(7 24 36 / 0.35) 100%); }
 }
+.hero-stage h1.font-display { font-size: clamp(3.4rem, 9.4vw, 9.25rem); line-height: 0.88; letter-spacing: -0.015em; }
+.card-hover:hover { box-shadow: none; transform: none; }
 /* Blog Post Prose Styling */
 .prose-custom {
   color: rgb(var(--gray-300)); /* gray-300 */
@@ -226,7 +231,7 @@ img.object-cover.opacity-20, img.object-cover.opacity-30, img.object-cover.opaci
 }
 
 .prose-custom h2 {
-  font-family: var(--font-display), 'Archivo', system-ui, sans-serif;
+  font-family: var(--font-display), 'Barlow Condensed', system-ui, sans-serif;
   font-size: 2rem;
   font-weight: 700;
   color: rgb(var(--text-strong));
@@ -237,7 +242,7 @@ img.object-cover.opacity-20, img.object-cover.opacity-30, img.object-cover.opaci
 }
 
 .prose-custom h3 {
-  font-family: var(--font-display), 'Archivo', system-ui, sans-serif;
+  font-family: var(--font-display), 'Barlow Condensed', system-ui, sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
   color: rgb(var(--text-strong));
@@ -246,7 +251,7 @@ img.object-cover.opacity-20, img.object-cover.opacity-30, img.object-cover.opaci
 }
 
 .prose-custom h4 {
-  font-family: var(--font-display), 'Archivo', system-ui, sans-serif;
+  font-family: var(--font-display), 'Barlow Condensed', system-ui, sans-serif;
   font-size: 1.25rem;
   font-weight: 600;
   color: rgb(var(--tamber-500)); /* amber-500 */
@@ -386,3 +391,10 @@ img.object-cover.opacity-20, img.object-cover.opacity-30, img.object-cover.opaci
 .prose-custom tr:hover {
   background-color: rgb(var(--slate-900));
 }
+.hero-stage .gradient-text { background: none; -webkit-text-fill-color: currentColor; color: #fff; }
+h1[class], h1 { font-size: clamp(2.75rem, 6vw, 5.5rem); line-height: 0.96; }
+.hero-stage h1[class] { font-size: clamp(3.4rem, 9.4vw, 9.25rem); line-height: 0.88; }
+.prose-custom h1, article h1[class] { font-size: clamp(2.4rem, 4.4vw, 4rem); line-height: 1; }
+.construction-pattern, .grid-bg { background-image: none; }
+section.relative.bg-slate-900.text-white > .relative { padding-top: 9rem; padding-bottom: 5rem; }
+.on-ink h3.font-display, h3.font-display { font-family: var(--font-display), 'Barlow Condensed', sans-serif; }
