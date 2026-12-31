@@ -448,8 +448,8 @@ export default function HomePage() {
           beyond schema-only signals. Each card links to a substantive
           location page. */}
       <section className="py-20 bg-slate-950" aria-labelledby="where-we-work">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-12">
+        <div className="max-w-[1560px] mx-auto px-5 sm:px-8 lg:px-12">
+          <div className="max-w-3xl mb-14">
             <span className="text-amber-400 text-sm font-semibold tracking-widest uppercase mb-4 block">
               Service Area
             </span>
@@ -464,22 +464,22 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6 mb-8">
+          <div className="grid md:grid-cols-3 gap-x-10 gap-y-12 mb-12">
             <Link
               href="/locations/manchester"
-              className="group bg-slate-900 border border-slate-800 hover:border-amber-400 rounded-2xl p-8 transition"
+              className="group block border-t-2 border-veil pt-6"
             >
               <div className="text-amber-400 text-xs font-semibold tracking-widest uppercase mb-2">
                 35 minutes from Warrington
               </div>
-              <h3 className="font-display text-2xl font-bold text-white group-hover:text-amber-400 transition mb-3">
+              <h3 className="font-display text-3xl lg:text-4xl font-semibold leading-[1.02] text-white group-hover:text-amber-400 transition mb-3">
                 Lift Plans Manchester
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-4">
+              <p className="text-gray-400 text-base leading-relaxed mb-4 max-w-md">
                 NOMA, Mayfield, MediaCityUK and the city-centre tower pipeline.
                 Tower crane contracts, mobile crane lifts and steel erection.
               </p>
-              <span className="inline-flex items-center text-amber-400 text-sm font-semibold">
+              <span className="inline-flex items-center text-amber-400 text-base font-semibold">
                 Manchester lift planning
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition" />
               </span>
@@ -487,19 +487,19 @@ export default function HomePage() {
 
             <Link
               href="/locations/liverpool"
-              className="group bg-slate-900 border border-slate-800 hover:border-amber-400 rounded-2xl p-8 transition"
+              className="group block border-t-2 border-veil pt-6"
             >
               <div className="text-amber-400 text-xs font-semibold tracking-widest uppercase mb-2">
                 40 minutes from Warrington
               </div>
-              <h3 className="font-display text-2xl font-bold text-white group-hover:text-amber-400 transition mb-3">
+              <h3 className="font-display text-3xl lg:text-4xl font-semibold leading-[1.02] text-white group-hover:text-amber-400 transition mb-3">
                 Lift Plans Liverpool
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-4">
+              <p className="text-gray-400 text-base leading-relaxed mb-4 max-w-md">
                 Liverpool Waters, Knowledge Quarter and the Baltic Triangle.
                 Mobile crane plans, lift plan checking and tower crane AP cover.
               </p>
-              <span className="inline-flex items-center text-amber-400 text-sm font-semibold">
+              <span className="inline-flex items-center text-amber-400 text-base font-semibold">
                 Liverpool lift planning
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition" />
               </span>
@@ -507,26 +507,26 @@ export default function HomePage() {
 
             <Link
               href="/locations"
-              className="group bg-gradient-to-br from-amber-500/10 to-slate-900 border border-amber-500/30 hover:border-amber-400 rounded-2xl p-8 transition"
+              className="group block border-t-2 border-amber-500 pt-6"
             >
               <div className="text-amber-400 text-xs font-semibold tracking-widest uppercase mb-2">
                 Home turf
               </div>
-              <h3 className="font-display text-2xl font-bold text-white group-hover:text-amber-400 transition mb-3">
+              <h3 className="font-display text-3xl lg:text-4xl font-semibold leading-[1.02] text-white group-hover:text-amber-400 transition mb-3">
                 Warrington & North West
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-4">
+              <p className="text-gray-400 text-base leading-relaxed mb-4 max-w-md">
                 Salford, Stockport, Trafford, Wirral, Bolton, Wigan, Widnes,
                 Runcorn, Chester — same-day attendance across the M62 corridor.
               </p>
-              <span className="inline-flex items-center text-amber-400 text-sm font-semibold">
+              <span className="inline-flex items-center text-amber-400 text-base font-semibold">
                 View all UK locations
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition" />
               </span>
             </Link>
           </div>
 
-          <p className="text-center text-gray-400 text-sm leading-relaxed max-w-4xl mx-auto">
+          <p className="text-gray-400 text-base leading-relaxed max-w-4xl">
             Also serving Leeds
             , Birmingham
             , London
@@ -782,8 +782,8 @@ export default function HomePage() {
           structured data emitted in the <head> and the copy on the page can
           never drift apart. Before this existed the page emitted FAQPage
           markup for content that was not on the page at all. */}
-      <section className="py-24 bg-slate-950 border-t border-slate-800/50">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-24 bg-slate-900">
+        <div className="max-w-5xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="mb-12">
             <span className="text-amber-400 text-sm font-semibold tracking-widest uppercase mb-4 block">
               Common Questions
@@ -792,16 +792,16 @@ export default function HomePage() {
               Lift planning FAQs
             </h2>
           </div>
-          <div className="space-y-4">
+          <div className="border-b border-veil/25">
             {faqJsonLd.mainEntity.map((item) => (
               <div
                 key={item.name}
-                className="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6 sm:p-7"
+                className="border-t border-veil/25 py-8 grid md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-x-12 gap-y-3"
               >
-                <h3 className="font-display text-lg sm:text-xl font-bold text-white mb-3">
+                <h3 className="font-display text-2xl lg:text-[1.75rem] font-semibold leading-tight text-white">
                   {item.name}
                 </h3>
-                <p className="text-gray-400 leading-relaxed">{item.acceptedAnswer.text}</p>
+                <p className="text-gray-300 text-lg leading-relaxed">{item.acceptedAnswer.text}</p>
               </div>
             ))}
           </div>
