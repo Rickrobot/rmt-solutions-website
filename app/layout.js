@@ -27,14 +27,14 @@ import { Analytics as VercelAnalytics } from '@vercel/analytics/next'
 // exactly as before — no markup changes needed anywhere else.
 const bodyFont = Barlow({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+  weight: ['400', '600', '700'],
   display: 'swap',
   variable: '--font-body',
 })
 
 const displayFont = Barlow_Condensed({
   subsets: ['latin'],
-  weight: ['500', '600', '700'],
+  weight: ['500', '600'],
   display: 'swap',
   variable: '--font-display',
 })
