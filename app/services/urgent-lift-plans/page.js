@@ -175,8 +175,8 @@ export default function UrgentLiftPlansPage() {
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 bg-slate-900">
           <Image
-            src="/images/mobile-crane-steel-erection.webp"
-            alt="Mobile crane on a UK construction site — same-day and urgent LOLER compliant lift plans"
+            src="/images/tawd-valley-m58-approach.jpg"
+            alt="Aerial view, filmed by RMT Solutions, of a UK construction site with steel frames going up beside the M58"
             fill
             className="object-cover opacity-20"
             priority

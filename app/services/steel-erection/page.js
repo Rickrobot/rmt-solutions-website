@@ -23,7 +23,7 @@ export const metadata = {
     description: 'Complete lift planning for structural steel erection. Fabrication drawing reviews, erection sequences, crane selection, tandem lifts. CPCS Appointed Person services.',
     url: 'https://www.rmtsafetysolutions.com/services/steel-erection',
     siteName: 'RMT Solutions - The Complete Lift Plan Company',
-    images: ['/images/mobile-crane-steel-erection.webp'],
+    images: ['/images/tawd-valley-steel-frames-overhead.jpg'],
   },
 }
 
@@ -152,8 +152,8 @@ export default function SteelErectionPage() {
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 bg-slate-900">
           <Image
-            src="/images/mobile-crane-steel-erection.webp"
-            alt="Steel erection with mobile crane"
+            src="/images/tawd-valley-steel-frames-overhead.jpg"
+            alt="Overhead view, filmed by RMT Solutions, of portal steel frames being erected at Junction 4, Skelmersdale"
             fill
             className="object-cover opacity-20"
             priority
@@ -255,8 +255,8 @@ export default function SteelErectionPage() {
 
             <div className="relative h-[400px] rounded-3xl overflow-hidden">
               <Image
-                src="/images/mobile-crane-steel-erection.webp"
-                alt="Mobile crane erecting steel frame"
+                src="/images/tawd-valley-steel-frames-low-level.jpg"
+                alt="Portal steel frames part erected, with cladding going on, at Junction 4, Skelmersdale"
                 fill
                 className="object-cover"
               />

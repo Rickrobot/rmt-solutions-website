@@ -34,7 +34,7 @@ export const metadata = {
       'CPCS Appointed Person mobile crane lift plans for all duty types. Configuration-specific load charts, ground bearing calculations and exclusion zones to LOLER 1998 and BS 7121.',
     url: 'https://www.rmtsafetysolutions.com/services/mobile-crane-lift-plans',
     siteName: 'RMT Solutions - The Complete Lift Plan Company',
-    images: ['/images/mobile-crane-steel-erection.webp'],
+    images: ['/images/services/mobile-crane-lifting-precast-concrete.webp'],
   },
 }
 
@@ -175,8 +175,8 @@ export default function MobileCraneLiftPlansPage() {
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 bg-slate-900">
           <Image
-            src="/images/mobile-crane-steel-erection.webp"
-            alt="Mobile crane lifting operation on a UK construction site"
+            src="/images/services/mobile-crane-lifting-precast-concrete.webp"
+            alt="Mobile crane lifting a precast concrete column on a construction site"
             fill
             className="object-cover opacity-20"
             priority

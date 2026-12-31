@@ -32,7 +32,7 @@ export const metadata = {
     description: 'Expert lift planning services from a CPCS Appointed Person. LOLER compliant lift plans for excavators, telehandlers, lorry loaders, mobile and tower cranes. Fixed prices, UK-wide.',
     url: 'https://www.rmtsafetysolutions.com/services/lift-plans',
     siteName: 'RMT Solutions - The Complete Lift Plan Company',
-    images: ['/images/mobile-crane-steel-erection.webp'],
+    images: ['/images/tawd-valley-site-and-m58.jpg'],
   },
 }
 
@@ -177,8 +177,8 @@ export default function LiftPlansPage() {
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 bg-slate-900">
           <Image
-            src="/images/mobile-crane-steel-erection.webp"
-            alt="Mobile crane lift planning"
+            src="/images/tawd-valley-site-and-m58.jpg"
+            alt="Aerial view, filmed by RMT Solutions, of steel-framed industrial units under construction beside the M58 at Skelmersdale"
             fill
             className="object-cover opacity-20"
             priority
