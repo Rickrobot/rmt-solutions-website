@@ -539,43 +539,44 @@ export default function HomePage() {
 
       {/* Services Section */}
       <section id="services" className="py-24 bg-slate-950 construction-pattern">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1560px] mx-auto px-5 sm:px-8 lg:px-12">
           <SectionHeader
+            align="left"
             eyebrow="Lift Planning Services"
             title="LOLER Compliant Lift Plans"
             description="Professional lift planning services from a CPCS Appointed Person. Lift plans for excavators, telehandlers, lorry loaders, mobile cranes, tower cranes, and steel erection across the UK."
           />
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-3 gap-x-10 gap-y-14">
             {services.map((service) => (
               <ServiceCard key={service.title} {...service} />
             ))}
           </div>
 
           {/* Lift Plan Types Grid */}
-          <div className="mt-12 grid grid-cols-2 md:grid-cols-3 gap-4">
+          <div className="mt-20 grid sm:grid-cols-2 md:grid-cols-3 gap-x-10">
             {liftPlanTypes.map((type) => (
               <Link
                 key={type.name}
                 href={type.href}
-                className="bg-slate-900 border border-slate-800 hover:border-amber-400 rounded-xl p-6 text-center transition group"
+                className="flex items-center justify-between gap-4 border-t border-veil/25 py-5 transition group"
               >
-                <span className="text-white font-semibold group-hover:text-amber-400 transition">
+                <span className="font-display text-2xl lg:text-[1.7rem] font-semibold text-white group-hover:text-amber-400 transition">
                   {type.name}
                 </span>
-                <ArrowRight className="w-4 h-4 text-gray-500 group-hover:text-amber-400 mx-auto mt-2 transition" />
+                <ArrowRight className="w-5 h-5 flex-shrink-0 text-gray-500 group-hover:text-amber-400 group-hover:translate-x-1 transition" />
               </Link>
             ))}
           </div>
 
           {/* Lift Plan Checking */}
-          <div className="mt-12 bg-gradient-to-r from-slate-800/50 to-slate-900/50 rounded-3xl p-8 md:p-12 border border-slate-700/50">
+          <div className="mt-24 border-t-2 border-veil pt-12">
             <div className="grid md:grid-cols-2 gap-8 items-center">
               <div>
                 <span className="text-amber-400 text-sm font-semibold tracking-widest uppercase mb-4 block">
                   For Tier 1 Contractors
                 </span>
-                <h3 className="font-display text-3xl font-bold text-white mb-4">
+                <h3 className="font-display text-4xl lg:text-5xl font-semibold leading-none text-white mb-5">
                   Lift Plan Checking Service
                 </h3>
                 <p className="text-gray-300 mb-6">
@@ -591,26 +592,26 @@ export default function HomePage() {
                 </Link>
               </div>
               <div className="grid grid-cols-2 gap-4">
-                <div className="bg-slate-800/50 rounded-2xl p-6 text-center">
-                  <div className="text-3xl font-display font-bold text-amber-400">24hr</div>
-                  <div className="text-gray-400 text-sm mt-1">Turnaround</div>
+                <div className="border-l border-veil/25 pl-6">
+                  <div className="text-5xl lg:text-6xl font-display font-semibold text-white leading-none">24hr</div>
+                  <div className="text-gray-400 text-base mt-2">Turnaround</div>
                 </div>
-                <div className="bg-slate-800/50 rounded-2xl p-6 text-center">
-                  <div className="text-3xl font-display font-bold text-amber-400">Expert</div>
-                  <div className="text-gray-400 text-sm mt-1">AP Review</div>
+                <div className="border-l border-veil/25 pl-6">
+                  <div className="text-5xl lg:text-6xl font-display font-semibold text-white leading-none">Expert</div>
+                  <div className="text-gray-400 text-base mt-2">AP Review</div>
                 </div>
               </div>
             </div>
           </div>
 
           {/* Lifting Operations Audit */}
-          <div className="mt-8 bg-slate-900 border border-slate-800 rounded-3xl p-8 md:p-12">
+          <div className="mt-20 border-t-2 border-veil pt-12">
             <div className="grid md:grid-cols-2 gap-8 items-center">
               <div>
                 <span className="text-amber-400 text-sm font-semibold tracking-widest uppercase mb-4 block">
                   Compliance Assurance
                 </span>
-                <h3 className="font-display text-3xl font-bold text-white mb-4">
+                <h3 className="font-display text-4xl lg:text-5xl font-semibold leading-none text-white mb-5">
                   Lifting Operations Audit
                 </h3>
                 <p className="text-gray-300 mb-6">
@@ -626,13 +627,13 @@ export default function HomePage() {
                 </Link>
               </div>
               <div className="grid grid-cols-2 gap-4">
-                <div className="bg-slate-800/50 rounded-2xl p-6 text-center">
-                  <div className="text-3xl font-display font-bold text-amber-400">Site</div>
-                  <div className="text-gray-400 text-sm mt-1">& Desktop</div>
+                <div className="border-l border-veil/25 pl-6">
+                  <div className="text-5xl lg:text-6xl font-display font-semibold text-white leading-none">Site</div>
+                  <div className="text-gray-400 text-base mt-2">& Desktop</div>
                 </div>
-                <div className="bg-slate-800/50 rounded-2xl p-6 text-center">
-                  <div className="text-3xl font-display font-bold text-amber-400">Full</div>
-                  <div className="text-gray-400 text-sm mt-1">Report</div>
+                <div className="border-l border-veil/25 pl-6">
+                  <div className="text-5xl lg:text-6xl font-display font-semibold text-white leading-none">Full</div>
+                  <div className="text-gray-400 text-base mt-2">Report</div>
                 </div>
               </div>
             </div>
@@ -645,15 +646,16 @@ export default function HomePage() {
 
       {/* How We Work — process section (adapted from the Tailwind "Studio" template
           into RMT's dark slate/amber theme). Inline markup, no separate component. */}
-      <section className="py-24 bg-slate-900 construction-pattern border-y border-slate-800/50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-24 bg-slate-900 construction-pattern">
+        <div className="max-w-[1560px] mx-auto px-5 sm:px-8 lg:px-12">
           <SectionHeader
+            align="left"
             eyebrow="How We Work"
             title="From Enquiry to Sign-Off"
             description="Every lift plan follows a structured process built around LOLER 1998 and BS 7121 — so the operation is signed off right, first time."
           />
 
-          <ol className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <ol className="grid md:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-12">
             {[
               {
                 step: '01',
@@ -678,12 +680,12 @@ export default function HomePage() {
             ].map((item) => (
               <li
                 key={item.step}
-                className="rounded-xl border border-slate-700/50 bg-slate-800/40 p-8"
+                className="border-t-2 border-veil pt-6"
               >
-                <div className="font-display text-4xl font-bold text-amber-400 mb-4">
+                <div className="font-display text-7xl lg:text-8xl font-semibold text-white leading-none mb-6">
                   {item.step}
                 </div>
-                <h3 className="font-display text-xl font-semibold text-white mb-3">
+                <h3 className="font-display text-2xl lg:text-3xl font-semibold leading-tight text-white mb-3">
                   {item.title}
                 </h3>
                 <p className="text-gray-400 leading-relaxed">{item.body}</p>
@@ -694,9 +696,10 @@ export default function HomePage() {
       </section>
 
       {/* Why Lift Planning Matters */}
-      <section className="py-24 bg-slate-900">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-24 bg-slate-950">
+        <div className="max-w-[1560px] mx-auto px-5 sm:px-8 lg:px-12">
           <SectionHeader
+            align="left"
             eyebrow="Why contractors use RMT"
             title="Experience You Can Check"
             description="Proper lift planning is a legal requirement under LOLER 1998. Here is what stands behind every RMT plan."
@@ -704,20 +707,20 @@ export default function HomePage() {
 
           {/* Oct 2026: who the visitor will actually deal with, beside the
               facts. RMT is one person; showing him is the point. */}
-          <div className="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-8 items-stretch">
-            <figure className="flex flex-col sm:flex-row lg:flex-col gap-6 rounded-3xl border border-slate-700/50 bg-slate-800/30 p-6 sm:p-8">
-              <div className="w-40 sm:w-48 lg:w-56 flex-shrink-0 mx-auto sm:mx-0 rounded-2xl overflow-hidden border border-slate-700/60">
+          <div className="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-x-16 gap-y-12 items-start">
+            <figure className="flex flex-col sm:flex-row gap-8 items-start">
+              <div className="w-44 sm:w-56 lg:w-64 flex-shrink-0 overflow-hidden">
                 <Image
                   src="/images/ricky-marsh.webp"
                   alt="Ricky Marsh, CPCS A61 Appointed Person and founder of RMT Solutions"
                   width={896}
                   height={1195}
-                  sizes="224px"
+                  sizes="256px"
                   className="w-full h-auto"
                 />
               </div>
               <figcaption className="flex flex-col justify-center">
-                <span className="block font-display text-2xl font-bold text-white">
+                <span className="block font-display text-4xl lg:text-5xl font-semibold leading-none text-white">
                   Ricky Marsh <span className="text-base font-semibold text-gray-400">CertIOSH MIIRSM</span>
                 </span>
                 <CredentialChips className="mt-3" />
@@ -731,13 +734,13 @@ export default function HomePage() {
                 </Link>
               </figcaption>
             </figure>
-            <div className="grid sm:grid-cols-2 gap-6">
+            <div className="grid sm:grid-cols-2 gap-x-10 gap-y-10">
               {stats.map((stat) => (
                 <StatCard key={stat.label} {...stat} />
               ))}
             </div>
           </div>
-          <p className="mt-10 text-center">
+          <p className="mt-14">
             <Link href="/why-rmt-solutions" className="inline-flex items-center text-amber-400 hover:text-amber-300 font-semibold">
               Why clients choose an independent lift planning consultant
               <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />

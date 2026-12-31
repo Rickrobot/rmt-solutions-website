@@ -3,12 +3,12 @@ import { ArrowRight } from 'lucide-react'
 
 export default function ServiceCard({ title, description, features, href, icon: Icon }) {
   return (
-    <article className="group bg-gradient-to-b from-slate-800/50 to-slate-900/50 rounded-3xl p-8 border border-slate-700/50 card-hover">
-      <div className="w-16 h-16 bg-gradient-to-br from-amber-400/20 to-amber-600/20 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform">
+    <article className="group border-t-2 border-veil pt-8">
+      <div className="mb-6">
         {Icon && <Icon className="w-8 h-8 text-amber-400" />}
       </div>
       
-      <h3 className="font-display text-2xl font-bold text-white mb-4">{title}</h3>
+      <h3 className="font-display text-3xl lg:text-4xl font-semibold leading-[1.02] text-white mb-4">{title}</h3>
       
       <p className="text-gray-400 mb-6 leading-relaxed">{description}</p>
       
@@ -27,7 +27,7 @@ export default function ServiceCard({ title, description, features, href, icon: 
       
       <Link
         href={href}
-        className="inline-flex items-center text-amber-400 hover:text-amber-300 font-semibold group-hover:translate-x-2 transition-transform"
+        className="inline-flex items-center text-amber-400 hover:text-amber-300 font-semibold"
       >
         Learn more about {title}
         <ArrowRight className="w-5 h-5 ml-2" aria-hidden="true" />
