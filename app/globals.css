@@ -55,6 +55,8 @@
 }
 .on-ink,
 section.relative.bg-slate-900.text-white,
+section:has(> .hero-overlay),
+header:has(> .hero-overlay),
 .hero-stage {
   --veil: 255 255 255;
   --text-strong: 255 255 255;
@@ -406,3 +408,5 @@ div.rounded-2xl.border, div.rounded-3xl.border, article.rounded-2xl.border, arti
 :root div.rounded-2xl.border:not([class*="bg-white"]):not([class*="amber"]), :root a.rounded-2xl.border:not([class*="amber"]), :root article.rounded-2xl.border { background-color: transparent; }
 section.py-24, section.py-20 { padding-top: 7.5rem; padding-bottom: 7.5rem; }
 @media (max-width: 767px) { section.py-24, section.py-20 { padding-top: 4.5rem; padding-bottom: 4.5rem; } }
+/* Any page header built with a photograph and the overlay is a dark photo header. */
+section:has(> .hero-overlay), header:has(> .hero-overlay) { background-color: rgb(var(--slate-950)); color: #fff; }
