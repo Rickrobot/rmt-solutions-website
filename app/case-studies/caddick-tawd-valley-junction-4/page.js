@@ -16,7 +16,6 @@ const SITE = 'https://www.rmtsafetysolutions.com'
 const URL = `${SITE}/case-studies/caddick-tawd-valley-junction-4`
 const HERO_IMAGE = '/images/caddick-tawd-valley-junction-4-hero.jpg'
 const AERIAL_IMAGE = '/images/caddick-tawd-valley-junction-4-aerial.jpg'
-const VIDEO_ID = 'mhVvcC2gYsI'
 
 const MACHINES = [
   {
@@ -319,13 +318,19 @@ export default function CaddickTawdValleyJunction4Page() {
             </p>
           </div>
           <div className="relative aspect-video rounded-3xl overflow-hidden border border-slate-700/50">
-            <iframe
-              className="absolute inset-0 w-full h-full"
-              src={`https://www.youtube.com/embed/${VIDEO_ID}`}
-              title="Tawd Valley Junction 4, Skelmersdale — aerial site tour"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-            />
+            {/* RMT's own film of the job (Dec 2026), served from this site: nothing
+                is fetched until the visitor presses play. */}
+            <video
+              className="absolute inset-0 w-full h-full bg-black"
+              controls
+              playsInline
+              preload="none"
+              poster="/images/tawd-valley-junction-4-film-still.jpg"
+              aria-label="Tawd Valley Junction 4, Skelmersdale: film by RMT Solutions"
+            >
+              <source src="/videos/tawd-valley-junction-4-film.mp4" type="video/mp4" />
+              <track kind="captions" src="/videos/tawd-valley-junction-4-film.vtt" srcLang="en-GB" label="English" />
+            </video>
           </div>
         </div>
       </section>
