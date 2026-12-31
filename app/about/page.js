@@ -189,7 +189,7 @@ export default function AboutPage() {
             </div>
 
             {/* Qualifications */}
-            <div className="bg-gradient-to-b from-slate-800/50 to-slate-900/50 rounded-3xl p-8 border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="font-display text-2xl font-bold text-white mb-8">
                 Qualifications & Credentials
               </h3>
@@ -282,21 +282,21 @@ export default function AboutPage() {
           />
 
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-slate-800/30 rounded-3xl p-8 border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="font-display text-xl font-bold text-white mb-4">Fast Turnaround</h3>
               <p className="text-gray-400">
                 Standard lift plans delivered within 24-48 hours. We understand that construction 
                 projects move fast and delays cost money.
               </p>
             </div>
-            <div className="bg-slate-800/30 rounded-3xl p-8 border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="font-display text-xl font-bold text-white mb-4">Remote & On-Site</h3>
               <p className="text-gray-400">
                 Excavator, telehandler and lorry loader lift plans produced remotely. Mobile crane 
                 operations include site visits as standard.
               </p>
             </div>
-            <div className="bg-slate-800/30 rounded-3xl p-8 border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="font-display text-xl font-bold text-white mb-4">100% LOLER Compliant</h3>
               <p className="text-gray-400">
                 Every lift plan meets LOLER 1998 requirements and follows BS 7121 best practice. 

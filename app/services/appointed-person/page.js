@@ -413,7 +413,7 @@ export default function AppointedPersonPage() {
             {whenYouNeed.map((item) => (
               <article
                 key={item.title}
-                className="bg-gradient-to-b from-slate-800/50 to-slate-900/50 rounded-3xl p-8 border border-slate-700/50"
+                className="border-t-2 border-veil pt-7"
               >
                 <div className="flex items-start space-x-4">
                   <div className="w-14 h-14 bg-gradient-to-br from-amber-400/20 to-amber-600/20 rounded-2xl flex items-center justify-center flex-shrink-0">

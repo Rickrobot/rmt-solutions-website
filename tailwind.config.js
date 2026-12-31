@@ -37,6 +37,9 @@ module.exports = {
         emerald: { 200: 'rgb(var(--temerald-200) / <alpha-value>)', 300: 'rgb(var(--temerald-300) / <alpha-value>)', 400: 'rgb(var(--temerald-400) / <alpha-value>)' },
         red: { 100: 'rgb(var(--tred-100) / <alpha-value>)', 200: 'rgb(var(--tred-200) / <alpha-value>)', 300: 'rgb(var(--tred-300) / <alpha-value>)', 400: 'rgb(var(--tred-400) / <alpha-value>)' },
         green: { 400: 'rgb(var(--tgreen-400) / <alpha-value>)' },
+        rose: { 200: 'rgb(var(--tred-200) / <alpha-value>)', 300: 'rgb(var(--tred-300) / <alpha-value>)', 400: 'rgb(var(--tred-400) / <alpha-value>)' },
+        yellow: { 300: 'rgb(var(--tamber-600) / <alpha-value>)' },
+        blue: { 400: 'rgb(var(--slate-400) / <alpha-value>)' },
       },
       borderColor: {
         slate: { 900: 'rgb(var(--bslate-900) / <alpha-value>)', 800: 'rgb(var(--bslate-800) / <alpha-value>)', 700: 'rgb(var(--bslate-700) / <alpha-value>)', 600: 'rgb(var(--bslate-600) / <alpha-value>)' },

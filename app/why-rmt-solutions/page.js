@@ -291,7 +291,7 @@ export default function WhyRmtSolutionsPage() {
           </p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {REASONS.map(({ icon: Icon, title, text }) => (
-              <div key={title} className="rounded-2xl bg-slate-900 border border-slate-700/60 p-6">
+              <div key={title} className="border-t-2 border-veil pt-6">
                 <Icon className="w-7 h-7 text-amber-400 mb-4" aria-hidden="true" />
                 <h3 className="font-display text-xl font-bold text-white mb-2">{title}</h3>
                 <p className="text-gray-400 leading-relaxed">{text}</p>
@@ -413,7 +413,7 @@ export default function WhyRmtSolutionsPage() {
           </h2>
           <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {STEPS.map((s) => (
-              <li key={s.n} className="rounded-2xl bg-slate-900 border border-slate-700/60 p-6">
+              <li key={s.n} className="border-t-2 border-veil pt-6">
                 <span className="w-11 h-11 rounded-full bg-amber-500 text-slate-900 font-display font-bold text-lg flex items-center justify-center mb-4" aria-hidden="true">
                   {s.n}
                 </span>
@@ -470,7 +470,7 @@ export default function WhyRmtSolutionsPage() {
           </h2>
           <div className="space-y-6 max-w-4xl">
             {PAGE_FAQS.map((faq) => (
-              <div key={faq.q} className="bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+              <div key={faq.q} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-3">{faq.q}</h3>
                 <p className="text-gray-400">{faq.a}</p>
               </div>

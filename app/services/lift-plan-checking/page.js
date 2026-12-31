@@ -367,7 +367,7 @@ export default function LiftPlanCheckingPage() {
                 ],
               },
             ].map((section) => (
-              <div key={section.title} className="bg-slate-800/40 p-8 rounded-xl shadow-sm">
+              <div key={section.title} className="border-t-2 border-veil pt-7">
                 <h3 className="text-xl font-semibold text-white mb-4">{section.title}</h3>
                 <ul className="space-y-3 text-gray-400">
                   {section.items.map((item) => (
@@ -393,7 +393,7 @@ export default function LiftPlanCheckingPage() {
             submitter without ambiguity.
           </p>
 
-          <div className="bg-slate-800/40 p-8 rounded-xl">
+          <div className="border-t-2 border-veil pt-7">
             <h3 className="text-xl font-semibold text-white mb-6">Possible outcomes</h3>
 
             <div className="grid md:grid-cols-2 gap-6">
@@ -499,7 +499,7 @@ export default function LiftPlanCheckingPage() {
           <h2 className="text-3xl font-bold text-white mb-12">Who uses this service?</h2>
 
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="border border-slate-700/50 p-8 rounded-xl">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Tier 1 main contractors</h3>
               <p className="text-gray-400 mb-4">
                 Receiving lift plans from multiple subcontractors and suppliers daily. You need
@@ -513,7 +513,7 @@ export default function LiftPlanCheckingPage() {
               </ul>
             </div>
 
-            <div className="border border-slate-700/50 p-8 rounded-xl">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Project managers</h3>
               <p className="text-gray-400 mb-4">
                 Signing off lift plans without being a lifting specialist. You need expert backup
@@ -526,7 +526,7 @@ export default function LiftPlanCheckingPage() {
               </ul>
             </div>
 
-            <div className="border border-slate-700/50 p-8 rounded-xl">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Health &amp; Safety managers</h3>
               <p className="text-gray-400 mb-4">
                 Responsible for site safety but can&apos;t be expert in every discipline. You need
@@ -718,7 +718,7 @@ export default function LiftPlanCheckingPage() {
 
           <div className="space-y-6 max-w-4xl">
             {PAGE_FAQS.map((faq) => (
-              <div key={faq.q} className="bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+              <div key={faq.q} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-3">{faq.q}</h3>
                 <p className="text-gray-400">{faq.a}</p>
               </div>
@@ -792,28 +792,28 @@ export default function LiftPlanCheckingPage() {
               <Link
                 key="warrington"
                 href="/locations/warrington"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Warrington →
               </Link>
               <Link
                 key="manchester"
                 href="/locations/manchester"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Manchester →
               </Link>
               <Link
                 key="liverpool"
                 href="/locations/liverpool"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Liverpool →
               </Link>
               <Link
                 key="all-areas"
                 href="/locations"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 All areas we cover →
               </Link>

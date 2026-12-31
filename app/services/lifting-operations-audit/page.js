@@ -177,7 +177,7 @@ export default function LiftingOperationsAuditPage() {
               { title: 'Improvement Roadmap', desc: 'Prioritised recommendations for strengthening your lifting operations.' },
               { title: 'Due Diligence Evidence', desc: 'Documented evidence of proactive safety management - valuable for client prequalification and any regulatory scrutiny.' },
             ].map((item) => (
-              <div key={item.title} className="bg-slate-800/40 p-6 rounded-xl">
+              <div key={item.title} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-2">{item.title}</h3>
                 <p className="text-gray-400">{item.desc}</p>
               </div>
@@ -239,7 +239,7 @@ export default function LiftingOperationsAuditPage() {
           <h2 className="text-3xl font-bold text-white mb-12">Audit Types</h2>
 
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="border border-slate-700/50 p-8 rounded-xl">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Desktop Audit</h3>
               <p className="text-gray-400">
                 Review of your documented procedures, lift plans, certificates, and records. Identifies gaps 
@@ -247,7 +247,7 @@ export default function LiftingOperationsAuditPage() {
               </p>
             </div>
 
-            <div className="border border-slate-700/50 p-8 rounded-xl">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Site Audit</h3>
               <p className="text-gray-400">
                 Physical inspection of lifting operations, equipment condition, and working practices. 
@@ -389,7 +389,7 @@ export default function LiftingOperationsAuditPage() {
               { title: 'Following Incidents', desc: 'Understand what went wrong and how to prevent recurrence.' },
               { title: 'Seeking Accreditation', desc: 'Evidence robust lifting arrangements for ISO, contractor prequalification, or supply chain membership.' },
             ].map((item) => (
-              <div key={item.title} className="bg-slate-800/40 p-6 rounded-xl">
+              <div key={item.title} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-2">{item.title}</h3>
                 <p className="text-gray-400">{item.desc}</p>
               </div>
@@ -544,7 +544,7 @@ export default function LiftingOperationsAuditPage() {
           
           <div className="space-y-6">
             {PAGE_FAQS.map((faq) => (
-              <div key={faq.q} className="bg-slate-800/40 p-6 rounded-xl">
+              <div key={faq.q} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-3">{faq.q}</h3>
                 <p className="text-gray-400">{faq.a}</p>
               </div>
@@ -595,28 +595,28 @@ export default function LiftingOperationsAuditPage() {
               <Link
                 key="warrington"
                 href="/locations/warrington"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Warrington →
               </Link>
               <Link
                 key="manchester"
                 href="/locations/manchester"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Manchester →
               </Link>
               <Link
                 key="liverpool"
                 href="/locations/liverpool"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Liverpool →
               </Link>
               <Link
                 key="all-areas"
                 href="/locations"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 All areas we cover →
               </Link>

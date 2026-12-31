@@ -419,7 +419,7 @@ export default function MethodStatementsRamsPage() {
                 ],
               },
             ].map((section) => (
-              <div key={section.title} className="bg-slate-800/40 p-8 rounded-xl shadow-sm">
+              <div key={section.title} className="border-t-2 border-veil pt-7">
                 <h3 className="text-xl font-semibold text-white mb-4">{section.title}</h3>
                 <ul className="space-y-3 text-gray-400">
                   {section.items.map((item) => (
@@ -463,7 +463,7 @@ export default function MethodStatementsRamsPage() {
               </ul>
             </div>
 
-            <div className="border border-slate-700/50 p-8 rounded-xl">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-3">Pre-submission review</h3>
               <p className="text-gray-400 mb-4">
                 You have a document but you are not confident it will pass. We review it against the
@@ -477,7 +477,7 @@ export default function MethodStatementsRamsPage() {
               </ul>
             </div>
 
-            <div className="border border-slate-700/50 p-8 rounded-xl">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-3">Written from scratch</h3>
               <p className="text-gray-400 mb-4">
                 No document yet, or the activity is complex, high-risk or unfamiliar. We write the
@@ -661,7 +661,7 @@ export default function MethodStatementsRamsPage() {
             branding where you want it.
           </p>
 
-          <div className="bg-slate-800/40 p-8 rounded-xl">
+          <div className="border-t-2 border-veil pt-7">
             <ul className="grid md:grid-cols-2 gap-4 text-gray-300">
               {[
                 'Site-specific risk assessment with initial and residual risk ratings',
@@ -692,7 +692,7 @@ export default function MethodStatementsRamsPage() {
 
           <div className="space-y-6 max-w-4xl">
             {PAGE_FAQS.map((faq) => (
-              <div key={faq.q} className="bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+              <div key={faq.q} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-3">{faq.q}</h3>
                 <p className="text-gray-400">{faq.a}</p>
               </div>
@@ -828,14 +828,14 @@ export default function MethodStatementsRamsPage() {
               <Link
                 key={slug}
                 href={`/locations/${slug}`}
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 {label} →
               </Link>
             ))}
             <Link
               href="/locations"
-              className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+              className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
             >
               All areas we cover →
             </Link>

@@ -300,7 +300,7 @@ export default function ChorltonBathsBalconyLiftPage() {
             {checks.map((check) => (
               <div
                 key={check}
-                className="flex items-start bg-gradient-to-b from-slate-800/50 to-slate-900/50 rounded-2xl p-6 border border-slate-700/50"
+                className="flex items-start border-t border-veil/25 pt-6"
               >
                 <CheckCircle className="w-6 h-6 text-amber-400 mr-4 flex-shrink-0 mt-0.5" />
                 <p className="text-gray-300">{check}</p>
@@ -314,7 +314,7 @@ export default function ChorltonBathsBalconyLiftPage() {
       <section className="py-24 bg-slate-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-slate-800/30 rounded-3xl p-8 border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-7">
               <div className="w-14 h-14 bg-gradient-to-br from-amber-400/20 to-amber-600/20 rounded-2xl flex items-center justify-center mb-6">
                 <Building2 className="w-7 h-7 text-amber-400" />
               </div>
@@ -325,7 +325,7 @@ export default function ChorltonBathsBalconyLiftPage() {
                 travelled over the public.
               </p>
             </div>
-            <div className="bg-slate-800/30 rounded-3xl p-8 border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-7">
               <div className="w-14 h-14 bg-gradient-to-br from-amber-400/20 to-amber-600/20 rounded-2xl flex items-center justify-center mb-6">
                 <ShieldCheck className="w-7 h-7 text-amber-400" />
               </div>
@@ -336,7 +336,7 @@ export default function ChorltonBathsBalconyLiftPage() {
                 kept clear of the lift zone throughout.
               </p>
             </div>
-            <div className="bg-slate-800/30 rounded-3xl p-8 border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-7">
               <div className="w-14 h-14 bg-gradient-to-br from-amber-400/20 to-amber-600/20 rounded-2xl flex items-center justify-center mb-6">
                 <ClipboardCheck className="w-7 h-7 text-amber-400" />
               </div>

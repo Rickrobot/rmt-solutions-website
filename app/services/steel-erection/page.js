@@ -199,7 +199,7 @@ export default function SteelErectionPage() {
             {services.map((service) => (
               <div
                 key={service.title}
-                className="bg-gradient-to-b from-slate-800/50 to-slate-900/50 rounded-3xl p-8 border border-slate-700/50"
+                className="border-t-2 border-veil pt-7"
               >
                 <div className="w-14 h-14 bg-gradient-to-br from-amber-400/20 to-amber-600/20 rounded-2xl flex items-center justify-center mb-6">
                   <service.icon className="w-7 h-7 text-amber-400" />
@@ -430,7 +430,7 @@ export default function SteelErectionPage() {
           />
 
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-slate-800/30 rounded-3xl p-8 border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-7">
               <div className="text-5xl font-display font-bold text-amber-500/30 mb-4">01</div>
               <h3 className="font-display text-xl font-bold text-white mb-3">Drawing Review</h3>
               <p className="text-gray-400">
@@ -438,7 +438,7 @@ export default function SteelErectionPage() {
                 handling requirements for each piece.
               </p>
             </div>
-            <div className="bg-slate-800/30 rounded-3xl p-8 border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-7">
               <div className="text-5xl font-display font-bold text-amber-500/30 mb-4">02</div>
               <h3 className="font-display text-xl font-bold text-white mb-3">Sequence & Cranes</h3>
               <p className="text-gray-400">
@@ -446,7 +446,7 @@ export default function SteelErectionPage() {
                 lift weights, radii, and site conditions.
               </p>
             </div>
-            <div className="bg-slate-800/30 rounded-3xl p-8 border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-7">
               <div className="text-5xl font-display font-bold text-amber-500/30 mb-4">03</div>
               <h3 className="font-display text-xl font-bold text-white mb-3">Lift Plans</h3>
               <p className="text-gray-400">
@@ -523,28 +523,28 @@ export default function SteelErectionPage() {
               <Link
                 key="warrington"
                 href="/locations/warrington"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Warrington →
               </Link>
               <Link
                 key="manchester"
                 href="/locations/manchester"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Manchester →
               </Link>
               <Link
                 key="liverpool"
                 href="/locations/liverpool"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Liverpool →
               </Link>
               <Link
                 key="all-areas"
                 href="/locations"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 All areas we cover →
               </Link>

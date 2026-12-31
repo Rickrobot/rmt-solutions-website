@@ -440,7 +440,7 @@ export default function TowerCranePage() {
             {contractIncludes.map((item) => (
               <div
                 key={item.title}
-                className="bg-gradient-to-b from-slate-800/50 to-slate-900/50 rounded-3xl p-8 border border-slate-700/50"
+                className="border-t-2 border-veil pt-7"
               >
                 <div className="w-14 h-14 bg-gradient-to-br from-amber-400/20 to-amber-600/20 rounded-2xl flex items-center justify-center mb-6">
                   <item.icon className="w-7 h-7 text-amber-400" />
@@ -466,7 +466,7 @@ export default function TowerCranePage() {
             {processSteps.map((step) => (
               <div
                 key={step.number}
-                className="bg-gradient-to-b from-slate-800/50 to-slate-900/50 rounded-3xl p-8 border border-slate-700/50"
+                className="border-t-2 border-veil pt-7"
               >
                 <div className="text-amber-400 text-sm font-semibold tracking-widest uppercase mb-3">
                   Step {step.number} · {step.tone}
@@ -556,7 +556,7 @@ export default function TowerCranePage() {
             {whyChoose.map((c) => (
               <div
                 key={c.title}
-                className="bg-gradient-to-b from-slate-800/50 to-slate-900/50 rounded-3xl p-8 border border-slate-700/50"
+                className="border-t-2 border-veil pt-7"
               >
                 <div className="flex items-center gap-3 mb-3">
                   <ShieldCheck className="w-6 h-6 text-amber-400" />
@@ -697,28 +697,28 @@ export default function TowerCranePage() {
               <Link
                 key="warrington"
                 href="/locations/warrington"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Warrington →
               </Link>
               <Link
                 key="manchester"
                 href="/locations/manchester"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Manchester →
               </Link>
               <Link
                 key="liverpool"
                 href="/locations/liverpool"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Liverpool →
               </Link>
               <Link
                 key="all-areas"
                 href="/locations"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 All areas we cover →
               </Link>

@@ -342,7 +342,7 @@ export default function MobileCraneLiftPlansPage() {
             {dutyTypes.map((duty) => (
               <article
                 key={duty.title}
-                className="bg-gradient-to-b from-slate-800/50 to-slate-900/50 rounded-3xl p-8 border border-slate-700/50"
+                className="border-t-2 border-veil pt-7"
               >
                 <div className="flex items-start space-x-4">
                   <div className="w-14 h-14 bg-gradient-to-br from-amber-400/20 to-amber-600/20 rounded-2xl flex items-center justify-center flex-shrink-0">
@@ -451,7 +451,7 @@ export default function MobileCraneLiftPlansPage() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-6 mt-8">
-            <div className="bg-slate-800/30 rounded-2xl p-6 border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-6">
               <h3 className="font-display text-lg font-bold text-white mb-3">
                 What else sits under the outriggers
               </h3>
@@ -463,7 +463,7 @@ export default function MobileCraneLiftPlansPage() {
                 <li>• Suspended slabs and podium decks, which need their own temporary works check</li>
               </ul>
             </div>
-            <div className="bg-slate-800/30 rounded-2xl p-6 border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-6">
               <h3 className="font-display text-lg font-bold text-white mb-3">
                 What we need to do the calculation
               </h3>
@@ -621,7 +621,7 @@ export default function MobileCraneLiftPlansPage() {
           </h2>
           <div className="space-y-6">
             {PAGE_FAQS.map((item) => (
-              <div key={item.q} className="bg-slate-800/30 rounded-2xl p-6 border border-slate-700/50">
+              <div key={item.q} className="border-t-2 border-veil pt-6">
                 <h3 className="font-display text-lg font-bold text-white mb-3">{item.q}</h3>
                 <p className="text-gray-400 leading-relaxed">{item.a}</p>
               </div>

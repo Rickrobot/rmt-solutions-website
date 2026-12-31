@@ -138,7 +138,7 @@ export default function OurSoftware({ compact = false }) {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {points.map(({ icon: Icon, title, text }) => (
-            <div key={title} className="rounded-2xl bg-slate-900 border border-slate-700/60 p-6">
+            <div key={title} className="border-t-2 border-veil pt-6">
               <Icon className="w-7 h-7 text-amber-400 mb-4" aria-hidden="true" />
               <h3 className="font-display text-xl font-bold text-white mb-2">{title}</h3>
               <p className="text-gray-400 leading-relaxed">{text}</p>

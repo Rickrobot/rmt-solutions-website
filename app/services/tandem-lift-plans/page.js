@@ -477,14 +477,14 @@ export default function TandemLiftPlansPage() {
               <Link
                 key={slug}
                 href={`/locations/${slug}`}
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 {name} &rarr;
               </Link>
             ))}
             <Link
               href="/locations"
-              className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+              className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
             >
               All areas we cover &rarr;
             </Link>

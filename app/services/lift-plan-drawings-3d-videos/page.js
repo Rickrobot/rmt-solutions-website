@@ -234,7 +234,7 @@ export default function LiftPlanDrawingsVideosPage() {
           </p>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {DRAWING_SHEETS.map((sheet) => (
-              <div key={sheet.code} className="bg-slate-800/40 p-6 rounded-xl">
+              <div key={sheet.code} className="border-t-2 border-veil pt-6">
                 <p className="text-amber-400 font-mono text-sm font-semibold mb-1">{sheet.code}</p>
                 <h3 className="text-lg font-semibold text-white mb-4">{sheet.name}</h3>
                 <ul className="space-y-2 text-gray-400 text-sm">
@@ -313,7 +313,7 @@ export default function LiftPlanDrawingsVideosPage() {
           <h2 className="text-3xl font-bold text-white mb-10">Who it helps</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {WHO_USES_IT.map((item) => (
-              <div key={item.title} className="bg-slate-800/40 p-6 rounded-xl">
+              <div key={item.title} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-3">{item.title}</h3>
                 <p className="text-gray-400 text-sm leading-relaxed">{item.text}</p>
               </div>
@@ -382,7 +382,7 @@ export default function LiftPlanDrawingsVideosPage() {
           <h2 className="text-3xl font-bold text-white mb-12">Frequently Asked Questions</h2>
           <div className="space-y-6">
             {PAGE_FAQS.map((faq) => (
-              <div key={faq.q} className="bg-slate-800/40 p-6 rounded-xl">
+              <div key={faq.q} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-3">{faq.q}</h3>
                 <p className="text-gray-400">{faq.a}</p>
               </div>

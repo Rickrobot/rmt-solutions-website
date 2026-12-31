@@ -262,7 +262,7 @@ export default function LiftPlanningTechnologyPage() {
           </h2>
           <ol className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {STEPS.map(({ icon: Icon, title, text }, i) => (
-              <li key={title} className="rounded-2xl bg-slate-900 border border-slate-700/60 p-6">
+              <li key={title} className="border-t-2 border-veil pt-6">
                 <div className="flex items-center gap-3 mb-4">
                   <span className="font-display text-2xl font-bold text-amber-400">{i + 1}</span>
                   <Icon className="w-6 h-6 text-amber-400" aria-hidden="true" />
@@ -312,7 +312,7 @@ export default function LiftPlanningTechnologyPage() {
           <h2 id="faq-heading" className="font-display text-3xl font-bold text-white mb-10">Questions about our software and films</h2>
           <div className="space-y-6">
             {PAGE_FAQS.map((f) => (
-              <div key={f.q} className="bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+              <div key={f.q} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-3">{f.q}</h3>
                 <p className="text-gray-400 leading-relaxed">{f.a}</p>
               </div>

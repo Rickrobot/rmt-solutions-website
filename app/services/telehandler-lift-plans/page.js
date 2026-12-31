@@ -263,7 +263,7 @@ export default function TelehandlerLiftPlansPage() {
               'Placing materials at height (steel, trusses, plant)',
               'Brick grabs, block clamps, rotating attachments',
             ].map((item) => (
-              <div key={item} className="bg-slate-800/40 p-6 rounded-xl">
+              <div key={item} className="border-t-2 border-veil pt-6">
                 <p className="text-gray-300">{item}</p>
               </div>
             ))}
@@ -334,7 +334,7 @@ export default function TelehandlerLiftPlansPage() {
                 ],
               },
             ].map((section) => (
-              <div key={section.title} className="bg-slate-800/40 p-8 rounded-xl shadow-sm">
+              <div key={section.title} className="border-t-2 border-veil pt-7">
                 <h3 className="text-xl font-semibold text-white mb-4">{section.title}</h3>
                 <ul className="space-y-3 text-gray-400">
                   {section.items.map((item) => (
@@ -388,7 +388,7 @@ export default function TelehandlerLiftPlansPage() {
                 badge: 'Same day',
               },
             ].map((item) => (
-              <div key={item.step} className="relative bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+              <div key={item.step} className="relative border-t-2 border-veil pt-6">
                 <div className="absolute -top-3 left-6 bg-amber-500 text-slate-900 text-xs font-bold uppercase tracking-wider px-2 py-1 rounded">
                   Step {item.step}
                 </div>
@@ -454,7 +454,7 @@ export default function TelehandlerLiftPlansPage() {
             Reading the chart correctly — and applying the right deductions — is the heart of the job.
           </p>
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-slate-800/50 p-6 rounded-xl border border-slate-700">
+            <div className="border-t-2 border-veil pt-6">
               <h3 className="text-lg font-semibold mb-4">Attachment derating</h3>
               <table className="w-full text-sm">
                 <tbody className="text-slate-300">
@@ -805,7 +805,7 @@ export default function TelehandlerLiftPlansPage() {
                 a: 'Yes. Our plans are written to the standard expected by Tier 1 main contractors including Wates and Caddick, and routinely pass first-time review. If a specific reviewer comes back with comments, we handle the back-and-forth as part of the fixed fee.',
               },
             ].map((faq) => (
-              <div key={faq.q} className="bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+              <div key={faq.q} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-3">{faq.q}</h3>
                 <p className="text-gray-400">{faq.a}</p>
               </div>
@@ -881,28 +881,28 @@ export default function TelehandlerLiftPlansPage() {
               <Link
                 key="warrington"
                 href="/locations/warrington"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Warrington →
               </Link>
               <Link
                 key="manchester"
                 href="/locations/manchester"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Manchester →
               </Link>
               <Link
                 key="liverpool"
                 href="/locations/liverpool"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Liverpool →
               </Link>
               <Link
                 key="all-areas"
                 href="/locations"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 All areas we cover →
               </Link>

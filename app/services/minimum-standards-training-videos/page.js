@@ -266,7 +266,7 @@ export default function MinimumStandardsTrainingVideosPage() {
           <h2 className="text-3xl font-bold text-white mb-10">How a film is made</h2>
           <ol className="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
             {STEPS.map((step, i) => (
-              <li key={step.title} className="bg-slate-800/40 p-6 rounded-xl">
+              <li key={step.title} className="border-t-2 border-veil pt-6">
                 <p className="text-amber-400 font-bold text-2xl mb-2">{i + 1}</p>
                 <h3 className="text-lg font-semibold text-white mb-3">{step.title}</h3>
                 <p className="text-gray-400 text-sm leading-relaxed">{step.text}</p>
@@ -290,7 +290,7 @@ export default function MinimumStandardsTrainingVideosPage() {
           <h2 className="text-3xl font-bold text-white mb-12">Frequently Asked Questions</h2>
           <div className="space-y-6">
             {PAGE_FAQS.map((faq) => (
-              <div key={faq.q} className="bg-slate-800/40 p-6 rounded-xl">
+              <div key={faq.q} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-3">{faq.q}</h3>
                 <p className="text-gray-400">{faq.a}</p>
               </div>

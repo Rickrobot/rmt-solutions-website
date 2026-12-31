@@ -222,7 +222,7 @@ export default function AerialSiteSurveysPage() {
           </p>
 
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="border border-slate-700/50 p-8 rounded-xl">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Writing Lift Plans</h3>
               <p className="text-gray-400 mb-4">
                 When we write a lift plan for a site we have not physically visited, the aerial survey 
@@ -234,7 +234,7 @@ export default function AerialSiteSurveysPage() {
               </Link>
             </div>
 
-            <div className="border border-slate-700/50 p-8 rounded-xl">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Reviewing Lift Plans</h3>
               <p className="text-gray-400 mb-4">
                 When reviewing a submitted lift plan, aerial imagery allows us to verify whether the 
@@ -246,7 +246,7 @@ export default function AerialSiteSurveysPage() {
               </Link>
             </div>
 
-            <div className="border border-slate-700/50 p-8 rounded-xl">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Tower Crane Projects</h3>
               <p className="text-gray-400 mb-4">
                 On long-duration tower crane contracts, periodic aerial surveys track how the site 
@@ -267,7 +267,7 @@ export default function AerialSiteSurveysPage() {
           <h2 className="text-3xl font-bold text-white mb-12">What We Capture — Aerial</h2>
 
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-slate-800/40 p-8 rounded-xl shadow-sm">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Site Layout &amp; Access</h3>
               <ul className="space-y-3 text-gray-400">
                 <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>Overhead imagery showing actual site layout and working areas</li>
@@ -277,7 +277,7 @@ export default function AerialSiteSurveysPage() {
               </ul>
             </div>
 
-            <div className="bg-slate-800/40 p-8 rounded-xl shadow-sm">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Obstructions &amp; Hazards</h3>
               <ul className="space-y-3 text-gray-400">
                 <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>Overhead power lines, their routes and approximate heights</li>
@@ -287,7 +287,7 @@ export default function AerialSiteSurveysPage() {
               </ul>
             </div>
 
-            <div className="bg-slate-800/40 p-8 rounded-xl shadow-sm">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Ground Conditions</h3>
               <ul className="space-y-3 text-gray-400">
                 <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>Visual assessment of ground at planned operating positions</li>
@@ -297,7 +297,7 @@ export default function AerialSiteSurveysPage() {
               </ul>
             </div>
 
-            <div className="bg-slate-800/40 p-8 rounded-xl shadow-sm">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Lifting Operation Context</h3>
               <ul className="space-y-3 text-gray-400">
                 <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>Load pick-up and landing positions relative to site features</li>
@@ -348,7 +348,7 @@ export default function AerialSiteSurveysPage() {
                 desc: 'One-off site visits to capture specific conditions, record an incident scene, or document a particular operation. Available at short notice when you need a qualified person on site with a camera.',
               },
             ].map((item) => (
-              <div key={item.title} className="bg-slate-800/40 p-6 rounded-xl">
+              <div key={item.title} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-2">{item.title}</h3>
                 <p className="text-gray-400 text-sm">{item.desc}</p>
               </div>
@@ -433,7 +433,7 @@ export default function AerialSiteSurveysPage() {
           </p>
 
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-slate-800/40 p-8 rounded-xl">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Drone &amp; Photography</h3>
               <ul className="space-y-3 text-gray-400">
                 <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>GVC (General VLOS Certificate) qualified pilot</li>
@@ -443,7 +443,7 @@ export default function AerialSiteSurveysPage() {
               </ul>
             </div>
 
-            <div className="bg-slate-800/40 p-8 rounded-xl">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Construction Industry</h3>
               <ul className="space-y-3 text-gray-400">
                 <li className="flex items-start gap-3"><span className="text-amber-400">✓</span>CPCS A61 Appointed Person</li>
@@ -463,7 +463,7 @@ export default function AerialSiteSurveysPage() {
 
           <div className="space-y-6">
             {PAGE_FAQS.map((faq) => (
-              <div key={faq.q} className="bg-slate-800/40 p-6 rounded-xl">
+              <div key={faq.q} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-3">{faq.q}</h3>
                 <p className="text-gray-400">{faq.a}</p>
               </div>
@@ -515,28 +515,28 @@ export default function AerialSiteSurveysPage() {
               <Link
                 key="warrington"
                 href="/locations/warrington"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Warrington →
               </Link>
               <Link
                 key="manchester"
                 href="/locations/manchester"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Manchester →
               </Link>
               <Link
                 key="liverpool"
                 href="/locations/liverpool"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Liverpool →
               </Link>
               <Link
                 key="all-areas"
                 href="/locations"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 All areas we cover →
               </Link>

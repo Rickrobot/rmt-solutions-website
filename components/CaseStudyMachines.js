@@ -27,7 +27,7 @@ export default function CaseStudyMachines({ groups, intro, background = 'bg-slat
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {groups.map((g) => (
-            <div key={g.type} className="bg-slate-800/30 rounded-3xl p-8 border border-slate-700/50">
+            <div key={g.type} className="border-t-2 border-veil pt-7">
               <div className="flex items-center mb-5">
                 <Wrench className="w-5 h-5 text-amber-400 mr-3" aria-hidden="true" />
                 <h3 className="font-display text-xl font-bold text-white">{g.type}</h3>

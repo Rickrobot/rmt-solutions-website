@@ -295,7 +295,7 @@ export default function RivingtonChaseCaseStudyPage() {
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             {support.map((s) => (
-              <div key={s.title} className="bg-slate-800/30 rounded-3xl p-8 border border-slate-700/50">
+              <div key={s.title} className="border-t-2 border-veil pt-7">
                 <div className="w-14 h-14 bg-gradient-to-br from-amber-400/20 to-amber-600/20 rounded-2xl flex items-center justify-center mb-6">
                   <s.Icon className="w-7 h-7 text-amber-400" />
                 </div>
@@ -378,7 +378,7 @@ export default function RivingtonChaseCaseStudyPage() {
             ].map((check) => (
               <div
                 key={check}
-                className="flex items-start bg-gradient-to-b from-slate-800/50 to-slate-900/50 rounded-2xl p-6 border border-slate-700/50"
+                className="flex items-start border-t border-veil/25 pt-6"
               >
                 <CheckCircle className="w-6 h-6 text-amber-400 mr-4 flex-shrink-0 mt-0.5" />
                 <p className="text-gray-300">{check}</p>

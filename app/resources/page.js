@@ -777,7 +777,7 @@ export default function ResourcesPage() {
             {faqs.map((faq) => (
               <div
                 key={faq.question}
-                className="bg-slate-800/30 rounded-2xl p-6 border border-slate-700/50"
+                className="border-t-2 border-veil pt-6"
               >
                 <h3 className="font-display text-lg font-bold text-white mb-3">
                   {faq.question}

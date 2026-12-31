@@ -233,7 +233,7 @@ export default function ContactPage() {
               { icon: PhoneCall, step: '02', title: 'Ricky replies within 4 working hours', body: 'A fixed written price — not an hourly rate, and not an open-ended engagement. If anything is unclear he will call you rather than email back and forth.' },
               { icon: FileCheck, step: '03', title: 'Plan delivered in 24–48 hours', body: 'Written and signed off by a CPCS A61 Appointed Person. Revisions arising from principal contractor review are included.' },
             ].map(({ icon: Icon, step, title, body }) => (
-              <div key={step} className="bg-slate-800/30 rounded-2xl p-6 border border-slate-700/50">
+              <div key={step} className="border-t-2 border-veil pt-6">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="w-10 h-10 bg-amber-500/20 rounded-xl flex items-center justify-center">
                     <Icon className="w-5 h-5 text-amber-400" />
@@ -589,7 +589,7 @@ export default function ContactPage() {
               </div>
 
               {/* Contact Details */}
-              <div className="bg-slate-800/30 rounded-3xl p-8 border border-slate-700/50">
+              <div className="border-t-2 border-veil pt-7">
                 <h3 className="font-display text-xl font-bold text-white mb-6">Contact Details</h3>
                 <div className="space-y-6">
                   <div className="flex items-start space-x-4">
@@ -648,7 +648,7 @@ export default function ContactPage() {
               </div>
 
               {/* Qualifications */}
-              <div className="bg-slate-800/30 rounded-3xl p-8 border border-slate-700/50">
+              <div className="border-t-2 border-veil pt-7">
                 <h3 className="font-display text-xl font-bold text-white mb-4">Qualifications</h3>
                 <ul className="space-y-3 text-gray-300 text-sm">
                   <li className="flex items-center">
@@ -698,21 +698,21 @@ export default function ContactPage() {
               Based near Warrington at the M62/M6 junction — 35 minutes from Manchester, 40 from Liverpool.
             </p>
             <div className="grid md:grid-cols-3 gap-6">
-              <div className="rounded-2xl bg-slate-800/40 border border-slate-700/50 p-6">
+              <div className="border-t-2 border-veil pt-6">
                 <MapPin className="w-6 h-6 text-amber-400 mb-3" aria-hidden="true" />
                 <h3 className="text-white font-semibold mb-2">Same-day site visits</h3>
                 <p className="text-gray-400 text-sm leading-relaxed">
                   Within about 90 minutes of Warrington — Manchester, Liverpool, Leeds and the wider North West.
                 </p>
               </div>
-              <div className="rounded-2xl bg-slate-800/40 border border-slate-700/50 p-6">
+              <div className="border-t-2 border-veil pt-6">
                 <FileCheck className="w-6 h-6 text-amber-400 mb-3" aria-hidden="true" />
                 <h3 className="text-white font-semibold mb-2">Lift plans UK-wide</h3>
                 <p className="text-gray-400 text-sm leading-relaxed">
                   Plans are produced remotely and delivered anywhere from Cornwall to the Scottish central belt.
                 </p>
               </div>
-              <div className="rounded-2xl bg-slate-800/40 border border-slate-700/50 p-6">
+              <div className="border-t-2 border-veil pt-6">
                 <Clock className="w-6 h-6 text-amber-400 mb-3" aria-hidden="true" />
                 <h3 className="text-white font-semibold mb-2">Further afield</h3>
                 <p className="text-gray-400 text-sm leading-relaxed">

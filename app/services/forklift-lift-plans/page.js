@@ -201,7 +201,7 @@ export default function ForkliftLiftPlansPage() {
               { title: 'Suspended floors and mezzanines', desc: 'Front-axle loads checked against the floor, slab, ramp or dock leveller the truck will cross.' },
               { title: 'Principal contractor request', desc: 'When the main contractor wants a written lift plan in the RAMS package before the truck starts work.' },
             ].map((item) => (
-              <div key={item.title} className="bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+              <div key={item.title} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-2">{item.title}</h3>
                 <p className="text-gray-400">{item.desc}</p>
               </div>
@@ -260,7 +260,7 @@ export default function ForkliftLiftPlansPage() {
                 ],
               },
             ].map((section) => (
-              <div key={section.title} className="bg-slate-800/40 p-8 rounded-xl shadow-sm">
+              <div key={section.title} className="border-t-2 border-veil pt-7">
                 <h3 className="text-xl font-semibold text-white mb-4">{section.title}</h3>
                 <ul className="space-y-3 text-gray-400">
                   {section.items.map((item) => (
@@ -287,7 +287,7 @@ export default function ForkliftLiftPlansPage() {
             manufacturer&apos;s data for that exact truck and attachment, never from a rule of thumb.
           </p>
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-slate-800/50 p-6 rounded-xl border border-slate-700">
+            <div className="border-t-2 border-veil pt-6">
               <h3 className="text-lg font-semibold mb-4">What changes the capacity</h3>
               <table className="w-full text-sm">
                 <tbody className="text-slate-300">
@@ -373,7 +373,7 @@ export default function ForkliftLiftPlansPage() {
               { step: '3', title: 'Plan produced', desc: 'Capacity check, drawings, risk assessment and method statement prepared by a CPCS Appointed Person.', badge: '24–48 hrs' },
               { step: '4', title: 'Briefing and sign-off', desc: 'Plan issued as a PDF. We answer reviewer queries from your principal contractor.', badge: 'Same day' },
             ].map((item) => (
-              <div key={item.step} className="relative bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+              <div key={item.step} className="relative border-t-2 border-veil pt-6">
                 <div className="absolute -top-3 left-6 bg-amber-500 text-slate-900 text-xs font-bold uppercase tracking-wider px-2 py-1 rounded">
                   Step {item.step}
                 </div>
@@ -439,7 +439,7 @@ export default function ForkliftLiftPlansPage() {
           <h2 className="text-3xl font-bold text-white mb-12">Forklift lift plan FAQs</h2>
           <div className="space-y-6 max-w-4xl">
             {faqs.map((faq) => (
-              <div key={faq.q} className="bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+              <div key={faq.q} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-3">{faq.q}</h3>
                 <p className="text-gray-400">{faq.a}</p>
               </div>
@@ -515,7 +515,7 @@ export default function ForkliftLiftPlansPage() {
               <Link
                 key={href}
                 href={href}
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 {label}
               </Link>

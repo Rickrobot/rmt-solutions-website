@@ -351,7 +351,7 @@ export default function OverheadGantryCraneLiftPlansPage() {
           </p>
 
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-slate-800/40 p-8 rounded-xl shadow-sm">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Crane &amp; environment assessment</h3>
               <ul className="space-y-3 text-gray-400">
                 {[
@@ -369,7 +369,7 @@ export default function OverheadGantryCraneLiftPlansPage() {
               </ul>
             </div>
 
-            <div className="bg-slate-800/40 p-8 rounded-xl shadow-sm">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Equipment verification</h3>
               <ul className="space-y-3 text-gray-400">
                 {[
@@ -387,7 +387,7 @@ export default function OverheadGantryCraneLiftPlansPage() {
               </ul>
             </div>
 
-            <div className="bg-slate-800/40 p-8 rounded-xl shadow-sm">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Lift calculations</h3>
               <ul className="space-y-3 text-gray-400">
                 {[
@@ -405,7 +405,7 @@ export default function OverheadGantryCraneLiftPlansPage() {
               </ul>
             </div>
 
-            <div className="bg-slate-800/40 p-8 rounded-xl shadow-sm">
+            <div className="border-t-2 border-veil pt-7">
               <h3 className="text-xl font-semibold text-white mb-4">Documentation pack</h3>
               <ul className="space-y-3 text-gray-400">
                 {[
@@ -475,7 +475,7 @@ export default function OverheadGantryCraneLiftPlansPage() {
                 badge: 'Same day',
               },
             ].map((item) => (
-              <div key={item.step} className="relative bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+              <div key={item.step} className="relative border-t-2 border-veil pt-6">
                 <div className="absolute -top-3 left-6 bg-amber-500 text-slate-900 text-xs font-bold uppercase tracking-wider px-2 py-1 rounded">
                   Step {item.step}
                 </div>
@@ -511,7 +511,7 @@ export default function OverheadGantryCraneLiftPlansPage() {
           </p>
 
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-6">
               <h3 className="text-xl font-semibold text-white mb-4">Overhead travelling (EOT) cranes</h3>
               <p className="text-gray-400 mb-4">
                 Single- and double-girder bridge cranes running on building-mounted runway beams —
@@ -525,7 +525,7 @@ export default function OverheadGantryCraneLiftPlansPage() {
               </ul>
             </div>
 
-            <div className="bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-6">
               <h3 className="text-xl font-semibold text-white mb-4">Goliath &amp; gantry cranes</h3>
               <p className="text-gray-400 mb-4">
                 Self-supporting goliath and semi-goliath gantries that travel on floor or yard
@@ -539,7 +539,7 @@ export default function OverheadGantryCraneLiftPlansPage() {
               </ul>
             </div>
 
-            <div className="bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+            <div className="border-t-2 border-veil pt-6">
               <h3 className="text-xl font-semibold text-white mb-4">Jib, pillar &amp; bespoke cranes</h3>
               <p className="text-gray-400 mb-4">
                 Slewing jib cranes, wall-mounted and pillar cranes, plus tandem lifts and
@@ -570,7 +570,7 @@ export default function OverheadGantryCraneLiftPlansPage() {
           </p>
 
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-slate-800/50 p-6 rounded-xl border border-slate-700">
+            <div className="border-t-2 border-veil pt-6">
               <h3 className="text-xl font-semibold mb-4">Routine vs non-routine lifts</h3>
               <p className="text-slate-300 mb-4">
                 BS 7121-7 distinguishes between repetitive production lifting and lifts that need
@@ -591,7 +591,7 @@ export default function OverheadGantryCraneLiftPlansPage() {
               </p>
             </div>
 
-            <div className="bg-slate-800/50 p-6 rounded-xl border border-slate-700">
+            <div className="border-t-2 border-veil pt-6">
               <h3 className="text-xl font-semibold mb-4">What the plan must address</h3>
               <p className="text-slate-300 mb-4">
                 Under LOLER Regulation 8 and BS 7121-7, a competent person plans the operation. Our
@@ -770,7 +770,7 @@ export default function OverheadGantryCraneLiftPlansPage() {
                 a: 'Yes. We work with manufacturers, contractors and facilities teams right across the UK from our base in Warrington, Cheshire. Remote desk-based plans can be issued anywhere in the country; site visits and follow-up briefings are arranged when needed.',
               },
             ].map((faq) => (
-              <div key={faq.q} className="bg-slate-800/40 p-6 rounded-xl border border-slate-700/50">
+              <div key={faq.q} className="border-t-2 border-veil pt-6">
                 <h3 className="text-lg font-semibold text-white mb-3">{faq.q}</h3>
                 <p className="text-gray-400">{faq.a}</p>
               </div>
@@ -845,28 +845,28 @@ export default function OverheadGantryCraneLiftPlansPage() {
               <Link
                 key="warrington"
                 href="/locations/warrington"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Warrington →
               </Link>
               <Link
                 key="manchester"
                 href="/locations/manchester"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Manchester →
               </Link>
               <Link
                 key="liverpool"
                 href="/locations/liverpool"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 Liverpool →
               </Link>
               <Link
                 key="all-areas"
                 href="/locations"
-                className="bg-slate-800/40 hover:bg-slate-800/70 border border-slate-700/50 hover:border-amber-500/40 rounded-xl px-4 py-3 text-gray-200 hover:text-amber-400 font-medium text-sm transition"
+                className="border-t border-veil/25 py-3 text-white hover:text-amber-400 font-medium text-base transition"
               >
                 All areas we cover →
               </Link>
