@@ -173,13 +173,6 @@ export default function TandemLiftPlansPage() {
       {/* Hero */}
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 bg-slate-900">
-          <Image
-            src="/images/services/mobile-crane-lifting-precast-concrete.webp"
-            alt="Mobile crane lifting a precast concrete column on a construction site"
-            fill
-            className="object-cover opacity-20"
-            priority
-          />
           <div className="absolute inset-0 construction-pattern" />
           <div className="absolute inset-0 grid-bg" />
         </div>
@@ -222,6 +215,28 @@ export default function TandemLiftPlansPage() {
             </div>
           </div>
         </div>
+      </section>
+
+      {/* Example tandem lift drawing (Dec 2026): the RMT drawing engine's own
+          3D-01 sheet for an example job on a fictional site, shown whole. */}
+      <section className="bg-slate-900" aria-label="Example tandem lift drawing">
+        <figure className="max-w-[1560px] mx-auto px-5 sm:px-8 lg:px-12 py-14 sm:py-20 grid lg:grid-cols-12 gap-8 lg:gap-12 items-end">
+          <a href="/images/lift-drawing-examples/tandem-lift-plan-3d-drawing.webp" target="_blank" rel="noopener noreferrer" className="lg:col-span-9 block bg-white shadow-[0_30px_80px_-30px_rgb(11_34_51/0.45)]" aria-label="Open the example tandem lift drawing at full size">
+            <Image
+              src="/images/lift-drawing-examples/tandem-lift-plan-3d-drawing.webp"
+              alt="RMT tandem lift drawing: two Liebherr LTM 1100-4.2 mobile cranes lifting a precast bridge beam off a trailer, example job on a fictional site"
+              width={2382}
+              height={1685}
+              sizes="(max-width: 1023px) 100vw, 1100px"
+              priority
+              className="w-full h-auto"
+            />
+          </a>
+          <figcaption className="lg:col-span-3 flex flex-col gap-3 lg:pb-2">
+            <p className="font-display text-white text-3xl sm:text-4xl font-semibold leading-[1.02]">Example tandem lift drawing</p>
+            <p className="text-gray-400 text-base">Two cranes sharing one bridge beam, from the pick off the trailer to the set-down. Example job on a fictional site, not for use on site.</p>
+          </figcaption>
+        </figure>
       </section>
       <ProofStrip id="bibby" />
 
