@@ -405,7 +405,7 @@ export default function HomePage() {
           grey text. Three named quotes, verbatim from lib/testimonials.js, from
           a Caddick Senior HSE Manager, a Wates Project Manager and a Sunel
           QHSE Manager — the people who sign off lifting on site. */}
-      <section className="py-16 sm:py-20 bg-slate-900 border-y border-slate-800/50" aria-labelledby="client-quotes">
+      <section className="on-ink py-24 sm:py-32 bg-slate-950" aria-labelledby="client-quotes">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
             <div>
@@ -419,24 +419,24 @@ export default function HomePage() {
               <ArrowRight className="w-5 h-5 ml-2" aria-hidden="true" />
             </Link>
           </div>
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-3 gap-x-10 gap-y-12 mt-6">
             {homeQuotes.map((t) => (
-              <figure key={t.id} className="flex flex-col rounded-2xl border border-slate-700/50 bg-slate-800/40 p-6 sm:p-7">
-                <Quote className="w-7 h-7 text-amber-400 mb-4" aria-hidden="true" />
-                <blockquote className="text-gray-200 leading-relaxed flex-1">&ldquo;{t.pull}&rdquo;</blockquote>
-                <figcaption className="mt-5 pt-5 border-t border-slate-700/50">
-                  <span className="block text-white font-semibold">{t.name}</span>
-                  <span className="block text-sm text-gray-400">{t.role}, {t.company}</span>
+              <figure key={t.id} className="flex flex-col border-t border-veil/25 pt-7">
+                <Quote className="w-8 h-8 text-amber-400 mb-5" aria-hidden="true" />
+                <blockquote className="text-white text-xl lg:text-[1.4rem] leading-snug font-medium flex-1">&ldquo;{t.pull}&rdquo;</blockquote>
+                <figcaption className="mt-7">
+                  <span className="block text-amber-400 font-semibold text-lg">{t.name}</span>
+                  <span className="block text-base text-gray-400">{t.role}, {t.company}</span>
                 </figcaption>
               </figure>
             ))}
           </div>
-          <div className="mt-10 flex flex-wrap items-center justify-center gap-x-10 gap-y-4 text-gray-400">
+          <div className="mt-16 pt-8 border-t border-veil/15 flex flex-wrap items-center gap-x-12 gap-y-4 text-gray-300">
             <span className="text-xs font-semibold tracking-widest uppercase text-gray-400">Clients include</span>
-            <span className="font-display font-bold text-lg">CADDICK</span>
-            <span className="font-display font-bold text-lg">WATES</span>
-            <span className="font-display font-bold text-lg">SUNEL GROUP</span>
-            <span className="font-display font-bold text-lg">DGS</span>
+             <span className="font-display font-semibold text-2xl tracking-wide">CADDICK</span>
+             <span className="font-display font-semibold text-2xl tracking-wide">WATES</span>
+             <span className="font-display font-semibold text-2xl tracking-wide">SUNEL GROUP</span>
+             <span className="font-display font-semibold text-2xl tracking-wide">DGS</span>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/constructionline-gold.png" alt="Constructionline Gold Member" width="204" height="103" className="h-10 w-auto" loading="lazy" />
           </div>
@@ -807,7 +807,7 @@ export default function HomePage() {
       </section>
 
       {/* CTA */}
-      <section className="py-24 bg-slate-900">
+      <section className="on-ink py-28 sm:py-36 bg-slate-950">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-display text-4xl sm:text-5xl font-bold text-white mb-6">
             Need a Lift Plan?

@@ -398,3 +398,11 @@ h1[class], h1 { font-size: clamp(2.75rem, 6vw, 5.5rem); line-height: 0.96; }
 .construction-pattern, .grid-bg { background-image: none; }
 section.relative.bg-slate-900.text-white > .relative { padding-top: 9rem; padding-bottom: 5rem; }
 .on-ink h3.font-display, h3.font-display { font-family: var(--font-display), 'Barlow Condensed', sans-serif; }
+/* Panels: a hairline and white space, not a tinted box with a shadow. */
+div.rounded-2xl.border, div.rounded-3xl.border, article.rounded-2xl.border, article.rounded-3xl.border, a.rounded-2xl.border, a.rounded-3xl.border, li.rounded-2xl.border {
+  background-image: none;
+  box-shadow: none;
+}
+:root div.rounded-2xl.border:not([class*="bg-white"]):not([class*="amber"]), :root a.rounded-2xl.border:not([class*="amber"]), :root article.rounded-2xl.border { background-color: transparent; }
+section.py-24, section.py-20 { padding-top: 7.5rem; padding-bottom: 7.5rem; }
+@media (max-width: 767px) { section.py-24, section.py-20 { padding-top: 4.5rem; padding-bottom: 4.5rem; } }
