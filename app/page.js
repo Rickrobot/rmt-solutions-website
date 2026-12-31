@@ -435,7 +435,6 @@ export default function HomePage() {
             <span className="text-xs font-semibold tracking-widest uppercase text-gray-400">Clients include</span>
              <span className="font-display font-semibold text-2xl tracking-wide">CADDICK</span>
              <span className="font-display font-semibold text-2xl tracking-wide">WATES</span>
-             <span className="font-display font-semibold text-2xl tracking-wide">SUNEL GROUP</span>
              <span className="font-display font-semibold text-2xl tracking-wide">DGS</span>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/constructionline-gold.png" alt="Constructionline Gold Member" width="204" height="103" className="h-10 w-auto" loading="lazy" />
